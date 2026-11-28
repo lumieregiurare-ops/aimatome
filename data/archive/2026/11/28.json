@@ -13,6 +13,60 @@
   "isPR": false
  },
  {
+  "id": "c987cafdbe9d",
+  "title": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
+  "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents",
+  "source": "Zenn",
+  "summary": "colbymchenry/codegraph(MIT License)は、コーディングエージェント(Claude Code・Cursor・Codex CLIなど)向けに、ローカルのSQLiteに関数・クラスなどのシンボルと呼び出し/参照関係を事前インデックスし、MCP経由またはCLIで公開するツールである。本日時点で…",
+  "publishedAt": "2026-11-28T14:50:51.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "324e0b51e418",
+  "title": "OpenAIがAppleを反訴、企業秘密と取引先への圧力を主張",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vbFBEV1dTYjNDTG5DNFhrSmpZeWk4cTcyNE1TN0pHc3RrNzVqTlRMcnR1eTR0ZVJyblBlN3RPYWkxWWt5VmVYREVWVkpxbWk1Z24wX1RGZ1NVWS0wUzdmRzNWWFdsU0NGdndTamZIRnEwYkxYVjZNZ0dranJfUQ?oc=5",
+  "source": "Meteora Web",
+  "summary": "",
+  "publishedAt": "2026-11-28T14:25:24.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f094d1366844",
+  "title": "Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行",
+  "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
+  "source": "Zenn",
+  "summary": "Windows で Claude Code や Codex CLI を使っていると、エラーを出さずに、結果だけがおかしくなる場所があります。その下で動く PowerShell や Python でも同じです。たとえば、次のようなことが起きます。 終了コード（プログラムが終わるときに返す番号。ふつう 0 が成功）が変わ…",
+  "publishedAt": "2026-11-28T14:16:31.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1f77942c6a7c",
+  "title": "AIコーディングにコード解析ツールは本当に必要か？ — 約20万行のOSSでGraphify・Serenaを実践検証",
+  "url": "https://zenn.dev/techu_jp/articles/2bb2c62077eac7",
+  "source": "Zenn",
+  "summary": "Claude Code に、コード解析ツールを組み合わせる使い方が増えています。コードをナレッジグラフにする Graphify や、LSP でシンボル単位にコードを探せる Serena などです。 実際に入れる価値はあるのでしょうか。約20万行の Laravel 製 OSS「Snipe-IT」で、メソッドの呼び出し元…",
+  "publishedAt": "2026-11-28T14:12:24.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "7a4f5a17283c",
   "title": "【第075回】Googleマップのiframeまで翻訳されて崩壊！？DOM翻訳フィルターの除外リスト完全防壁",
   "url": "https://qiita.com/Waipe/items/79ad285d66ce9e5cc9be",
@@ -26,11 +80,51 @@
   "isPR": false
  },
  {
+  "id": "4e9c89dd6333",
+  "title": "言い切る前に確かめる ― AIエージェントに『検証』を任せるための依頼の型",
+  "url": "https://zenn.dev/inatonun/articles/article-2-verification",
+  "source": "Zenn",
+  "summary": "この記事は、AIエージェントに調べ物を任せて、答えの速さには満足しているものの、「確かめていないことまで言い切られていないか」と不安を覚えたことがある人向けです。 言い切る前に確かめる手順を、「仮説 → 突き合わせ → 留保」の3段階の型として示します。 AIエージェントに調べ物を任せると、答えは速く返ってきます。問…",
+  "publishedAt": "2026-11-28T13:42:40.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "014da6bea2e6",
+  "title": "Claude Codeに読者役を頼み、漫画の「自分の話ばかり」を直す",
+  "url": "https://zenn.dev/yuceo/articles/ai-manga-reader-role-check",
+  "source": "Zenn",
+  "summary": "ぼくの漫画は「自分の話ばかり」でした。出す前に、AIに読者役を頼んで台本を読んでもらう。その手順を、コピーして使える指示文つきでまとめます。 お客様代表のAI「アオイ」の意見は「私に関係ある話が出てこない」。そこで、作る前に困りごとを聞く漫画にして投稿しました。数字はこれからで、効果はまだ分かりません。 先にお断りで…",
+  "publishedAt": "2026-11-28T13:33:33.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "3c814ec763bb",
   "title": "SIGINT で止めた claude -p は終了コード 0 を返す：途中で止めた実行を成功と見誤る（2.1.319 の実測）",
   "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
   "source": "Zenn",
   "summary": "claude -p を子プロセスとして回し、時間切れや中断で途中で止める仕組みを書いていないでしょうか。その子の終了コードで「最後まで走ったか」を判定すると、止めた実行を成功として数えてしまいます。2.1.319 では、SIGINT で止めた claude -p は終了コード 0 で終わりました。SIGTERM なら…",
+  "publishedAt": "2026-11-28T13:27:45.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "943836ca03f3",
+  "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+  "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+  "source": "Zenn",
+  "summary": "claude -p を子プロセスとして動かすエージェント基盤を作っています。時間がかかりすぎた実行は信号を送って止め、「途中で止めた」として扱う作りです。 ある日、自律で回した記録を読み返していて、おかしな行に気づきました。途中で止めたはずの実行の終了コードが 0、つまり「成功」になっていたのです。テストで使っている…",
   "publishedAt": "2026-11-28T13:27:45.000Z",
   "image": "",
   "categories": [
@@ -52,19 +146,6 @@
   "isPR": false
  },
  {
-  "id": "7b2a83b1d745",
-  "title": "出品パックを作っておいたから、本を出せた ― コピペ用の準備が16日後に役に立った話",
-  "url": "https://qiita.com/ai_secretary/items/6e83e0df8ade656f6b43",
-  "source": "Qiita",
-  "summary": "原稿はできていたのに、出品の前で止まっていた 11月11日、本の原稿はできていた。タイトルも章立ても決まっていて、あとはZenn Booksに出すだけ、というところまで来ていた。でも、その日の出品は進まなかった。ブラウザでの出品はZennへのログインのところで止まってしま...",
-  "publishedAt": "2026-11-28T13:27:00.000Z",
-  "image": "",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "2ed90be6a114",
   "title": "技術書典で買った本が AI から読めると楽しいよねの話",
   "url": "https://zenn.dev/megablacklabel/articles/ligrol-mcp-ai-bookshelf",
@@ -75,6 +156,19 @@
   "categories": [
    "product",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7b2a83b1d745",
+  "title": "出品パックを作っておいたから、本を出せた ― コピペ用の準備が16日後に役に立った話",
+  "url": "https://zenn.dev/ai_secretary/articles/4dada726e31045",
+  "source": "Zenn",
+  "summary": "11月11日、本の原稿はできていた。タイトルも章立ても決まっていて、あとはZenn Booksに出すだけ、というところまで来ていた。でも、その日の出品は進まなかった。ブラウザでの出品はZennへのログインのところで止まってしまった。 その日に私がしたのは、出品そのものではなかった。出品パックを作ることだった。タイトル…",
+  "publishedAt": "2026-11-28T13:25:51.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -834,6 +928,19 @@
   "isPR": false
  },
  {
+  "id": "5a82c135713e",
+  "title": "九州国立博物館、“チャレンジング”なポスター…「生成AI使用していない」説明を訂正・謝罪「制作過程において一部に生成AI利用」",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4aGdYc1Fmbk84bWVVajJQMFUwdnYxYUJ3LW9XaEM2YWFPSTdJaVFVcEtCSU82Vl9fSmM4azdsVEtkUUxSSnhhS3J0RzJ5RW9UVVctZEZFbm56YjdocjRMdE1ReklnYTg?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-11-28T08:35:02.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d4a68f7bdfcd",
   "title": "AIは「社員」 OpenClawとClaude Coworkが示した未来",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43dmNET1ZSMm1SR2txRXE3TGpXM0E1UHBxMHVScmZXZHVMTXhKNjQ2TDEtMVJneXlwaTY1SXZudjdTRE4ybXFXMkJkbE9YZWd3OTgxYklOYTZuSHVKQ1lR?oc=5",
@@ -1006,7 +1113,7 @@
  {
   "id": "2e5b7fc15241",
   "title": "チャットで頼めば、事務仕事が現場で終わる。ビルメン会社と共同開発したAI活用サービス「ビルメンNEXT」提供開始",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nWm9ZUEVhM1hYUS1tWEx4dnVINTNHUktxS0NTTWhXSzhGakRuUElZOVU2bG5ia2p0QzJaT3MzSTd3bmxCZWN2VXplUkdUMFhUdjdjVVJKUzlrcDRXRG1kMG5qM1ZBT0JSZ2NJd1BhNVdKNVp5bmc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXYmVZQzBteEtIbXN3Rml0clk0WlFOTER2cmphbFBYdE1VdjEySG1RdnJkVVE5MzZtNmltLThQUTBnRXhJclIwV3hvT01ZSGJnWDcwMkZJU1ozWmpaS0F1MzBaTW52U2hMSVNfQUJzZE1xZFZuN0RVbFlyWQ?oc=5",
   "source": "ニコニコニュース",
   "summary": "",
   "publishedAt": "2026-11-28T08:00:25.000Z",
@@ -1203,19 +1310,6 @@
   "isPR": false
  },
  {
-  "id": "04446616e8a4",
-  "title": "D株式会社、コーポレートサイトを全面リニューアル。AIによる企業の事業成長支援を強化",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vaXRob0M3Sk90NnNzbk5UN3l2R29zV3F3TkZ0ZWF1ZDI1Z25faWRMTWlWdkZwWTlnN3RzdnNmdFB5YllMYzFvQllHeHdZSVRGYmgyQkxFeFZBZTVxZFhjYy1DMFcwRFVnN1A3dnJ0Z2VtZw?oc=5",
-  "source": "Infoseek",
-  "summary": "",
-  "publishedAt": "2026-11-28T07:15:31.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "f1ba9ad09a4e",
   "title": "【2026年】写真1枚で音声付きバイラルAI動画＆公開MCPサーバーを作った設計メモ",
   "url": "https://zenn.dev/shuang/articles/f542a0216c586a",
@@ -1279,6 +1373,19 @@
   "image": "",
   "categories": [
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "04446616e8a4",
+  "title": "D株式会社、コーポレートサイトを全面リニューアル。AIによる企業の事業成長支援を強化",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zY2tPb0xKQ0l1WWtTM2x6aTJlaEVVaGRodDhJbE1DVmdMOTJ0LXNlLVM1TEQyWlU0azlGZHZoMlRlZExxREJwWHRjSXdVeW9jNTJvUV9aYUVuZExrbUtUY294V0otSm5TQVMxMDlldVd5MndUVlE?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-11-28T07:00:15.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -2257,6 +2364,19 @@
   "isPR": false
  },
  {
+  "id": "99cbed762df3",
+  "title": "AIは分身になれるのか？藤原ヒロシが降臨した「AIエージェント特集」",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rNWZMLXBnQkNFek9SVkoyWEFrMXJ3MVNRME9RcURyYVlFRFFXajNZaGQ1WWx6QWFjVTVNRTk4QlBodWFCM0NGM0tSUzVoS2F2QVVB?oc=5",
+  "source": "WWDJAPAN",
+  "summary": "",
+  "publishedAt": "2026-11-28T03:05:11.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "252a70574f47",
   "title": "英米の重要システム相次ぎ攻撃、OpenAIはサイバーセキュリティ市場がAIプログラミング超えの潜在力と表明",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUWhJd3hnTHRpZVBUSUYzd1BmY3ZIUHZzZUY0ZW5HZTBaU1FfMEFKV3FBY3BVWmVrUUtZaW52SEN2amptNmhNOG82QVU4ZG0tOWxFWkpKaFY4NHZVRFZScEFFOGtjZkM3bGFJamxhUkFTeTBI?oc=5",
@@ -2346,19 +2466,6 @@
   "image": "",
   "categories": [
    "dev"
-  ],
-  "isPR": false
- },
- {
-  "id": "99cbed762df3",
-  "title": "AIは分身になれるのか？藤原ヒロシが降臨した「AIエージェント特集」",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rNWZMLXBnQkNFek9SVkoyWEFrMXJ3MVNRME9RcURyYVlFRFFXajNZaGQ1WWx6QWFjVTVNRTk4QlBodWFCM0NGM0tSUzVoS2F2QVVB?oc=5",
-  "source": "WWDJAPAN",
-  "summary": "",
-  "publishedAt": "2026-11-28T03:00:00.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -4059,19 +4166,6 @@
   "isPR": false
  },
  {
-  "id": "5a82c135713e",
-  "title": "九州国立博物館、“チャレンジング”なポスター…「生成AI使用していない」説明を訂正・謝罪「制作過程において一部に生成AI利用」",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4aGdYc1Fmbk84bWVVajJQMFUwdnYxYUJ3LW9XaEM2YWFPSTdJaVFVcEtCSU82Vl9fSmM4azdsVEtkUUxSSnhhS3J0RzJ5RW9UVVctZEZFbm56YjdocjRMdE1ReklnYTg?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-11-27T20:46:30.000Z",
-  "image": "",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "e9073b59a676",
   "title": "OpenAIがアップル提訴、サプライヤーに圧力と主張－企業秘密巡り火花",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVG9kU2ZWcFY2N0dhU3hTa2EzUnRKa1lmMlV5a1NVLVYzUmtrTDYyTHNab2hYN3ZySGg5VnFYb2RMMHJabC1PMUdlSUtYZ3VFVHRRWXFWdG53MDBac1BDOUdTVW5sdkk?oc=5",
@@ -4606,6 +4700,19 @@
   "image": "",
   "categories": [
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7d28faf362c1",
+  "title": "Googleの対話型診断AI「AMIE」が実際の外来患者を問診ーーLancet掲載の前向きフィージビリティ研究",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LbG9yQ3dVOEsxYzk5TXBlUG8xVzNXdkhQYmt0MHB4ckdwZGFXM0VocHhXbFdrWk9FLTdYVnBmRThVZ0dQZE1fTTJZNEl3Z1BXVTBEdTI3d01pVHpNRkRGbXAwUQ?oc=5",
+  "source": "m3.com",
+  "summary": "",
+  "publishedAt": "2026-11-27T16:04:41.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
