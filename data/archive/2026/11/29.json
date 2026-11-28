@@ -1,5 +1,18 @@
 [
  {
+  "id": "50c2085d9658",
+  "title": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
+  "url": "https://zenn.dev/sponge841841/articles/2026-11-21-inkling-2-mini-looped-transformer",
+  "source": "Zenn",
+  "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しました。 さらに、刺繍やオリジナルキャラクターを中心としたア…",
+  "publishedAt": "2026-11-28T18:19:41.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "b26856aa6827",
   "title": "AIエージェントに日常タスクを任せるときに気をつけている3つのこと",
   "url": "https://qiita.com/MidasBeaumont/items/f3ab46a8280d5a56552e",
@@ -75,6 +88,33 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ab5ac80ccf45",
+  "title": "機微情報を外部AIに送らないための、入力とAPIの設計",
+  "url": "https://zenn.dev/legacytoolsdev/articles/0c328923130eec",
+  "source": "Zenn",
+  "summary": "こんにちは、k-wadaです。 たとえば来店予約システムにAIを組み込むとき、僕が最初に決めたいのは、顧客に何を入力してもらうかです。予約変更が予約番号と希望日時で済むなら、変更理由を尋ねる必要はありません。「変更理由」という欄を一つ設けるだけで、顧客がそこに書いた病歴まで企業が預かることになります。 この記事で扱う…",
+  "publishedAt": "2026-11-28T17:15:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b8c408e5ae9c",
+  "title": "さくらのAI Engine×さくらのVPSで構築する「動かし続ける」自律型ログ監視＆インシデント要約基盤",
+  "url": "https://zenn.dev/toma_engineer4/articles/1ee054086c2462",
+  "source": "Zenn",
+  "summary": "LLM APIを活用したプロトタイプ開発は容易になりましたが、実運用において「24時間365日安定して動かし続ける」フェーズでは以下の課題に直面します。 運用コストとレイテンシの予測不能性: サーバーレス構成のコールドスタートや、従量課金APIの無制限な呼び出しによるコストスパイク セキュリティ・データガバナンス: …",
+  "publishedAt": "2026-11-28T17:09:07.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
   ],
   "isPR": false
  },
