@@ -13,6 +13,59 @@
   "isPR": false
  },
  {
+  "id": "93cee5bf4dd8",
+  "title": "CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した",
+  "url": "https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall",
+  "source": "Zenn",
+  "summary": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(Sandeep Dhuri, 2026-11, arXiv:2611.27112)という論文を見つけた。 Claude Code・Codex CLI・Gemi…",
+  "publishedAt": "2026-11-29T14:50:53.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bde4c18e3eee",
+  "title": "AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計",
+  "url": "https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d",
+  "source": "Zenn",
+  "summary": "同じ請求書をAIエージェントに3回読み取らせて、3回とも金額が合っていたとします。では、会計日付が締め済みの期間に入っている請求書を、その日付のまま登録しないことまで確かめられたでしょうか。 私なら、この二つは別のテストにします。同じ請求書を繰り返し読むテストでは、そのケースで結果がどの程度安定するかを見ます。締め済…",
+  "publishedAt": "2026-11-29T14:50:45.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "dff67324673f",
+  "title": "ローカルLLMのRAGはGPUなしでどれだけ遅いか（VRAM 8GB・VRAM 4GB・CPU）",
+  "url": "https://zenn.dev/beijiro/articles/local-rag-speed-gpu-cpu",
+  "source": "Zenn",
+  "summary": "社外に出せない資料をAIに読ませたいので、全てローカルで完結するRAGを構築しました。 GPUとCPUそれぞれのスペックでどれだけの時間がかかるのか知りたかったので、実際に計測してみました。 2台のPCで、GPUを使った場合とCPUだけの場合を測って比べました。 GPUなしでも動きます。ただし登録は9〜16分ほどかか…",
+  "publishedAt": "2026-11-29T14:46:10.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e2b0657012cd",
+  "title": "台本作家は、さくらのAI Engine。猫の声で日英の縦動画を作る仕組みに「笑い」を足すまで",
+  "url": "https://zenn.dev/nanako1129/articles/6638f490caa07f",
+  "source": "Zenn",
+  "summary": "個人でゲームを作って、「にゃんこAIゲームズ」というアカウントで公開しています。 作るのは、深海ホラーや、Windows95風のミステリー、宇宙開発ゲーム、それから飼い猫を尾行するゲームなど。小さなゲームばかりです。 作ったら、知ってもらいたい。でも、SNSで広めるには、短い縦動画を何本も出し続ける必要があります。 …",
+  "publishedAt": "2026-11-29T14:29:03.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "379177f949b1",
   "title": "AIを教室に導入し、トレーニング効果の向上に注力する。",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONm9VZ0FNUm0tMzBxT2xmV2hNVXlqUmN2QTM3cnpQUU9CXzluMTlwcWhqaE1tSENodVZpSGpBSDFKVDc2R1Rkd21OLWU4Q3lxbmEtdno5WDFlYUI5TzBpMFk5cV9vbWJkdE1ZOHBQc1NoSmJndW1kRTFMV2toNXBSSQ?oc=5",
@@ -92,6 +145,19 @@
   "isPR": false
  },
  {
+  "id": "06b30d835199",
+  "title": "LlamaIndexでPythonのRAGを作る｜最小構成の組み方",
+  "url": "https://zenn.dev/nyanchutech/articles/44103e27cf51f2",
+  "source": "Zenn",
+  "summary": "この記事は、個人ブログ「nyanchu's Tech Blog」で公開した記事を、Zenn向けに整えたものです。 元記事: RAG（検索拡張生成）という言葉はさんざん見かけるのに、自分で組んだことはまだありませんでした。Claude APIやOpenAI APIを叩くだけなら慣れてきたので、次は「手持ちのデータに質問…",
+  "publishedAt": "2026-11-29T14:00:36.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d4f2209bb0a6",
   "title": "2027年の気候変動対策におけるAI：買い手は正味の環境便益の証明を求める",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenNDNm51SWE4SXRKTHBwYURmMGpMeVdqd3h1V2NVZkRuaVR0SXRBUTdIT1ZMNW5wSnhlOXBIMjdKT09KMDFUZUlsQ3dXRWdla3UzMWFuS1JfZ1NGdVhiUDZRcU12cTUwM1BCcklnNjdrTGVsR0pySURveFZkOXdQVEtDNTRESUJ3T0U0S0dfU0dFLTlOektxRVNCbU12QQ?oc=5",
@@ -131,6 +197,33 @@
   "isPR": false
  },
  {
+  "id": "60e7e3cb6e0b",
+  "title": "LoopCD-Logitsを26Bループ型MoEで600問手動監査：ループ7→0・打ち切り-54%・合計時間短縮",
+  "url": "https://zenn.dev/coldservelabs/articles/b53f13dbda77b0",
+  "source": "Zenn",
+  "summary": "Thinking Machines Lab の Inkling-2-Mini（26B パラメータ、128エキスパート、中間層を3回ループ実行する Looped MoE）は、32GBメモリのローカル環境でも非常に強いモデルです。 一方で、ループ型モデルは「わからない問題」に当たると同じ思考をぐるぐる回り続け、トークン上…",
+  "publishedAt": "2026-11-29T13:30:22.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "9cfd3591c7fd",
+  "title": "Mac mini で Strata + Qwen3.8-Flash-Next 環境を構築し、OpenCode から接続する",
+  "url": "https://zenn.dev/st_little/articles/setup-strata-on-mac-mini-m4-pro",
+  "source": "Zenn",
+  "summary": "自宅の Mac mini（Apple M4 Pro / ユニファイドメモリ 64GB） をローカル LLM サーバー化し、メイン作業機である Windows 11 PC の OpenCode から LAN 経由でコーディングエージェントとして利用する環境を構築しました。 推論ランチャーには Strata、モデルには …",
+  "publishedAt": "2026-11-29T13:16:29.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "f731b5938046",
   "title": "虚偽説明？またGeminiでGoogleアカBAN報告、「想定外」として調査へ",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUkNWamtWeUtnNmdpVmpyWEJaRkI2Mm1HRFFlSzgwVG5kcVE3Wjd6NzJ6eFl1eFN2Zy1oMnJUeXpwTHdQWXRpOGZUSXUzZmdEN3ZvN0hWaHVlTVVuS2hxekpRcXJ1ZHdnbTh3M2oyUkV0b1NMMTdvUDlBY0ZidTZLONIBhgFBVV95cUxQMi1DS21mZGNoTHNHNG1QTzRIb2JwTEtsVEl6bllZZ2ZkVTRSZFRZcWV5dEdBdks3WGJHdzBlaXJZcm1KUzlhR0g0Zjc3Mi1yNkt5ZVNfNjB3VUdRREdqRHc2ZC1fdzB5YlIyUTVqdDZKMnFmOG9JMFRXTnd6T0s3ZU1udGRCdw?oc=5",
@@ -146,7 +239,7 @@
  {
   "id": "8dd62599f76e",
   "title": "OpenAIのGPU契約は、AMD株の市場見通しを変えるか",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWZYaWFsYzhRVmhuSEdQMHNlM3VXMDhuOGNCLXdXMjJ1RzBuUzlnYkdSMW83WXpJdnh6a3I0MEd5d0xGX1RnSzdJdmp5ZXFfVGNwR0ZrT21LTWtSa0ZKSWR4bzF4MEJPbmtPc1kwNGk0SDluamRxclFQRUNYQW5pdjduakh4MUcyYXV2a2JmWHRVdWVGMXdjOTlSUGtraWJzOXZXUnhXeWpKY0Q0UUHSAa4BQVVfeXFMTXlmWGlhbGM4UVZobkhHUDBzZTN1VzA4bjhjQi13VzIydUcwblM5Z2JHUjFvN1l6SXZ4emtyNDBHeXdMRl9UZ0s3SXZqeWVxX1RjcEdGa09tS01rUmtGSklkeG8xeDBCT25rT3NZMDRpNEg5bmpkcXJRUEVDWEFuaXY3bmpIeDFHMmF1dmtiZlh0VXVlRjF3Yzk5UlBra2liczl2V1J4V3lqSmNENFFB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUW5GVFNzSmllUDJmTjRkTGRhUFVGS3NZVV9sVDlHTDl6YVBvdE84THZGcEdUdnBXanJsSEFacmNpSnpWSzR4VWRrRGpWVk9palg0b1ZZWWFjd3dNQy1ubHNJcnVTMFE1UjNBVzB0NjhTRzZ0YXo2YXlEcTE2SFl1N3d4QzJBYko2X1RYODBTWWlzYnpmRVVYb2NxNDgxbWZZMnBmTzIzTULSAa4BQVVfeXFMTXlmWGlhbGM4UVZobkhHUDBzZTN1VzA4bjhjQi13VzIydUcwblM5Z2JHUjFvN1l6SXZ4emtyNDBHeXdMRl9UZ0s3SXZqeWVxX1RjcEdGa09tS01rUmtGSklkeG8xeDBCT25rT3NZMDRpNEg5bmpkcXJRUEVDWEFuaXY3bmpIeDFHMmF1dmtiZlh0VXVlRjF3Yzk5UlBra2liczl2V1J4V3lqSmNENFFB?oc=5",
   "source": "Simply Wall St",
   "summary": "",
   "publishedAt": "2026-11-29T13:13:46.000Z",
@@ -185,6 +278,20 @@
   "isPR": false
  },
  {
+  "id": "dd95bb7c69d8",
+  "title": "Colab と Vast.ai でローカルLLMを動かすアプリを一晩で作った",
+  "url": "https://zenn.dev/koheip/articles/llm-harness-colab-vastai",
+  "source": "Zenn",
+  "summary": "Qwen などのローカルLLMを試してみたいのに、手元のPCのGPUが弱くて動かせない。かといって Colab や Vast.ai でGPUを借りると、毎回セットアップをやり直すのが面倒です。 そこで、借りたGPUで「ローカルLLM」を動かすためのハーネス（道具）を、Claude と一緒に一晩で作り、アプリにしました…",
+  "publishedAt": "2026-11-29T12:33:29.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d7221d81dd80",
   "title": "【小学5年生でもわかる】差分プライバシーってなに？",
   "url": "https://qiita.com/mrmrmr/items/c043a39c9c14fa2e0e17",
@@ -195,6 +302,33 @@
   "categories": [
    "policy",
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e457595e72d7",
+  "title": "Strands Decider v2をColab無料T4で試した：答えを出さず確率だけ返す判断モデル",
+  "url": "https://zenn.dev/shibatamago_dev/articles/strands-decider-v2-hands-on",
+  "source": "Zenn",
+  "summary": "AWSのStrandsチームが2026年11月23日に公開した「Strands Decider v2」を試してみました。 Strands Deciderは、文章を生成するLLMではありません。こちらが与えた選択肢の中から1つを選び、それぞれの確率を返す「判断モデル（system oneモデル）」です。1回のforwa…",
+  "publishedAt": "2026-11-29T12:16:59.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "57c74e661b80",
+  "title": "週刊 ローカルLLM＆AIコーディングツール更新まとめ（11/21〜11/27）",
+  "url": "https://zenn.dev/girigiri_se/articles/78ab8d922658a0",
+  "source": "Zenn",
+  "summary": "ローカルLLMとAIコーディングツールの1週間の更新を、使い始めた立場で整理しています。 今週は Open WebUI に大きめの更新があり、自分の環境にも関係する内容でした。 対象期間は 2026年11月21日（土）〜11月27日（金）（日本時間）です。 Open WebUI v0.13.5 はセキュリティ修正を含…",
+  "publishedAt": "2026-11-29T12:09:56.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -2173,6 +2307,19 @@
   "isPR": false
  },
  {
+  "id": "b4624ce01b13",
+  "title": "Sakana AIが自社事前学習シリーズ「Sawara」を発表 — Smallを12月に学習開始、順調なら2027年春に重み公開",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aLWt3dy1qMXZ2NkhXNkFTUTRwdEZMVDFTZExydGFReDdPdW9QYVB5dTBlZ2RwTnNIUlVn?oc=5",
+  "source": "Howl.Link",
+  "summary": "",
+  "publishedAt": "2026-11-29T03:05:00.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "f81a6365a9b7",
   "title": "AI企業の評価額上位30社に日本企業は0社 米投資会社の一覧で見える、お金の集まる先（いけとも） - エキスパート",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1hTYXZVSnJOQmxQUFI3b1NnME8wekF2S2VaNEcwaFh1TVhwYks1NVY3UGJlWDJzc3piMUtrOUJuYndGbnJTMHFIM0lPUWxiVjJkZlljUE1WdVRqVm1NUXcxY3hJcTJTMjdaRzZ1OTRYQ1pzbFVNUXFLa1ppNTAwSFhTakVvUktT?oc=5",
@@ -2797,8 +2944,8 @@
  },
  {
   "id": "dc8865ec1040",
-  "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選(4/4)",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUV1RnbG5lTV9aVlBUOXhwSEhVeGpELVpFVmNsYk5TSWlIdHJ3LVB1Z3hFbUdjRDkxOGlqNDV5WVIwdGRPY1kxZFlpZTJnSW4tbUVHREVSY1RIM2k3?oc=5",
+  "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kbGtyN2hJVnVZYlpoT0xqQlp3cUJUQm5iT21pTW0wMGEyZS1WSGNwTFhCZGtKbTU4NENtSzAwckkwWFFtMGlGQWNvNVViXzl1b3dj?oc=5",
   "source": "ビジネス+IT",
   "summary": "",
   "publishedAt": "2026-11-29T01:00:00.000Z",
@@ -3875,7 +4022,7 @@
  {
   "id": "8db0ce0b9f88",
   "title": "（ＡＩの時代）ＡＩ生成曲、水際で防ぐ ＪＡＳＲＡＣ「管理対象外に」 虚偽届は違反",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2lsWVJibGdERDFKMjk5MXE2SjJ2dEJ1bTYwUHVLRUV4ZkQ5REVaUXB3bWVfbEdVdk1ycDU5MWhGa1lvLUtROEg5N2lpTGVzb3VaTHlubGpFQVJOU1lvX1huU2VSUmU1ZDFSX3BKODJSQU80RFZ3RWlnaFF1M0NfNWpndDlkMTFsZlE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
   "source": "朝日新聞",
   "summary": "",
   "publishedAt": "2026-11-28T20:00:00.000Z",
