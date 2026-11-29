@@ -1,5 +1,111 @@
 [
  {
+  "id": "f1c6f2ef9e1f",
+  "title": "情報漏えいの入口を技術でふさぐ：テストデータの仮名化、S3/GCSの公開設定監査、CTログでの資産洗い出し、項目単位の暗号化🔐",
+  "url": "https://qiita.com/quantumaisafeguard/items/7383fede9d7f0e948d7f",
+  "source": "Qiita",
+  "summary": "この記事について 個人情報の漏えいの入口のうち、エンジニアが手を動かしてふさげるものを5つ選び、確認のコマンドと直し方をまとめました。 テスト環境に置かれた本番データ（検出と仮名化） クラウドの保存場所の公開設定（S3／Cloud Storage） 長く使われていない認...",
+  "publishedAt": "2026-11-29T09:26:16.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "43896d526ad1",
+  "title": "PHP2Shell・Java4Shell・NGINX HTTP/2：AI時代のパッチ運用を、棚卸し・暫定策・検証の手順で整理する",
+  "url": "https://qiita.com/quantumaisafeguard/items/ec582976f8f65ce5a5ce",
+  "source": "Qiita",
+  "summary": "2026年の秋、PHP（PHP2Shell）、Java（Java4Shell）、NGINX（HTTP/2）に、認証なしの RCE につながり...",
+  "publishedAt": "2026-11-29T09:19:07.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "56600a7eb31e",
+  "title": "Fish Audio Live 3の186ms相槌とGPT-6.2 Solの半額設定から見る、2026年末のAPI推論コスト設計",
+  "url": "https://qiita.com/yoxi957/items/0a6276ba5856e2c6e782",
+  "source": "Qiita",
+  "summary": "2026年11月のモデル更新を追っていると、単純なベンチマーク競争よりも「応答レイテンシの分離」と「トークン単価の半額化」が設計上の主戦場になっていることが見えてきます。 1. 全二重音声AIの「186 ms」は何を測っているのか 11月10日に公開された Fish Au...",
+  "publishedAt": "2026-11-29T09:08:47.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "151c213ce6dc",
+  "title": "サイト改善AIエージェント『プロパゲートAI』を無料リリース",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RNndMcEhHcGplZFdrYTl1ZHJvNGx6MzR2YXBTdUdNRTZXdG5TUHVTSHhHdldvOU9VNlJnb015eXpmM2pwSWpob3d5NmNrWkp6eVJGU2ZJQVB2LTRWbVRQNFpJbHh4Ti1aTGc?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-11-29T09:07:11.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "db0a0d049483",
+  "title": "Mac Studio標準機のローカルAIは毎秒50トークン、高速モデルなら実用圏に届いた",
+  "url": "https://qiita.com/pitaspot/items/c029c2c1e06d6bb26e10",
+  "source": "Qiita",
+  "summary": "📰 今日の注目記事 元記事：GPU 4枚の自作サーバーより安く済んだMac Studioで、ローカルAIはどこまで動くか試した（youtube.com） 野市零の動画。AIサーバー用にGPUを4枚買って自作中だが、コーディングと動画編集に4年使ったM1 Macの...",
+  "publishedAt": "2026-11-29T09:06:50.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7c4c6c51547b",
+  "title": "【今週のAIツール・ニュース総まとめ】AIエージェント「Claude Duet」が日本展開/Claude Code・ChatGPT・Antigravityの新機能/新動画生成AI「MAGI-2」",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2MGwtdENfWlkxTFA0ZzZvVy1JMHVVcldYRlJpOTdxS2h3V2theUZFcDFxOUlTR1I4NGkxdEFUamFZSUh1OHV5eU1VNFRsRHJ5LTNRSm9LQVlVRGJPX3lxWHBSQkRITjBINWZfckotYWJXWUhrcVFqbkJB?oc=5",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-11-29T09:05:33.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "98e6a2ba6626",
+  "title": "韓国、高価格スマホ・AIサブスク料に押された家計…月間情報通信費が初の18万ウォン突破",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5cXV2QnJSUFhmcFFFNUZPaUlVdHMzZEFnWHJ4Z0RDMU5HbU5fUWQxY1hqZERDQkRJZ0dBeFFuTWEybHAwTThDUE5abGcwUFhBa0FtSUppTl9rTHpBSnh1dl96bkpOWTRwMmczMjl4RU1DTkpQ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-11-29T09:05:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c17e63c7942d",
+  "title": "ChatGPTに写真を渡したら、シェアしたくなるGIFができた",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHeDUtYmwwektEQjItWjRIaVE2ZmQtcldhemZUQXd3dU13c0M3UjFzTEl1V0M1c1VrRThtTWx6dHF4ZGFrcXFVQXVHazJ2X0xjQjV3R2t3TXZvaDN0cktBQ21XaVprdHNNaDh3Nkh3?oc=5",
+  "source": "ライフハッカー",
+  "summary": "",
+  "publishedAt": "2026-11-29T09:00:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "01327c1f566b",
   "title": "AIシアター作品制作連携プロンプト集（マスターフロー ①〜⑦）",
   "url": "https://qiita.com/EasyCording/items/1eefbe9226b441310232",
@@ -156,6 +262,19 @@
   "categories": [
    "infra",
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "601f5842c0d7",
+  "title": "「トランプ帰れ！」フィリピンで「AI抗議デモ」245人拘束 マニラで見た米中半導体覇権争いの最前線（FNNプライムオンライン）",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KNFNOV2haZlNGZzJTY3JaUC1zdVUyN0d4OFpHcnhqX1dDNC1SQVMwaVY2b3k4U3hpTDl4OE56RFg0UTZiMTMycUpSeDRDal92bTYzazc5RDF1WEJINl95ZGRkcDIwMmd2eWRweXNn?oc=5",
+  "source": "ｄメニューニュース",
+  "summary": "",
+  "publishedAt": "2026-11-29T08:00:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -1191,6 +1310,19 @@
   "isPR": false
  },
  {
+  "id": "337446d179f6",
+  "title": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBad2dHZWhsT1RyVVRLUUtuS1M5SjlLckF1dHMzX2VZVW9SODFtTGZlb2REV2hiaS01QjdhYXNIVlBwdHZUVVlNaHo4cnNrSVd3QVd2QXduQ1NsZU1FSHhFMVdVTzM3M283dUE?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-11-29T03:00:02.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": true
+ },
+ {
   "id": "c21692ec822c",
   "title": "グーグルのスマートウォッチ「Pixel Watch 5」はGemini連携が便利！ 賢くなったAI機能を総チェック (1/2)",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kVFdvNGlINnpVOHdBc2dsWV85MmxJQWJhbThXRUkyYlFwZmJVVkI0aU9iOEgyX0tBZnpLUWEycEJINFRFa0ZYN3phSEsySGY4a2dweg?oc=5",
@@ -1200,19 +1332,6 @@
   "image": "https://ascii.jp/img/2026/11/29/4558378/s/238e7f41a50636f9.jpg",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "337446d179f6",
-  "title": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
-  "url": "https://ascii.jp/elem/000/004/455/4455961/?rss",
-  "source": "ASCII.jp",
-  "summary": "",
-  "publishedAt": "2026-11-29T03:00:00.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "product"
   ],
   "isPR": false
  },
@@ -1286,8 +1405,8 @@
  },
  {
   "id": "dc8865ec1040",
-  "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選（ビジネス＋IT）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tQlE4MFZ3X3ZLa2hjZ2pxZFRXNnRuQ3lZSnFXUE1oWkRiOHFKaHhMc2V0MDZmN2hMcnlLSEU4ZHB0YU8zUE5ERUgtdnNCR0hCOXRlOHpqbkgzaWZ6d0xFNVpjZHdTc2ZHWXdJTnlzR05xc0tncEpLWVNCamVkSUE?oc=5",
+  "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選 (ビジネス＋IT)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnBhTEZvOFF3ZDk5X0ljR0FEbVdoSGJyVEJOQXl1RDI5VEg5dDFIWXNNV1hhSGdFZkJpNHZyYjMxMDBfZzduODJlZDlDY21zeWdwb0VCb3VQa0tfZkExalhNTjJJb0piMWZ4VVJXVHdMZjZwSUl4WS1UNHRYN2lBRXpaWDRBNlFtYWp3X2hn?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-11-29T02:40:06.000Z",
@@ -2511,6 +2630,20 @@
   "isPR": false
  },
  {
+  "id": "d8f43f6a7fc3",
+  "title": "【画像】Google「Gemini Canvas」、Webアプリやクイズを作成できる4つの活用法を紹介 1/5",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvVkRSV1NkOTRQMzBSSVB1ck5DUDNuUjdwYkZuNDFRampDWlAybEI4Q1Bfa1ZPaFZHTGt3a0UtYTEzQ2UxMXN4SV9pOFJCUHlHQTFEV3N4SmtZRkFiOVRUd0dWQ0xnTUY2ZWhHdHA3WVdsVzctNXpDX3pzRUk?oc=5",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-11-28T22:00:00.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "89a17dd40439",
   "title": "ソレハナンデモナイ：存在しないパズル",
   "url": "https://qiita.com/lemonIN/items/185207d11408cc681062",
@@ -2567,7 +2700,7 @@
   "title": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
   "url": "https://zenn.dev/laiken/articles/20261129-still-human-analysis",
   "source": "Zenn",
-  "summary": "この記事は、LTの準備でAIと交わした議論の記録をもとに、AIがまとめたものです。数値は2026年11月21日時点の調査に基づきます。 2026年11月28日、Tableau巣鴨会というイベントで「まだ人間が分析してるの？」というLTをした。時間内に話せたのは、準備の議論のごく一部である。議論は11月1日のAIとの対…",
+  "summary": "この記事は、LTの準備でAIと交わした議論の記録をもとに、AIがまとめたものです。数値は2026年11月21日時点の調査に基づきます。 2026年11月28日、Tableauコミュニティの勉強会で「まだ人間が分析してるの？」という5分のLTをした。5分で話せたのは、準備の議論のごく一部である。議論は11月1日のブレイ…",
   "publishedAt": "2026-11-28T21:20:56.000Z",
   "image": "",
   "categories": [
@@ -2775,7 +2908,7 @@
  {
   "id": "8db0ce0b9f88",
   "title": "（ＡＩの時代）ＡＩ生成曲、水際で防ぐ ＪＡＳＲＡＣ「管理対象外に」 虚偽届は違反",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2lsWVJibGdERDFKMjk5MXE2SjJ2dEJ1bTYwUHVLRUV4ZkQ5REVaUXB3bWVfbEdVdk1ycDU5MWhGa1lvLUtROEg5N2lpTGVzb3VaTHlubGpFQVJOU1lvX1huU2VSUmU1ZDFSX3BKODJSQU80RFZ3RWlnaFF1M0NfNWpndDlkMTFsZlE?oc=5",
   "source": "朝日新聞",
   "summary": "",
   "publishedAt": "2026-11-28T20:00:00.000Z",
