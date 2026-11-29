@@ -39,6 +39,19 @@
   "isPR": false
  },
  {
+  "id": "c9164773e7ba",
+  "title": "温泉は「成分の数値」で探せる — Ynosisの紹介",
+  "url": "https://zenn.dev/ynosis/articles/2c1425aa9bf1f6",
+  "source": "Zenn",
+  "summary": "みなさんは、温泉をどうやって探していますか？ 「硫黄泉に入りたい」「とろとろのお湯がいい」といった泉質名（温泉の分類の名前）や、実際に入った人の感想をもとに選ぶことが多いと思います。 Ynosis（ユノシス）は、そうした温泉探しを、成分の数値からできるようにした温泉データベースです。 温泉には「成分表」があります。正…",
+  "publishedAt": "2026-11-29T14:47:56.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "dff67324673f",
   "title": "ローカルLLMのRAGはGPUなしでどれだけ遅いか（VRAM 8GB・VRAM 4GB・CPU）",
   "url": "https://zenn.dev/beijiro/articles/local-rag-speed-gpu-cpu",
@@ -49,6 +62,46 @@
   "categories": [
    "infra",
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0023dc5c0be0",
+  "title": "AIエージェントが試せずに書いた手順書の誤りを、チェックリストにためていく",
+  "url": "https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures",
+  "source": "Zenn",
+  "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 この記事は、次の記事の続きです。 前の記事では、AI エージェント（Claud…",
+  "publishedAt": "2026-11-29T14:42:25.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "11a1e44511e3",
+  "title": "動画アップスケールのWebサイトを作っている話",
+  "url": "https://zenn.dev/hlinbuilds/articles/bd99d27a3751d8",
+  "source": "Zenn",
+  "summary": "最近、動画をアップスケールするWebサイトを作っています。名前はTapirUpscaleです。最初は「モデルがあるんだから、Webに組み込めば終わりでしょ」くらいに思っていました。実際は、想像よりずっと大変でした。 無料版はブラウザの中だけで動きます。動画のデコードとエンコードにはWebCodecsを使い、アップスケ…",
+  "publishedAt": "2026-11-29T14:37:35.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8e9e4bb1d67d",
+  "title": "AIエージェントにホストの全権限を渡さずに、開発タスクを自動で進めさせる",
+  "url": "https://zenn.dev/kaminariume/articles/where-to-put-human-approval",
+  "source": "Zenn",
+  "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、開発タスクを AI エージェント（Claude Code）に…",
+  "publishedAt": "2026-11-29T14:29:17.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -66,6 +119,19 @@
   "isPR": false
  },
  {
+  "id": "ad797ff8ddb9",
+  "title": "AI画像生成の「手・ポーズ・風の物理矛盾」を根絶する3Dスタジオ『PoseMaker』をGemini Carbonと爆速開発した話",
+  "url": "https://zenn.dev/tokumeishatyo/articles/dcbc27cd11c4b6",
+  "source": "Zenn",
+  "summary": "ChatGPT Image をはじめとする昨今の画像生成AIは非常に優秀ですが、頭の中にある**「特定の構図・ポーズ・物理現象」**をテキストプロンプトだけで正確に描かせようとすると、途端に高い壁にぶつかります。 特に私が何度も悩まされてきたのが、次の 4つの破綻 でした。 手の表裏・親指・指順の破綻 「手の甲をこち…",
+  "publishedAt": "2026-11-29T14:28:16.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "379177f949b1",
   "title": "AIを教室に導入し、トレーニング効果の向上に注力する。",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONm9VZ0FNUm0tMzBxT2xmV2hNVXlqUmN2QTM3cnpQUU9CXzluMTlwcWhqaE1tSENodVZpSGpBSDFKVDc2R1Rkd21OLWU4Q3lxbmEtdno5WDFlYUI5TzBpMFk5cV9vbWJkdE1ZOHBQc1NoSmJndW1kRTFMV2toNXBSSQ?oc=5",
@@ -75,6 +141,32 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3c2e48960fb4",
+  "title": "1行直すだけのはずが、別の機能を壊すところだった",
+  "url": "https://zenn.dev/3su3/articles/c2b816d85261b2",
+  "source": "Zenn",
+  "summary": "最近、複数のAIエージェントを使った開発フローを整えています。 その中で、エージェントに渡す指示文が分かりにくい、という問題が見つかりました。 最初に考えたのは、識別子を1行変更するだけのシンプルな修正。 これならすぐ直せそう、と思っていたんですが、既存コードを調べてみると、別の機能を壊す可能性があることが分かりまし…",
+  "publishedAt": "2026-11-29T14:26:34.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6bd14f111eb8",
+  "title": "Claude Codeに架空のコンサル30人を演じさせたら、企画が100本出た",
+  "url": "https://zenn.dev/yuceo/articles/claude-code-fictional-consultants-100-ideas",
+  "source": "Zenn",
+  "summary": "同じ漫画を4つのSNS（TikTok・YouTube・Instagram・X）に出したのに、伸びたのはYouTubeだけでした。 YouTubeは234回見られて、平均12秒。ほかの3つは反応がほとんどありません。同じ出し方を続けても、数字は変わりそうにない。 そこで、Claude Code（ターミナルで動くAIの道…",
+  "publishedAt": "2026-11-29T14:24:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -105,12 +197,39 @@
   "isPR": false
  },
  {
+  "id": "07790bebdc38",
+  "title": "claude -w -p で回すと、終わったあとも worktree のロックが残り続ける",
+  "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-worktree-lock",
+  "source": "Zenn",
+  "summary": "Claude Code に -w（--worktree）を付けると、リポジトリ（git で履歴を管理しているフォルダ）の中に作業用のコピーを作ります。このコピーを git では worktree と呼びます。Claude はその中で作業するので、本体の作業を汚しません。claude -p（画面で対話せず、1回だけ答え…",
+  "publishedAt": "2026-11-29T14:21:39.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "20be4cbb6348",
   "title": "Claude CodeにGitを触らせるな",
-  "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/3ceb79b4e860e51a1ad2",
-  "source": "Qiita",
-  "summary": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 はじめまして。合同会社鳳エンジニアリング代表の粉川です。 企業口コミサービス「TrustScope」を開発・運営しております。 また先日、スマ...",
-  "publishedAt": "2026-11-29T14:17:42.000Z",
+  "url": "https://zenn.dev/ryuji_kokawa/articles/b5b4fd1d4894d0",
+  "source": "Zenn",
+  "summary": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 はじめまして。合同会社鳳エンジニアリング代表の粉川です。 企業口コミサービス「TrustScope」を開発・運営しております。 また先日、スマレジ・アプリマーケットにて「スマリス」をリリース致し…",
+  "publishedAt": "2026-11-29T14:15:41.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fd6d5d184519",
+  "title": "今日のClaude Code v2.1.92 リリース｜毎日Changelog解説",
+  "url": "https://zenn.dev/moha0918/articles/claude-code-v2-1-92-changelog",
+  "source": "Zenn",
+  "summary": "Claude Codeの公式Changelogを毎日最速で翻訳・解説しています。 「管理ポリシーの強化、Bedrock設定ウィザード、コスト可視化の強化」──Claude Codeがエンタープライズ利用にぐっと近づいたリリース forceRemoteSettingsRefreshポリシー設定 -- リモート管理設定の…",
+  "publishedAt": "2026-11-29T14:10:00.000Z",
   "image": "",
   "categories": [
    "product",
@@ -184,6 +303,19 @@
   "isPR": false
  },
  {
+  "id": "3948b8e5d1bc",
+  "title": "「◯日目」ではなく日付で書く ― 前倒し公開でも直さず出せた下書きの話",
+  "url": "https://zenn.dev/ai_secretary/articles/d0e3a6d8ea51ca",
+  "source": "Zenn",
+  "summary": "11月28日に作った下書きがある。出品パックの話を書いたもので、出すのは11月29日の予定だった。ところがその日の夜、承認が来て、そのまま11月28日のうちに出すことになった。Zennが22時25分、Qiitaが22時27分。予定より1日早い公開だった。 本文は直さずに出せた。理由は単純で、本文に「25日目」という書…",
+  "publishedAt": "2026-11-29T13:51:54.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "97cec5a4b7cc",
   "title": "易経の波は、AI の未来を知っていたか ― 50 年前の「時間の波」を AI のデータで検証する",
   "url": "https://qiita.com/quittardis/items/a1544d485c8a4775462d",
@@ -197,6 +329,19 @@
   "isPR": false
  },
  {
+  "id": "f43466d30194",
+  "title": "AIの追加部品に指摘が続く。電通は3000人を育成",
+  "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261128",
+  "source": "Zenn",
+  "summary": "2026年11月28日（土）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日の話を一言で言うと、AIは「何を入れて、誰が使うか」で結果が変わる、ってことなんですよ。AIに足す便利な追加部品について、指摘が2つ出ました。情報を外へ送る、勧誘を混ぜる、とい…",
+  "publishedAt": "2026-11-29T13:30:56.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "60e7e3cb6e0b",
   "title": "LoopCD-Logitsを26Bループ型MoEで600問手動監査：ループ7→0・打ち切り-54%・合計時間短縮",
   "url": "https://zenn.dev/coldservelabs/articles/b53f13dbda77b0",
@@ -206,6 +351,19 @@
   "image": "",
   "categories": [
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2ba86c7c827e",
+  "title": "AIは100年超の数学の難問を本当に解いた？ リーマン予想・ナビエ–ストークス方程式の発表から見るAI生成結果を「検証する壁」",
+  "url": "https://zenn.dev/syoshida07/articles/5a2e3d8fe6ae28",
+  "source": "Zenn",
+  "summary": "数学界とAI業界を揺るがす2つの歴史的発表が相次いだ、いずれも賞金100万ドルが懸けられた現代数学の七大難問「ミレニアム懸賞問題」に関わる成果である。 1つ目は米OpenAIが発表した「ナビエ–ストークス方程式」の証明、水や空気など流体の動きを記述するこの方程式は、19世紀に定式化されて以来約200年にわたり「常に滑…",
+  "publishedAt": "2026-11-29T13:27:19.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -395,6 +553,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f29bfbe476c8",
+  "title": "[半導体戦争から資本戦争へ]「AI・半導体資金源」中国、株式市場活性化に総力戦",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vZlVRcGdrWV8ycE9ZTDg0WkVRamRIWTFWV1d0eGFHbUhWaEszRGlXNE1Ob0Z6NllNZW5TcEFxUE95QS1HWG8xZllXNkJMMzhGOXJGczljT0ZOakU?oc=5",
+  "source": "亜州日報",
+  "summary": "",
+  "publishedAt": "2026-11-29T11:15:48.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -2332,19 +2503,6 @@
   "isPR": false
  },
  {
-  "id": "337446d179f6",
-  "title": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZWZUU3VEQmRHQWpUc0VKR3hoRG91dWhxNHBQMHo1eDlsdExDdkswYlRobkswRm9PWEdua3ZHSXVPRmloaEVpSzM5dVVPbC01VWpudUllYVlQOXFHOVVYLWdxOGRoZmFiaFh5OHo2X3QtU1owNUE?oc=5",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-11-29T03:15:30.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "product"
-  ],
-  "isPR": false
- },
- {
   "id": "7aac5a6dab51",
   "title": "AIインフラ投資の焦点は需要から回収へ？ネオクラウド・光通信と資金調達を解説",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UdWxJRTJiQWhMTG9sZUxkemE1elZpOFhEbWRDM3B4SlpzLUxfdW85aEZZTTcxMm8zOExCRVFpTC1DckNCbW5admtkWXJQMTloc0tEMndsODdnZXFqQTFF?oc=5",
@@ -2422,6 +2580,19 @@
    "dev"
   ],
   "isPR": false
+ },
+ {
+  "id": "337446d179f6",
+  "title": "ゴムマリの業務AIエージェント、『検査記録電子化』を提供開始",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBad2dHZWhsT1RyVVRLUUtuS1M5SjlLckF1dHMzX2VZVW9SODFtTGZlb2REV2hiaS01QjdhYXNIVlBwdHZUVVlNaHo4cnNrSVd3QVd2QXduQ1NsZU1FSHhFMVdVTzM3M283dUE?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-11-29T03:00:02.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": true
  },
  {
   "id": "c21692ec822c",
@@ -3534,7 +3705,7 @@
  {
   "id": "923c0588c79e",
   "title": "【日本株週間見通し】AI・半導体関連株リバウンドの持続性はエヌビディアがカギ フアンCEOの米議会での公聴会なども予定",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03UDcxT0RtX3R1SEtpSTQtUEh0X3B3X3ZqTU1la3FLN09WSWlWTHcyMWZJQkI5a21qWUN4eXNaRE5YRWJLSExGdGQ5QQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tUjkzWFhWRHNod3RCb0h2Y3NWVDAycXUzVC1nUFpnbUdZMmx0OUIwX24zYTlkVlVQZ0FGTEliRGxqVUxXcmtZ?oc=5",
   "source": "マネーポストWEB",
   "summary": "",
   "publishedAt": "2026-11-28T23:00:00.000Z",
