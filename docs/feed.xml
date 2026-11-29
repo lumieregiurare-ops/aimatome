@@ -5,7 +5,7 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-11-29T16:00:25.678Z</updated>
+  <updated>2026-11-29T16:30:27.777Z</updated>
   <author><name>AI matomechatter</name></author>
   <entry>
     <title>仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える</title>
@@ -15,32 +15,11 @@
     <summary>Qiita ／ はじめに AIでコードを書く時間が短くなったとき、私たちは何をもって「開発が速くなった」と判断しているのでしょうか。 その数字から、ソフトウェアエンジニアの役割まで小さくなったと判断できるのでしょうか。 AIに渡す仕様を詳しく書けば、生成されるコードの品質が上がるという話...</summary>
   </entry>
   <entry>
-    <title>「超知能AIが誕生すれば99.99％の確率で人類は滅ぶ」 20歳の現役東大生がAIの開発停止を訴える切実な理由（写真1）</title>
-    <link href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9uYzF6LTJFbDJTTHBONWdQNS04S1o4My1VNWRaQW5WeXZsUjlOSEtPcjNVN2gtbWlSajM1YlJxSVU1N2lVOVdLOHBVT19YdVBScUF2RGVleUQ0cEN3LTd1THFuVFZEMXJKbEE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#0bc534e0ac89</id>
-    <updated>2026-11-29T15:21:40.000Z</updated>
-    <summary>デイリー新潮</summary>
-  </entry>
-  <entry>
     <title>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表</title>
     <link href="https://www.publickey1.jp/blog/26/mcp39.html"/>
     <id>https://aimatome.gamelab.website/#bcb6ab00b0af</id>
     <updated>2026-11-29T15:08:08.000Z</updated>
     <summary>Publickey ／ Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはA…</summary>
-  </entry>
-  <entry>
-    <title>話題のChatMateの添付攻撃をOpenClawで試してみた</title>
-    <link href="https://zenn.dev/petittomato/articles/openclaw-chatmate-attack"/>
-    <id>https://aimatome.gamelab.website/#c2a241c0f177</id>
-    <updated>2026-11-29T15:02:58.000Z</updated>
-    <summary>Zenn ／ メールに添付されたドキュメントへ隠したコードを、AIエージェントに実行させられる。そんな攻撃がMicrosoft 365 Copilotで実際に成立し、CVE-2026-32193として修正されました。ChatMateと呼ばれるこの攻撃は、48,000ドルの報奨が支払われた実在の製品に対するものです。どう動作するのか…</summary>
-  </entry>
-  <entry>
-    <title>設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った — 機械で消せた物と、消せなかった物</title>
-    <link href="https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types"/>
-    <id>https://aimatome.gamelab.website/#6860595f00a1</id>
-    <updated>2026-11-29T15:01:18.000Z</updated>
-    <summary>Zenn ／ 筆者は日本の大手メーカーの研究開発職で、製造の現場に 2 年、研究開発に 5 年いる。そこで見てきたのは、知りたい事が文書のどこかに書いてあるのに、要る時に引き出せない場面だ。かつては 1 つの現象を腰を据えて調べる時間があり、その記録が細かく残っている。人手が足りない今は、原理から理解する時間が減ったと感じる。残さ…</summary>
   </entry>
   <entry>
     <title>[みんなのケータイ]「クラシル」アプリの対応でSiri AIが調理アシスタントに進化</title>
@@ -62,34 +41,6 @@
     <id>https://aimatome.gamelab.website/#f45d9d3f9c71</id>
     <updated>2026-11-29T14:53:02.000Z</updated>
     <summary>Qiita ／ 「Qiitaって、動画を貼れないんですよね。」 アプリの動きを見せたいとき、画面録画をGIFにして貼るしかありません。ところが Qiitaの画像は1ファイル10MBまで。ffmpegのオプションを調べて書き出し、サイズを確認して、超えていたら fps を下げてもう一度……。...</summary>
-  </entry>
-  <entry>
-    <title>CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した</title>
-    <link href="https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall"/>
-    <id>https://aimatome.gamelab.website/#93cee5bf4dd8</id>
-    <updated>2026-11-29T14:50:53.000Z</updated>
-    <summary>Zenn ／ Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(Sandeep Dhuri, 2026-11, arXiv:2611.27112)という論文を見つけた。 Claude Code・Codex CLI・Gemi…</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計</title>
-    <link href="https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d"/>
-    <id>https://aimatome.gamelab.website/#bde4c18e3eee</id>
-    <updated>2026-11-29T14:50:45.000Z</updated>
-    <summary>Zenn ／ 同じ請求書をAIエージェントに3回読み取らせて、3回とも金額が合っていたとします。では、会計日付が締め済みの期間に入っている請求書を、その日付のまま登録しないことまで確かめられたでしょうか。 私なら、この二つは別のテストにします。同じ請求書を繰り返し読むテストでは、そのケースで結果がどの程度安定するかを見ます。締め済…</summary>
-  </entry>
-  <entry>
-    <title>ローカルLLMのRAGはGPUなしでどれだけ遅いか（VRAM 8GB・VRAM 4GB・CPU）</title>
-    <link href="https://zenn.dev/beijiro/articles/local-rag-speed-gpu-cpu"/>
-    <id>https://aimatome.gamelab.website/#dff67324673f</id>
-    <updated>2026-11-29T14:46:10.000Z</updated>
-    <summary>Zenn ／ 社外に出せない資料をAIに読ませたいので、全てローカルで完結するRAGを構築しました。 GPUとCPUそれぞれのスペックでどれだけの時間がかかるのか知りたかったので、実際に計測してみました。 2台のPCで、GPUを使った場合とCPUだけの場合を測って比べました。 GPUなしでも動きます。ただし登録は9〜16分ほどかか…</summary>
-  </entry>
-  <entry>
-    <title>台本作家は、さくらのAI Engine。猫の声で日英の縦動画を作る仕組みに「笑い」を足すまで</title>
-    <link href="https://zenn.dev/nanako1129/articles/6638f490caa07f"/>
-    <id>https://aimatome.gamelab.website/#e2b0657012cd</id>
-    <updated>2026-11-29T14:29:03.000Z</updated>
-    <summary>Zenn ／ 個人でゲームを作って、「にゃんこAIゲームズ」というアカウントで公開しています。 作るのは、深海ホラーや、Windows95風のミステリー、宇宙開発ゲーム、それから飼い猫を尾行するゲームなど。小さなゲームばかりです。 作ったら、知ってもらいたい。でも、SNSで広めるには、短い縦動画を何本も出し続ける必要があります。 …</summary>
   </entry>
   <entry>
     <title>AIを教室に導入し、トレーニング効果の向上に注力する。</title>
@@ -134,32 +85,11 @@
     <summary>Qiita ／ AIを毎日使うようになったので、1回あたりと全体でどれくらい電力を使うのかを整理した。自戒を込めて。 先にキーワードを出す。 1回あたりの電力（Wh） データセンター全体の電力（TWh） 推論と学習 PUE（電力使用効率） 推計と実測 1. 単位 最初に単位をそろえる...</summary>
   </entry>
   <entry>
-    <title>LlamaIndexでPythonのRAGを作る｜最小構成の組み方</title>
-    <link href="https://zenn.dev/nyanchutech/articles/44103e27cf51f2"/>
-    <id>https://aimatome.gamelab.website/#06b30d835199</id>
-    <updated>2026-11-29T14:00:36.000Z</updated>
-    <summary>Zenn ／ この記事は、個人ブログ「nyanchu&#39;s Tech Blog」で公開した記事を、Zenn向けに整えたものです。 元記事: RAG（検索拡張生成）という言葉はさんざん見かけるのに、自分で組んだことはまだありませんでした。Claude APIやOpenAI APIを叩くだけなら慣れてきたので、次は「手持ちのデータに質問…</summary>
-  </entry>
-  <entry>
     <title>「できた」と「任せられる」は違う――日常業務テストが映したAIエージェントの現在地｜Soichi Noguchi</title>
     <link href="https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpcUNNd000TUdBbGE3R1k0LUdiUmgtekIxSE9peTRPVmc1Mkt5UUJXeEdKZTc3Z0lvdHc0?oc=5"/>
     <id>https://aimatome.gamelab.website/#31ad9a3f5a97</id>
     <updated>2026-11-29T13:58:17.000Z</updated>
     <summary>Howl.Link</summary>
-  </entry>
-  <entry>
-    <title>LoopCD-Logitsを26Bループ型MoEで600問手動監査：ループ7→0・打ち切り-54%・合計時間短縮</title>
-    <link href="https://zenn.dev/coldservelabs/articles/b53f13dbda77b0"/>
-    <id>https://aimatome.gamelab.website/#60e7e3cb6e0b</id>
-    <updated>2026-11-29T13:30:22.000Z</updated>
-    <summary>Zenn ／ Thinking Machines Lab の Inkling-2-Mini（26B パラメータ、128エキスパート、中間層を3回ループ実行する Looped MoE）は、32GBメモリのローカル環境でも非常に強いモデルです。 一方で、ループ型モデルは「わからない問題」に当たると同じ思考をぐるぐる回り続け、トークン上…</summary>
-  </entry>
-  <entry>
-    <title>Mac mini で Strata + Qwen3.8-Flash-Next 環境を構築し、OpenCode から接続する</title>
-    <link href="https://zenn.dev/st_little/articles/setup-strata-on-mac-mini-m4-pro"/>
-    <id>https://aimatome.gamelab.website/#9cfd3591c7fd</id>
-    <updated>2026-11-29T13:16:29.000Z</updated>
-    <summary>Zenn ／ 自宅の Mac mini（Apple M4 Pro / ユニファイドメモリ 64GB） をローカル LLM サーバー化し、メイン作業機である Windows 11 PC の OpenCode から LAN 経由でコーディングエージェントとして利用する環境を構築しました。 推論ランチャーには Strata、モデルには …</summary>
   </entry>
   <entry>
     <title>虚偽説明？またGeminiでGoogleアカBAN報告、「想定外」として調査へ</title>
@@ -183,32 +113,18 @@
     <summary>innovaTopia</summary>
   </entry>
   <entry>
-    <title>Colab と Vast.ai でローカルLLMを動かすアプリを一晩で作った</title>
-    <link href="https://zenn.dev/koheip/articles/llm-harness-colab-vastai"/>
-    <id>https://aimatome.gamelab.website/#dd95bb7c69d8</id>
-    <updated>2026-11-29T12:33:29.000Z</updated>
-    <summary>Zenn ／ Qwen などのローカルLLMを試してみたいのに、手元のPCのGPUが弱くて動かせない。かといって Colab や Vast.ai でGPUを借りると、毎回セットアップをやり直すのが面倒です。 そこで、借りたGPUで「ローカルLLM」を動かすためのハーネス（道具）を、Claude と一緒に一晩で作り、アプリにしました…</summary>
-  </entry>
-  <entry>
-    <title>Strands Decider v2をColab無料T4で試した：答えを出さず確率だけ返す判断モデル</title>
-    <link href="https://zenn.dev/shibatamago_dev/articles/strands-decider-v2-hands-on"/>
-    <id>https://aimatome.gamelab.website/#e457595e72d7</id>
-    <updated>2026-11-29T12:16:59.000Z</updated>
-    <summary>Zenn ／ AWSのStrandsチームが2026年11月23日に公開した「Strands Decider v2」を試してみました。 Strands Deciderは、文章を生成するLLMではありません。こちらが与えた選択肢の中から1つを選び、それぞれの確率を返す「判断モデル（system oneモデル）」です。1回のforwa…</summary>
-  </entry>
-  <entry>
-    <title>週刊 ローカルLLM＆AIコーディングツール更新まとめ（11/21〜11/27）</title>
-    <link href="https://zenn.dev/girigiri_se/articles/78ab8d922658a0"/>
-    <id>https://aimatome.gamelab.website/#57c74e661b80</id>
-    <updated>2026-11-29T12:09:56.000Z</updated>
-    <summary>Zenn ／ ローカルLLMとAIコーディングツールの1週間の更新を、使い始めた立場で整理しています。 今週は Open WebUI に大きめの更新があり、自分の環境にも関係する内容でした。 対象期間は 2026年11月21日（土）〜11月27日（金）（日本時間）です。 Open WebUI v0.13.5 はセキュリティ修正を含…</summary>
-  </entry>
-  <entry>
     <title>Google、Gemini性能向上は「再帰的自己改善」 DeepMind CEOが説明</title>
     <link href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkVOT0VSX3BnNnVjOVZnWXhjVW5KM1hOVlRxWFlPR3lua0NTdEFOd09xY0tRT3pPTGcwTUxKYXRHVWx5ajAteVB0RTg0VUY1bUpmUjUxR1lBbG9zTUtGZmpGMXpUOEhpRnpWRFpZYTRaTVpWeTdmb0xIb1NhWjBZYTIzdFY0VzdiSzVYbzlraHR5aERfNEhUTWhRMVB3My0wLVN1a1pLRERFRmRTaloxSFFUNHpGNzVXYlk0bw?oc=5"/>
     <id>https://aimatome.gamelab.website/#b2153b64683a</id>
     <updated>2026-11-29T12:04:14.000Z</updated>
     <summary>디지털투데이</summary>
+  </entry>
+  <entry>
+    <title>FoxBrain v2.1 - 鴻海の31B LLM、台湾主権AIベンチ総合2位と導入時の注意点</title>
+    <link href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vZTgyX3BHSTV1bGxjbWo3NHZXd3RlSTd3YkZzcDlNWGEwWm1zeTM0X01KODc4blp6WXM5RDhnLUJ0ZkhWUUZwbl9YZHhLQjNXcE1zajJkajVDSzJKdHJLOWhyeU8yaDg?oc=5"/>
+    <id>https://aimatome.gamelab.website/#ba660ff2e569</id>
+    <updated>2026-11-29T11:36:14.000Z</updated>
+    <summary>TECH NOISY</summary>
   </entry>
   <entry>
     <title>生成AIによって「士業」の仕事が見直されるのでは？という意見に、公務員も影響を受けるのでは？という疑問が出たが、現実はそう簡単ではなさそう</title>
@@ -251,13 +167,6 @@
     <id>https://aimatome.gamelab.website/#538d438ee32f</id>
     <updated>2026-11-29T10:55:00.000Z</updated>
     <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>EmposyがERP導入判断とAI活用の知見を発信するERP開発通信を開設</title>
-    <link href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CWmJ2cWJpb0pnVTNJcDN1Q1FOeVpkWExQSjZYTk42TUlQbHdpazZ5VWJscUJNamd3RU45WUdmOTBvOXZJaEE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#f4f185e0bba8</id>
-    <updated>2026-11-29T10:50:39.000Z</updated>
-    <summary>Dellows News</summary>
   </entry>
   <entry>
     <title>AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測</title>
@@ -356,5 +265,96 @@
     <id>https://aimatome.gamelab.website/#53af6991c0bb</id>
     <updated>2026-11-29T09:33:55.000Z</updated>
     <summary>Zenn ／ 前回の記事では、公開ベンチマークのスコアが意思決定に使いにくい理由の1つとして、「トークン単価で比べると実コストを見誤る」ことを挙げました。では、そもそも各社の公式価格は今どうなっているのか。本記事では、OpenAI・Anthropic・Google・DeepSeek の公式価格ページから14モデルの価格を取得し（取…</summary>
+  </entry>
+  <entry>
+    <title>サイト改善AIエージェント『プロパゲートAI』を無料リリース</title>
+    <link href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9RNndMcEhHcGplZFdrYTl1ZHJvNGx6MzR2YXBTdUdNRTZXdG5TUHVTSHhHdldvOU9VNlJnb015eXpmM2pwSWpob3d5NmNrWkp6eVJGU2ZJQVB2LTRWbVRQNFpJbHh4Ti1aTGc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#151c213ce6dc</id>
+    <updated>2026-11-29T09:07:11.000Z</updated>
+    <summary>PR TIMES</summary>
+  </entry>
+  <entry>
+    <title>【今週のAIツール・ニュース総まとめ】AIエージェント「Claude Duet」が日本展開/Claude Code・ChatGPT・Antigravityの新機能/新動画生成AI「MAGI-2」</title>
+    <link href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YeEZuZVpBUTcwY0xaUjFDczNmMUkyeXNGLWRzLWhPMXQ3RGVDZi1NWk9pcTNQeVFleE5EYkNDWTFOWTQzbFpPOE5yRDBNYi1RZ0x2Nm5fc2pPRkcwRUd3?oc=5"/>
+    <id>https://aimatome.gamelab.website/#7c4c6c51547b</id>
+    <updated>2026-11-29T09:05:33.000Z</updated>
+    <summary>ライブドアニュース</summary>
+  </entry>
+  <entry>
+    <title>韓国、高価格スマホ・AIサブスク料に押された家計…月間情報通信費が初の18万ウォン突破</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFB5cXV2QnJSUFhmcFFFNUZPaUlVdHMzZEFnWHJ4Z0RDMU5HbU5fUWQxY1hqZERDQkRJZ0dBeFFuTWEybHAwTThDUE5abGcwUFhBa0FtSUppTl9rTHpBSnh1dl96bkpOWTRwMmczMjl4RU1DTkpQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#98e6a2ba6626</id>
+    <updated>2026-11-29T09:05:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>ChatGPTに写真を渡したら、シェアしたくなるGIFができた</title>
+    <link href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBHeDUtYmwwektEQjItWjRIaVE2ZmQtcldhemZUQXd3dU13c0M3UjFzTEl1V0M1c1VrRThtTWx6dHF4ZGFrcXFVQXVHazJ2X0xjQjV3R2t3TXZvaDN0cktBQ21XaVprdHNNaDh3Nkh3?oc=5"/>
+    <id>https://aimatome.gamelab.website/#c17e63c7942d</id>
+    <updated>2026-11-29T09:00:00.000Z</updated>
+    <summary>ライフハッカー</summary>
+  </entry>
+  <entry>
+    <title>【ADE】グリッド形式のエージェント管理ツール【PAWAgents】</title>
+    <link href="https://zenn.dev/uynet/articles/e8a3bb0b026b1e"/>
+    <id>https://aimatome.gamelab.website/#280ad4d7e7ac</id>
+    <updated>2026-11-29T08:52:19.000Z</updated>
+    <summary>Zenn ／ 近年のAIを使用した開発ではほとんどコードを読むということが無くなってきました。 ではその浮いた分の時間をチャットに全振りしよう、という発想で、エージェント管理に特化したものを作ろうと考え、プロジェクトを横断してエージェントを管理することのできるADEツールPAW Agentsを制作しました。 各セルをセッションとし…</summary>
+  </entry>
+  <entry>
+    <title>公開ベンチマークのスコアが、あなたの意思決定に使えない5つの理由</title>
+    <link href="https://zenn.dev/tokenbenchlab/articles/e6812898e9f4c2"/>
+    <id>https://aimatome.gamelab.website/#52217d8f2632</id>
+    <updated>2026-11-29T08:51:02.000Z</updated>
+    <summary>Zenn ／ 新しいモデルが出るたびに、ベンチマークのスコアとリーダーボードの順位が話題になります。しかし「スコアが高いモデルを入れたのに、現場のタスクではいまいちだった」という経験は珍しくありません。これは偶然ではなく、公開ベンチマークの構造的な弱点として研究でも繰り返し指摘されています。本記事では、一次資料（論文・公式ブログ）…</summary>
+  </entry>
+  <entry>
+    <title>メモリーもSSDもグラボも無理なら、自作PCは電源でもアップグレードすんぞ！</title>
+    <link href="https://ascii.jp/elem/000/004/455/4455982/?rss"/>
+    <id>https://aimatome.gamelab.website/#1b6bf9a8a0ee</id>
+    <updated>2026-11-29T08:45:00.000Z</updated>
+    <summary>ASCII.jp ／ AIブームの影響で、メモリーにSSD、グラボのどれもが高すぎて手が届かないなら、自作PCは電源でもアップグレードしておきましょう！ 電源こそPCの安定度の最大のカギ！ 電源は嘘つかない！</summary>
+  </entry>
+  <entry>
+    <title>ClaudeはAI研究を意図的に妨害しているのか？ Anthropicが疑惑を否定、公式資料と実験結果から検証</title>
+    <link href="https://news.google.com/rss/articles/CBMibEFVX3lxTE15VlFBMWgxRER4OTJpZTRGU1ZBN1JpemUwZU1qLVFPMks1U1ZEcnNfRjRWWFV0QVN4U1VHcWNDS1ctdVUtdzc2ckhya0hjOWpaTThwV05ITndmMFdCaUJqOHpHNVZvV2c4bk92eQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#4c00e56d5753</id>
+    <updated>2026-11-29T08:34:44.000Z</updated>
+    <summary>XenoSpectrum</summary>
+  </entry>
+  <entry>
+    <title>政府が来年から人工知能(AI)インフラ確保を越え、活用率と産業現場商用化に政策の重さを加える。 次世代グラフィック処理装置(GPU)6376枚を追加配分すると同時に、活用実績が低調な資源は回収し、国産..</title>
+    <link href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HMFVXdjdVY2VidEhnOE9lSzhyZDZjTWdIZWhXY2hqclZTSTNmaWJsd0lqQ1VYcGVUamh0STVLYmdLUWpnclhNNW1DVQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#854bcbbbf9d3</id>
+    <updated>2026-11-29T08:34:15.000Z</updated>
+    <summary>매일경제</summary>
+  </entry>
+  <entry>
+    <title>個人向けAIエージェントを使おう</title>
+    <link href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdnB3ajJxclhvNmNXNjRnQ0w2VkU5eUZXaWVKUE00Z3lFZGtaUm5fbzlkWlJtUGpRZy14QXRhSFBrblEyS1gyWW9LQ211dWZmZjhEWE5FZy1zLUNpR1Nv?oc=5"/>
+    <id>https://aimatome.gamelab.website/#750033bae6f5</id>
+    <updated>2026-11-29T08:25:27.000Z</updated>
+    <summary>日経クロステック</summary>
+  </entry>
+  <entry>
+    <title>AnythingLLM 実践：RAG 精度を高めるワークスペース設計とチューニング</title>
+    <link href="https://zenn.dev/flosslabs/articles/anythingllm-usage"/>
+    <id>https://aimatome.gamelab.website/#1c518b0e3531</id>
+    <updated>2026-11-29T08:24:51.000Z</updated>
+    <summary>Zenn ／ 第2回までで構築した AnythingLLM 環境に、実際のドキュメントを登録して運用する段階になると、「思ったより正確に答えてくれない」という壁に当たります。原因の多くは LLM の性能ではなく、RAG の仕組みを理解したうえでの設計が足りていないことです。本記事では、RAG の基本から、精度を左右する設定項目まで…</summary>
+  </entry>
+  <entry>
+    <title>学会の問い合わせ対応をAIに任せて、人は必要な分だけ見るようにした話</title>
+    <link href="https://zenn.dev/sho_ce_engineer/articles/inquiry-ai-handoff-design"/>
+    <id>https://aimatome.gamelab.website/#6767f523e591</id>
+    <updated>2026-11-29T08:23:41.000Z</updated>
+    <summary>Zenn ／ 医療系の学会というと、ドラマに出てくるような「スーツで決めたプロフェッショナルな集団が、ドロドロの権力争いをしている構図」を思い浮かべるかもしれません。 そういうものは一部（医師の学会など）にはあるのかもしれませんが、コメディカル（医療従事者）中心の学会では、少なくとも私は聞いたことがありません。 ほとんどの場合、皆…</summary>
+  </entry>
+  <entry>
+    <title>Claude Sonnet 4.5が11月30日に退役、Anthropicは退役前のAIに面談までしている</title>
+    <link href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5odm9uUmpsdEliYlB2R2M1QnY0WWpMeFdNbGR1YndSeW9fNEdCclN3RmdqTlJZUWVETGIxUjZ0eVRzQQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#0cdc6bc40cb8</id>
+    <updated>2026-11-29T08:21:43.000Z</updated>
+    <summary>shiritomo</summary>
   </entry>
 </feed>
