@@ -1,5 +1,97 @@
 [
  {
+  "id": "6908e2aba995",
+  "title": "LLM_SecurityProxy の keys: ルールを自作して、テストしてから使う",
+  "url": "https://qiita.com/Imohiyoko/items/228743897ca0a90cd5da",
+  "source": "Qiita",
+  "summary": "この記事は imohiyoko Advent Calendar 2026 の2日目の記事です。 はじめに LLM に渡す前に、秘密や個人情報をプレースホルダーに置き換えるローカルプロキシ LLM_SecurityProxy（以下 llmsp）を作っています。 前回の記事「...",
+  "publishedAt": "2026-12-01T17:17:56.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d2440cf94bb3",
+  "title": "AIコーディングエージェントに「紙細工」を追加するSkill「papercraft」:three.jsで作る飛び出す絵本の世界",
+  "url": "https://qiita.com/NagiPress/items/3a203f1534dc8d615b57",
+  "source": "Qiita",
+  "summary": "紙を切り抜いて組み立てたような質感の映像やサイトが、SNS上でたびたび話題になります。レイヤーになった紙が折り目からパタンと立ち上がる、あの独特の手触り感です。普通ならIllustratorやBlenderで時間をかけて作り込むようなビジュアルですが、これをAIコーディング...",
+  "publishedAt": "2026-12-01T17:15:59.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0d9ae1b06dfd",
+  "title": "月3,000リクエストの無料枠は、AIエージェントの“予備席”になれるか — さくらのAI Engineを定期タスクに組み込んで実測した記録",
+  "url": "https://zenn.dev/semjin/articles/e31a5f45cf5125",
+  "source": "Zenn",
+  "summary": "一度も呼ばれたことのない予備席は、検証されていないのと同じだ。 個人で運用しているAIエージェント基盤には、要約・分類・短文生成といった「下処理」を担うLLMの呼び出しが大量にあります。 下処理そのものは高度な推論を必要としませんが、止まると困る類のものです。 定期タスクがAPI障害で黙って失敗し続けると、気づいたと…",
+  "publishedAt": "2026-12-01T17:12:53.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c334c5194033",
+  "title": "お前らが AI と書いた記事がクソつまらん理由。",
+  "url": "https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689",
+  "source": "Qiita",
+  "summary": "この記事の内容 ・「AI 壁打ち」は、平凡を生みだす最悪の方法です。ひとの偏った意見、認識のズレ、本当に書きたかった事が容易に削られるからです。 ・合理性の果てにひとの意見は残りません。AI に意見を求めると、内容が一般化されて、最初は思いついてもいなかったことを書かさ...",
+  "publishedAt": "2026-12-01T17:03:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "09c6c237b341",
+  "title": "共有 Kiro Crew：チーム全体で使う 1 つの AI エージェントのワークスペース",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSDczRVcxMVBHR1ppRVVaMlhwWWJlNUxBeFJsVUhCR0NFTTNLMEYtSkphc1ppR0MyaWg3SWtOUDlQWWREN2VwWlBBUVVpbWdJQ1cyYzlkc2x3V0pSWEg3N3dR?oc=5",
+  "source": "Amazon Web Services",
+  "summary": "",
+  "publishedAt": "2026-12-01T16:40:34.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e5b3d7985e27",
+  "title": "HUNTER×HUNTERに学ぶLLMの拒否応答の無効化",
+  "url": "https://zenn.dev/tkaliiho/articles/1ce6ad33fbb5a9",
+  "source": "Zenn",
+  "summary": "本記事は「脆弱エンジニアの日常 Advent Calendar 2026」の2日目の記事です。 読者諸氏にとって、『HUNTER×HUNTER』で最も印象に残っているシーンはどこだろうか？ 私にとっては――タイトルからお察しの方も多いと思うが――断然、ネフェルピトーによるあのシーンである。 拒否するはずの相手から、拒…",
+  "publishedAt": "2026-12-01T16:20:55.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1568ddd75e4a",
+  "title": "日本語の自然文で聞くとキーワード検索が0件になる：gbrainとbigramを12問で比べ、検索をコアで持つと決めた",
+  "url": "https://zenn.dev/walkon/articles/7f99e8aa39b9f0",
+  "source": "Zenn",
+  "summary": "WalkOn（株式会社銭内堂）が作っているOSS「Coheads（コヘッズ）」の連載、第3話です。 リポジトリは開発中として公開しています（ ）。まだ試していただく段階ではありません。 資料と質問はすべて架空のもので、評価のスクリプトと結果はリポジトリの eval/search/ にあります。 事業者向けに書いた版は…",
+  "publishedAt": "2026-12-01T15:57:56.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4e0f06176b3c",
   "title": "LLMで編集できる .pptx を出力する実務メモ｜OOXML構造・Excel<rPh>・Shift_JIS対策",
   "url": "https://qiita.com/noah_mondayfile/items/c0cf44dae38d95f533d1",
