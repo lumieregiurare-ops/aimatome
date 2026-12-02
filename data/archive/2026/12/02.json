@@ -1,5 +1,217 @@
 [
  {
+  "id": "16a0c28fb011",
+  "title": "Pythonのfilecmpが価格表の差し替えを見落とす理由",
+  "url": "https://qiita.com/eiri_ai/items/fadefdac3a3bfce8e6a4",
+  "source": "Qiita",
+  "summary": "価格表を差し替えたか、ファイルサイズと更新時刻で見ることがあります。手元で試すと、9,800円と8,900円のCSVが、どちらも20バイト。更新時刻もそろえたら、Pythonの filecmp.cmp() は既定の設定で True を返しました。 僕なら、配布直前に承認済み...",
+  "publishedAt": "2026-12-02T03:26:02.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c42457f1d02e",
+  "title": "ChatGPTより先に、Claudeが腕に来た――Apple Watch公式アプリ、音声だけで会話開始",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkNWVhWEdNQkgwZzE2S0JOUm5KZ0N0N2lUOTA4dGt6RmtYQ2pxRXlwbTg0WnVsUXJybjJYbGZCUnh0QQ?oc=5",
+  "source": "shiritomo",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:22:21.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c26367039e35",
+  "title": "三菱UFJ、全従業員がAIを使いこなす企業へ変革 AWSと連携",
+  "url": "https://japan.cnet.com/article/35255702/",
+  "source": "CNET Japan",
+  "summary": "アマゾン ウェブ サービス（AWS）は米国時間12月1日、三菱UFJ銀行が約2500席のコンタクトセンターに、AIを使って顧客対応を支援するシステムを導入すると発表した。まず法人向けの問い合わせ窓口に導入し、個人向けにも段階的に広げる。具体的な導入時期は示していない。",
+  "publishedAt": "2026-12-02T03:20:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361973-file.jpg",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "aa056a07e947",
+  "title": "トラブル対応をAIに手伝ってもらうコツ――これまでの自動化と「AIエージェント」の正しい役割分担",
+  "url": "https://qiita.com/ASTRA_HB/items/8c1410eba8bea32995db",
+  "source": "Qiita",
+  "summary": "真夜中にスマホのアプリが突然つながらなくなったとします。 そんなとき、裏側を守るSREは起こされて、たくさんのエラー記録（ログ）やグラフを見比べながら「何が原因か」「どうすればすぐ直るか」を必死に探します。 第1回でお話しした「AIと裏方の仕事の2つの関わり方」のうち、今回...",
+  "publishedAt": "2026-12-02T03:19:44.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c210b6b6db16",
+  "title": "OpenAIのアルトマンCEO、AnthropicのアモデイCEOに続き超知能の「制限」を提唱",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRWllRVlQ4NlU2WUt4VlRsOWM1Z0dnWXF6SXR3WXp4allQc2lWM2F2c0VPdmN2cVEycUhoWmtpS0VabHFzejBDLTgzN3hNLWNIQmFwQVVRQ2FXZl9LaTVITUpyaGpJZkFY?oc=5",
+  "source": "マイナビニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:15:18.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "59475f0df68e",
+  "title": "JA向け生成AI活用基盤「報徳Hub」、導入50組織を突破。現場の知恵を全国の力に変える「共創AIインフラ」へ",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CV1RwYWNxVldNWHlnZ3phbEFyc2o1Ry1BX3BVYTh4OHhMRHBIYVhoajE1a3ZIVjJwRVN5WnZvM0VETWZPT254VHNJYnNQUHVyaGgyMkx0WFpabVBFT0pEZ0hMc1hfRmZHenpuZkV4ekRqNl94?oc=5",
+  "source": "Excite エキサイト",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:15:00.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "73bb01617553",
+  "title": "【解説】Geminiの11月の更新11項目、日本で使える機能と使えない機能を仕分ける",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05ODgzMldCMEdpNW1kWXhKVjJXdlVGY2w3WVlpdTY4WE5kMy1UQTJia1dka1hXem8yYUJYM2ZTamw1VzNEVmx2VlZTcGZuYnIydE5v?oc=5",
+  "source": "innovaTopia",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:12:56.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "dd41630b5736",
+  "title": "【初心者向け】fail-closed設計で学ぶ 安全性の低いコードが如何に危険か",
+  "url": "https://qiita.com/fukukei23/items/b979b7c85674ab5649ac",
+  "source": "Qiita",
+  "summary": "はじめに 公務員からIT業界に転職した私が、実務で最も衝撃を受けた概念の一つが 「fail-closed（フェイルクローズド）設計」 です。 公務員時代の私は「エラーが出てもとりあえず動くならOK」という感覚でシステムに向き合っていました。しかし実際の開発現場では、エラー...",
+  "publishedAt": "2026-12-02T03:08:34.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0466a43b51d7",
+  "title": "AIチャットがサクサク動く裏側のひみつ――GPUと待ち時間、お金のバランスを守るSRE",
+  "url": "https://qiita.com/ASTRA_HB/items/e52853f241362d095fc0",
+  "source": "Qiita",
+  "summary": "スマホでAIチャットに質問したとき、こんな経験はありませんか？ 「考え中…」のまま、なかなか返事が始まらない 返事がポツポツと少しずつしか出てこなくて、じれったい スピードは速いのに、なんだかちぐはぐな答えが返ってくる 第1回でお話しした「AIと裏方の仕事の2つの関わ...",
+  "publishedAt": "2026-12-02T03:07:59.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "615cd3eeb925",
+  "title": "米株高を追い風にAI・半導体へ資金集中【今日の市場はどう動いた？】",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3U29ta3VsalRncWowenlpOC1Ra3N0UDhOYkhzSWpBQ2xYdzIyMkx5WlVPSVVoZVdYUTJRRkEwdWVsd2x2MU1nUWNGQnN2eUZuei1tVTNOTnFiWEw2Y0VCdkh2LXI?oc=5",
+  "source": "Yahoo!ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:06:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d43a85b0a720",
+  "title": "住友化学、既存の半導体材料の売上高3倍に…「AI半導体の伸びが想定よりも加速している」",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9aYl9TYjRLZkJKS1JITVVkMFlhVVJMb285cEdNRGJYbXUwQUFwZEh2VlIyX3lFdFdTZHQzcU9ic3FHZw?oc=5",
+  "source": "ニュースイッチ by 日刊工業新聞社",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:01:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e61309331309",
+  "title": "MSI「Claw 8 EX AI+」、PC Gamerの高性能部門ベストに選出！ 8インチ携帯型ゲーミングPC",
+  "url": "https://ascii.jp/elem/000/004/457/4457082/?rss",
+  "source": "ASCII.jp",
+  "summary": "MSIの8インチ携帯型ゲーミングPC「Claw 8 EX AI+ CG3EM」が、PC Gamerの2026年版購入ガイドで高性能部門ベストモデルに選出された。Arc G3 ExtremeとArc B390 GPU、80Whrバッテリーを搭載。国際メディアアワードは29件に達し、性能とバッテリー持続力が評価されたとい…",
+  "publishedAt": "2026-12-02T03:00:00.000Z",
+  "image": "https://ascii.jp/img/2026/12/02/4559799/s/c9ab9e0eb4f26f16.jpg",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f1d6c3bb30a1",
+  "title": "ＡＩに「恋愛相談」や「テスト作成」！？ 中学生の９割が利用、アンケートで分かった「大人顔負けの活用術」 【岐阜新聞デジタル×岐阜市立青山中学校】",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMajY5am96bTJwb3hhQnFvWTlWVm5VcHUxSWY4OUtWS1hoR19RQUMxdnlzOVZhbTN1SEFfMlFNNUkzNmY1MTVTUEt4eUV1SWRUT1hwX2dR?oc=5",
+  "source": "岐阜新聞デジタル",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:00:00.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "83ed3c6f0e06",
+  "title": "東証前引け 日経平均は続伸 一時1400円高、米ハイテク株高でAI・半導体株に買い",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hTTFWQ0pHVXlpTDdSNWJuckxZRHZ0RUVEeTd3bk1IZEhselVPN2ljeGFzYVJ0akxyVVlFNzJSOGRNTUtvWDJRVE1mMTJzVERReTVhTmZsRVJ1aTFuZjJTTG93Vnc3ZGgyck9pbw?oc=5",
+  "source": "日本経済新聞",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:55:53.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a2b712d3c285",
+  "title": "ノーベル物理学者 ジェフリー・ヒントン氏が「AIを優しく育てよ」と語るワケ",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pWUdqcXVsRkJPOGdEdUdOdzhyRmFIT0FqTmlkd09lR1ZqdWxnUEdpRHpiTzNKc1MyWDFWRXVoRTZRYzR0Rjlqa2l4OExFaGFwTW1Z?oc=5",
+  "source": "ビジネス+IT",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:55:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "351dc1d2ff81",
+  "title": "日経平均、一時1400円超高 米AI株高が波及し6万1000円台回復",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VTnEyNnh3ci1SQXRGUFNRWlZfeHlJcTBMa29JRWJfZExrLTZZcHRtQThhXzlicjNrN2hZRmlUSmp3emFJdnRNTzh4TnNZQmdmejdpLTNFTXJrdkw4b3pBWWNDVTdfR0s5TDZ2NHRSVzZUYndz?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:55:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "dacd6e31175b",
   "title": "SAPジャパン、標準AIエージェントを一般提供--新UX「Joule Work」や開発基盤も展開",
   "url": "https://japan.zdnet.com/article/35255697/",
@@ -117,6 +329,19 @@
   "isPR": false
  },
  {
+  "id": "0861c3b12f1e",
+  "title": "【Globalway】AIエージェントゼロトラストセキュリティ基盤導入支援を展開",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQmM2dWVtT2dyVDRSSFdfdGtoajJyMENxMFBGVTFLV0V6bUNrcW01T0F5RktCX1VmdlhaazJTWnhESXhMQWt2WEdDd054Ym9IeDRVampEaG5EV0h6ZUs4N0Y0M1l3N1ZU?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:45:13.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "eee6e9f60064",
   "title": "Claude Code v2.1.334 で auto-compact が約400kに早まった：背景・影響・元に戻す方法",
   "url": "https://qiita.com/superdora-cloud/items/53f2e3d02d580dbbc715",
@@ -126,6 +351,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "991a752e41d2",
+  "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+  "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+  "source": "ITmedia AI+",
+  "summary": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Trainium3」で毎秒400トークン以上を出力し、入力1ドル／出力3ドル（10…",
+  "publishedAt": "2026-12-02T02:40:52.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
   ],
   "isPR": false
  },
@@ -313,6 +552,19 @@
   "isPR": false
  },
  {
+  "id": "ed3d26eeaa33",
+  "title": "FasooAI調査、AI活用の成否握るデータ整備 完了は21%",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejhWUG50ZURMcUVZNWJPZWU3NUVMWEZjandwRnZEaUN1cU5xdzdZem0xenB3cEFWMENWb0JleUVlVU1QM1pBSldEYnQ2M2twaFZycWEtenc5WHozUm1nN0hsVmFtY1hWNUd2VzJWQWdGdG9mbzFPeENCdnQ3bkxYbFNYUmNIa0VUNUtRVzVNVHhrYmpjX3N6Q2NGeEIwYTRsbGJSalBiV1UyNkRHSlZYRkF3?oc=5",
+  "source": "디지털투데이",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:12:32.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "bee952a835cb",
   "title": "マウスコンピューター、VRAM合計64GBのローカルAI向けPCを発売 GPUを2基搭載",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZHFRbEtVR3BvdmY5ellDeW5va2dnRXRvU0tUZ1RRZ2F5T2tpN3JyOENQb3JPU2ExS3Zpc2g5eGhTeG93WDhVSUFPNENaR2Z2d1VHTHZmbW4wejN4SG1faUpCdUZXbjNrak94MG9mcHVmN01UQ0E?oc=5",
@@ -445,6 +697,19 @@
   "isPR": false
  },
  {
+  "id": "c567b10782da",
+  "title": "アイシン、東北大と共同開発の省エネAI半導体を次世代乗降システムに採用へ",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RY1dVTzE5TG5Odzl0dFhsSkNBaXhUR2p3Z3E4T0JldHJoVHd3OWVWZ0wyM1BITEhsSUNDa2doOWJxYnJ6VXhBVVpaWHJhQ1E?oc=5",
+  "source": "ビジネス+IT",
+  "summary": "",
+  "publishedAt": "2026-12-02T01:55:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1afeb6e06f9d",
   "title": "Claude Code実装中の「この場合はどうしますか？」をなくしたくて、実装を任せきるスキルを作った",
   "url": "https://qiita.com/Katsu30/items/0ce8587aa2702bc49747",
@@ -504,6 +769,33 @@
   "source": "産経ニュース",
   "summary": "",
   "publishedAt": "2026-12-02T01:38:36.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "aaed824c9b06",
+  "title": "AnthropicのAI暗号研究を巡り批判相次ぐ、RSA-2048解読の噂は事実ではなく 情報公開のあり方に疑問の声",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDIteXQ4c3BmLTRSTWpmQ3FmTWFDZmU3UkdHekVNaEhWSlUyX0txYUNRckVuNHB3dTRzaDcyM2I5cVQ1VUVoZC11X01CMHVhS0tZX25FZ1FsWGdsUE5fSHRVMVBhVG1mWEhsWmgxa3VpelNON1VIX0V5N3pwX1c1bHlYTVNpTnNXNHZYVmI1MHlOUnNadjN5SG9jb2gzWnNDR253cEhB?oc=5",
+  "source": "合同会社ロケットボーイズ",
+  "summary": "",
+  "publishedAt": "2026-12-02T01:31:07.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a69affd43add",
+  "title": "〔東京株式〕1300円超高＝AI・半導体関連株がけん引（2日前場中盤）（時事通信）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lQzc4Qk5DczFKZ2NzTjRGVmRmc0VBc3ZFNHUyaXVFMHdtOXZtR0dKV0V4UHFSTUY5OFV4VXZwRGczbmwtc09EY19uRTFlMS0xM19oTXF3NFJEZTM5ZTN1OHpFUXE0d1Y4WnhRdDRQRUhaNGtvNThjZVk1RnRZZUk?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T01:30:18.000Z",
   "image": "",
   "categories": [
    "infra"
@@ -574,6 +866,19 @@
   "categories": [
    "infra",
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2e21ba157af6",
+  "title": "Meta、AIエージェント専用端末「Muse Charm」を299ドルで受注開始 注文は自分の「Muse」に頼む方式、米国限定",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrQWs2OGdiQnRIR190QlhKZHNqRVVvSENTOFNOQnZ5YmxxQWxnNmpxSEluWUc5R2VwaWJRQlY3bjJOMWhHbDAtOE1KVk9XanFBcTdvVHZqZkphNGZOaERiQ09GLUx1Szl1ZzRkSDVMeXhPMWxZT3hNVDZvNzMwY28?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T01:28:21.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -710,6 +1015,19 @@
   "isPR": false
  },
  {
+  "id": "ce7e615789bd",
+  "title": "サイバー防御特化のＡＩ導入促進",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2eEJvNlZfUmJ1bVgyYmpyYjZEYmlXeklPSnJwRHVGa3J5WjJERGJFTElIQ2w2R0U2NFdNcUk2N085WEdVNm43djVDeS1oanJ3ZTRsOWlQUkhyMzA?oc=5",
+  "source": "下野新聞社",
+  "summary": "",
+  "publishedAt": "2026-12-02T01:17:54.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1a6204a87e24",
   "title": "東証10時 日経平均は上げ幅拡大 1400円高、AI・半導体株に買い",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDN1BLcm1Cb3Z5bFRFbnVwelRVUl95OWVTMHlSdTZxTnVlaTdldDRsTzlHZ2RBb3BxOEtjLUhlSHRQdkJKSVA3b1d1MU41S0ppZTZYQW5pZE1XQWttMGFQdHZVZ1J6N19SejJZNA?oc=5",
@@ -829,19 +1147,6 @@
   "isPR": false
  },
  {
-  "id": "a69affd43add",
-  "title": "〔東京株式〕1300円超高＝AI・半導体関連株がけん引（2日前場中盤）(時事通信)",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXlLbWNXZXd0WWNPZUhDU3otOGRqZ0NXSUJqa1IteXdqR3VOajlrbEZVY1hKV2NaVC1qNnRZWlYyenNDVVpmMFF2ekMwcVozZGVGTVc4b3R5VTd2MkNHT3JqNWFieEVvX1RsaW5aRlR6ek1wQUZlZU0ycU5JRVU3TjBUeXhhZVU?oc=5",
-  "source": "Yahoo!ファイナンス",
-  "summary": "",
-  "publishedAt": "2026-12-02T01:09:32.000Z",
-  "image": "",
-  "categories": [
-   "infra"
-  ],
-  "isPR": false
- },
- {
   "id": "3841c03b2675",
   "title": "LLMチャットボットの評価データを、ケースの種類と期待結果から設計する",
   "url": "https://zenn.dev/ai_kaishain_lab/articles/7f651f020a614d",
@@ -922,9 +1227,9 @@
  },
  {
   "id": "bceeac3e4f1b",
-  "title": "サイバー防御特化のAI導入促進 オープンAIとアマゾン連携強化",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0c0gxeFJVUHNDNHVqYUZjMWIxMlNhTTdjNWRJM2Q4UDV5Mzg5b2dsMUZ2d3ZNV1IwYjZPRlFoX3lIOWllVF9NOFQ3SQ?oc=5",
-  "source": "47NEWS",
+  "title": "サイバー防御特化のAI導入促進 オープンAIとアマゾン連携強化（共同通信）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MRTlCZktvRjdyUlhJX1daQTlvd1A0RkYzaFl5WllJMmtZdUJPTHBrc1JMN01BZ0R2X1B0RXR2LWZ0ZWVHQXJ0S3RSTUhFaDJMSkIxY09WTFlhak4xZEc0MDJqWk9aM2U5NlNRMTExeUs1a29fRGhrRElWMXVxRE0?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-02T01:02:59.000Z",
   "image": "",
@@ -957,19 +1262,6 @@
   "categories": [
    "model",
    "product"
-  ],
-  "isPR": false
- },
- {
-  "id": "ce7e615789bd",
-  "title": "サイバー防御特化のＡＩ導入促進",
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuWDRqSjZoQ2pkRG5iVThueWVZUWFKSjVLd1NQSGM3SHZrNDl6NnY2dkJoN1JwZXpOZnJnVnVuQ1lzZnVHeC1zYzIwcTJ6MkVLRjVCT0pRNA?oc=5",
-  "source": "埼玉新聞",
-  "summary": "",
-  "publishedAt": "2026-12-02T01:02:00.000Z",
-  "image": "",
-  "categories": [
-   "case"
   ],
   "isPR": false
  },
@@ -1067,7 +1359,7 @@
  {
   "id": "d5de42ac91f4",
   "title": "125B級LLMも手元で動く？ MSIの4L小型PC「PRO MAX EDGE AI+」で“ローカルAI”の実力を徹底検証（1/5 ページ） - ITmedia PC USER",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FS0dFTkxidGN1ckExX0ZfbURvN0o3ckVIMk15cy05ZXV0cXY4bWdEbFNJUlItRHhSTnZJMi1kQ2ZFaE5Dd2p5QV9wUGg3TVJlNy1oY2xuMTVaVmlaUTFqNENMcjRuYkQzTTVPSWR0SdIBaEFVX3lxTE5td1dNNHFfQWZMU2FPb25ldkpxN2xDdERZMy0yUlAwSzVBdVFkMXhLeXBhNmpCRGhndDU2aUxvSXRCaEZ6VXFQZFV3RFl2cmVILTBJc2tTajF6cnVXckd0ZnRxbG1VQ3BO?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5td1dNNHFfQWZMU2FPb25ldkpxN2xDdERZMy0yUlAwSzVBdVFkMXhLeXBhNmpCRGhndDU2aUxvSXRCaEZ6VXFQZFV3RFl2cmVILTBJc2tTajF6cnVXckd0ZnRxbG1VQ3BO0gFoQVVfeXFMTm13V000cV9BZkxTYU9vbmV2SnE3bEN0RFkzLTJSUDBLNUF1UWQxeEt5cGE2akJEaGd0NTZpTG9JdEJoRnpVcVBkVXdEWXZyZUgtMElza1NqMXpydVdyR3RmdHFsbVVDcE4?oc=5",
   "source": "ITmedia",
   "summary": "",
   "publishedAt": "2026-12-02T01:00:00.000Z",
@@ -3205,8 +3497,8 @@
  {
   "id": "5e2d1b5737cf",
   "title": "HCLTech、日本でAI・半導体・GCCを強化、ラピダス向けインド2拠点で約60人が稼働",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83NmJWN2pvM1pIUFhiWDBWdzgxeFA4dElsNTlDQ2k5ZUpyLVY0alppNU00NEJmVDdNVFBlcmVwQWJuVDBCVWdxeWRaVG50S2RxbnJaWk42ZEt0M1kyOUIwLW94UHVpbVhxM0lTYks3UENwRGIzQko4cE1velbSAXxBVV95cUxPNzZiVjdqbzNaSFBYYlgwVnc4MXhQOHRJbDU5Q0NpOWVKci1WNGpaaTVNNDRCZlQ3TVRQZXJlcEFiblQwQlVncXlkWlRudEtkcW5yWlpONmRLdDNZMjlCMC1veFB1aW1YcTNJU2JLN1BDcERiM0JKOHBNb3pW?oc=5",
-  "source": "ｄメニューニュース",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tOW5IakFQbFZBV05OVWl2M21hdDlKanR1WDV2VGt6NGJYVGdIOHBOWk5Pa1c1cktNWEl5RGhUMXRsUGllNUJvUG5ybkNFM3YxeU1wbTZLcTNfejZmV3dsWTd6WkVrY1Uz?oc=5",
+  "source": "マイナビニュース",
   "summary": "",
   "publishedAt": "2026-12-01T22:00:00.000Z",
   "image": "",
@@ -3359,6 +3651,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1bcccdb2b12d",
+  "title": "攻撃用AIの悪用相次ぐ CISA「手口は同じ」、直ちに取るべき10の対策",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1SmUwMi1fZG9rSDVyVUpHcWtUMEsxQTUxWGdSc1R3Zl92ejh1VENpSWp3ZnV2aVF0dGItQUMtWUM1dGNQQzBGX2FEZlY4eWhiVzZyZjE4d08yODdoSnhsSS1vM3ZDc011UHk3bnBERDJpYVlI?oc=5",
+  "source": "ITmedia",
+  "summary": "",
+  "publishedAt": "2026-12-01T22:00:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -3756,6 +4061,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e220e45b09cc",
+  "title": "Linroのダニエル・シュパンゲンベルク氏、AIエージェントがインフラの80%を書く今、人間によるコードレビューは「負債」になったと語る",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvNENnR29WV2VKR1Z2cW4zb3lzYmFsQmZMcGplRDRoQ3NJRUJkekQwRTBTZk5QdkRnV2Rnb19obnMzUS1CZDNFV1VGRkM3TnlWRHFmM01jbXJmQQ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-01T21:08:00.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -5462,7 +5780,7 @@
   "source": "ケータイ Watch",
   "summary": "今年の2月頃に「ジャストシステムの日本語IMEであるATOK（エイトック）なんか使うのやーめた！」とか言っていた俺だが、あるきっかけで、ふたたびATOKを使い始めた。きっかけは「AI」である。",
   "publishedAt": "2026-12-01T15:23:01.000Z",
-  "image": "",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fdocs%2Fcolumn%2Fstapaapple%2F2161039.html",
   "categories": [
    "other"
   ],
