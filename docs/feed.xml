@@ -5,35 +5,126 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-02T02:00:25.380Z</updated>
+  <updated>2026-12-02T02:30:26.014Z</updated>
   <author><name>AI matomechatter</name></author>
   <entry>
-    <title>Claude Code実装中の「この場合はどうしますか？」をなくしたくて、実装を任せきるスキルを作った</title>
-    <link href="https://qiita.com/Katsu30/items/0ce8587aa2702bc49747"/>
-    <id>https://aimatome.gamelab.website/#1afeb6e06f9d</id>
-    <updated>2026-12-02T01:49:25.000Z</updated>
-    <summary>Qiita ／ この記事は「Schoo Advent Calendar 2026」の2日目です。 AI にコードを書いてもらっていると、途中の承認や確認の質問で何度も手が止まってしまいます。書き終わったあとも、本当に合っているのかを結局自分で確かめ直すことになりがちです。 この記事では、こ...</summary>
+    <title>阿部寛をFetchしたら、AIの裏に「別班」がいた：AIがWebページを読む仕組み</title>
+    <link href="https://qiita.com/NeoSoleil/items/605cb3a732b2d5e787da"/>
+    <id>https://aimatome.gamelab.website/#8bf5965cd61b</id>
+    <updated>2026-12-02T02:30:04.000Z</updated>
+    <summary>Qiita ／ はじめに AIにURLを渡して「これ読んで」と頼むと、中身を読んで答えてくれます。こちらが指定していなくても、AIの判断でWebを探しに行くこともあります。便利なので使っていますが、こんな経験はないでしょうか。 URLを渡したのに、どこか的外れな答えが返ってきた 「ペー...</summary>
   </entry>
   <entry>
-    <title>Muse交換ノート：会話の「原文ログ」を残す仕組み — 圧縮で落ちる訂正を、差分書き出しで取り戻す</title>
-    <link href="https://qiita.com/mii2026/items/19e30840650494ad0414"/>
-    <id>https://aimatome.gamelab.website/#7bd748d63745</id>
-    <updated>2026-12-02T01:47:25.000Z</updated>
-    <summary>Qiita ／ 人間用の要約（3行） AIとの長い会話は、要約（圧縮）を挟むと「誰が何をしたか」と小さな訂正から落ちていく。 だからうちは、会話の原文を30分ごとに差分でファイルに書き出し、復旧は全文読みではなく検索して該当箇所だけ読む仕組みにした。 台帳方式が「仕事の状態」を守るなら、...</summary>
+    <title>Datasette 1.0a45、多対多の逆引きをSQLiteで検証</title>
+    <link href="https://qiita.com/hironakamura_ai/items/307d66bef60d1b15248a"/>
+    <id>https://aimatome.gamelab.website/#295a01263502</id>
+    <updated>2026-12-02T02:27:54.000Z</updated>
+    <summary>Qiita ／ タグを1件消すだけで、中間テーブルの全行を見に行った。(case_id, tag_id) を主キーにした時点で、どちらの列からも引けるつもりでいた。手元で EXPLAIN QUERY PLAN を見ると、評価ケースからタグを探すときは SEARCH、タグから評価ケースを探す...</summary>
+  </entry>
+  <entry>
+    <title>AIエージェント開発と人間の責任</title>
+    <link href="https://qiita.com/maskot1977/items/16b89986981517f22f6c"/>
+    <id>https://aimatome.gamelab.website/#8220c88e84b0</id>
+    <updated>2026-12-02T02:24:38.000Z</updated>
+    <summary>Qiita ／ 提供されたソース群は、生成AIやAIエージェントが開発現場や業務プロセスに深く浸透した時代におけるビジネスおよび経済学的な視点について、主に以下の4つの本質的なテーマを通じて論じています。 1. 価値創出構造の変容：アウトプット（生産量）からアウトカム（事業成果）への...</summary>
+  </entry>
+  <entry>
+    <title>Amazon、1.1兆パラメーターのオープンウェイトAIモデル「Ergo」発表 ベゾス氏も自ら紹介</title>
+    <link href="https://ascii.jp/elem/000/004/457/4457081/?rss"/>
+    <id>https://aimatome.gamelab.website/#e606005b11d2</id>
+    <updated>2026-12-02T02:20:00.000Z</updated>
+    <summary>ASCII.jp ／ Amazonは12月1日、ソフトウェア開発や企業向けAIエージェント業務を想定した推論モデル「Ergo」を発表した。</summary>
+  </entry>
+  <entry>
+    <title>GDOゴルフ場予約がChatGPTプラグインに対応！ 対話でゴルフ場を検索・比較</title>
+    <link href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1iUFRLdkpCeTZvenBHQU1fTGRzQlZCbUJ4WnhuUnZUenpMM2J0WjRybzBlRXVYY09qZkZxaERvcUFvR2pJektQVzFKRjVnM1VPZ0g0RWNRQWg3QVV4ZWhrX1ZoZGVwczY5ZFE?oc=5"/>
+    <id>https://aimatome.gamelab.website/#2c28a1bf8970</id>
+    <updated>2026-12-02T02:19:13.000Z</updated>
+    <summary>AppBank</summary>
+  </entry>
+  <entry>
+    <title>OpenAIがAWSとの提携を拡大し、Daybreak経由でアプリケーションの脆弱性を発見可能に</title>
+    <link href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZVWc3OEJmTGhCSldRR3dJclI2YjR6ay05ZHVhM1BrcUhPS1l1Q1RaZkpNSE5EZU1JUlZhUVJWUzF5UzlkcWtvaURRQlVEdFhTNFptMVRPSnc3eWhNdVB2VXBXdw?oc=5"/>
+    <id>https://aimatome.gamelab.website/#900d2a239eaf</id>
+    <updated>2026-12-02T02:19:06.000Z</updated>
+    <summary>株式会社インプレス</summary>
+  </entry>
+  <entry>
+    <title>マウスコンピューター、VRAM合計64GBのローカルAI向けPCを発売 GPUを2基搭載</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZHFRbEtVR3BvdmY5ellDeW5va2dnRXRvU0tUZ1RRZ2F5T2tpN3JyOENQb3JPU2ExS3Zpc2g5eGhTeG93WDhVSUFPNENaR2Z2d1VHTHZmbW4wejN4SG1faUpCdUZXbjNrak94MG9mcHVmN01UQ0E?oc=5"/>
+    <id>https://aimatome.gamelab.website/#bee952a835cb</id>
+    <updated>2026-12-02T02:09:10.000Z</updated>
+    <summary>ニコニコニュース</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、テキサス州のSBエナジー拠点に自社製「ハラペーニョ」チップ300メガワット分の設置を検討</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9Yc29wb2drRVB0OUVEM0xhZ1JhaFJGRmM1XzZHdXlYTVVUWXRBcUJ4UGFNUklibTUyemJUM3A0ckRRbjh0UkdrWEVzajlRdXBBbG03R05kakQ0bFdkT1dIM1k1eG4xazBwRk1PNDdvdmNJWDlQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#eac92898031c</id>
+    <updated>2026-12-02T02:07:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、サイバー防御AI「GPT-6.2 Cyber」をAWSで提供へ 最大2,500万ドルの支援も（ビジネス＋IT）</title>
+    <link href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3J3M1Nic0pYZ3B1ODdGaHBqa195SGc5Z3FBczlvekY2NTAxcGpjRXFmNjBxZkhONnNpNXNoVjhYOUJKODJiVU9PUE1weTBiaGFOSUpyZV9uSVNIRUpnY0thOW5CZk1JZ25vSWVqaHNCSldMbWNFelN2LUJhdVkxbDNhZkduSC0taXJ0X093?oc=5"/>
+    <id>https://aimatome.gamelab.website/#85b8f5b9b20d</id>
+    <updated>2026-12-02T02:05:06.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
+  </entry>
+  <entry>
+    <title>GMO NIKKO、AI検索の引用動向が日次で分かる「業種別 AI引用ランキング」を公開</title>
+    <link href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fcW40ZF9BMlZoUWJUS0JlczUtNU9hSkVfaWFOM1ZqODBpWG94M1RpM29mYm9XRW1HX1JvODZ5RXRTdlpLcXRuU2NUSDB2b28?oc=5"/>
+    <id>https://aimatome.gamelab.website/#b40e399a49f7</id>
+    <updated>2026-12-02T02:03:06.000Z</updated>
+    <summary>GMOインターネット株式会社</summary>
+  </entry>
+  <entry>
+    <title>Amazon がオープンウェイトの Ergo を公開など、12/2 の AI ニュース</title>
+    <link href="https://qiita.com/xdaily/items/96a98bc11abe8624c4de"/>
+    <id>https://aimatome.gamelab.website/#869d68566cfc</id>
+    <updated>2026-12-02T02:03:05.000Z</updated>
+    <summary>Qiita ／ 開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月2日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Amazon、コーディング向けのオープンウェイトモデル Erg...</summary>
+  </entry>
+  <entry>
+    <title>記事検索、より便利に！新潟日報生成ＡＩ研究所が新たなツールの提供開始 検索結果を基に関連情報の提案も</title>
+    <link href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hUHNEdFI3SFY5bjZ0ZVVzemhIN0lpWjFnZlVlZkFjQ3AzYnplbmxIQVZJV2RkaWJSQTZwbWFRVWRNZTNuVG1qSEJDUEJ2NjNPSVRwaXBrVU1OZ2wwc3c?oc=5"/>
+    <id>https://aimatome.gamelab.website/#3f8f92898f91</id>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    <summary>新潟日報</summary>
+  </entry>
+  <entry>
+    <title>Google Geminiとnoteで開催した、「#AIとできたこと」投稿コンテストの審査結果を発表します！｜note公式</title>
+    <link href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uYmxvTWpFbkVSVXZwdGNVWmVyaHkwSkw3MjJ0Y2YyN21PcGVMX0JPOFgtUUxiMWZ5ZmVjUllWeTdOZjM3anRxZGFMbm9SQQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#52936d39f831</id>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    <summary>note</summary>
+  </entry>
+  <entry>
+    <title>アマゾン130億ドル調達へ､標準転換社債で過去最大－AI投資の資金確保</title>
+    <link href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZdjVBWktOM0hHN0thYnNUcU9kclBqeU5TZW4td2tRd1k1MHFBNWE1aDZHTXkyRW1rYjNLNmlGNURhRjRad05kUS16ZjRjdE1rLUg3Z2VTWWwxeDJzb0lJRjNhNkJFUnc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#b9002d96c391</id>
+    <updated>2026-12-02T02:00:00.000Z</updated>
+    <summary>TBS NEWS DIG</summary>
+  </entry>
+  <entry>
+    <title>ダウンタイムなしで AI API キーをローテーションする</title>
+    <link href="https://zenn.dev/modelflare_dev/articles/6a207e6a8c720e"/>
+    <id>https://aimatome.gamelab.website/#409ac316ea80</id>
+    <updated>2026-12-02T01:59:51.000Z</updated>
+    <summary>Zenn ／ この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 本番運用のためのガイド：ダウンタイムなしで AI API キーをローテーションする。決定的に再現できる成果物、失敗の境界、ロールアウト時のチェック、出典を明示した制約事項をまとめています。 ダウンタイムなしで AI API キーをローテ…</summary>
+  </entry>
+  <entry>
+    <title>【AWS re:Invent 2026】AWSでAIの推論コストを格段に抑えよう - カミナシ エンジニアブログ</title>
+    <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/reinvent-cpu-inference-cost"/>
+    <id>https://aimatome.gamelab.website/#65403ce24403</id>
+    <updated>2026-12-02T01:58:40.000Z</updated>
+    <summary>はてなブックマーク ／ はじめに カミナシの認証認可チームのKen（GitHub: dorakemon、X: @dorakemon569）です。ラスベガスにて11月30日から12月4日まで開催されているAWS re:Inventに、今年初めて参加しています。この記事では、初日に参加した以下のワークショップについて記載します。 CMP321-…</summary>
   </entry>
   <entry>
     <title>Amazon、1.1TのDeepSWE全米最強オープンウェイト「Ergo」無償公開</title>
     <link href="https://pc.watch.impress.co.jp/docs/news/2161064.html"/>
     <id>https://aimatome.gamelab.website/#9c6e91bc791d</id>
     <updated>2026-12-02T01:45:45.000Z</updated>
-    <summary>PC Watch ／ Amazonも、いよいよフロンティア級のLLMのオープンウェイト(モデルの重み)公開で勝負に出た。同社は12月1日(現地時間)、米ラスベガスで開催中のイベント「AWS re:Invent 2026」において、ソフトウェア開発やAIエージェント用途に向けたオープンウェイトモデル「Amazon Ergo」を発表した。同日…</summary>
-  </entry>
-  <entry>
-    <title>Factory Droidのアーキテクチャを図解する：PTC・コンテキスト・Missions・OpenCompute</title>
-    <link href="https://qiita.com/T_K_/items/6aa1393edbc4c384d906"/>
-    <id>https://aimatome.gamelab.website/#0a0d98ccfb47</id>
-    <updated>2026-12-02T01:42:32.000Z</updated>
-    <summary>Qiita ／ AI エージェントに「この機能を移行して」と頼むとき、難しいのはコードを書くことだけではありません。必要な情報を集め、途中で前提を見失わず、変更を検証し、行き詰まったら人に戻す。作業が長くなるほど、モデルの性能だけでは片づかない問題が増えます。 Factory Droid ...</summary>
+    <summary>PC Watch ／ Amazonも、いよいよフロンティア級のLLMのオープンウェイト(モデルの重み)公開で勝負に出た。同社は12月1日(現地時間)、ソフトウェア開発やAIエージェント用途に向けたオープンウェイトモデル「Amazon Ergo」を発表した。米ラスベガスで開催中のイベント「AWS re:Invent 2026」で明らかにした…</summary>
   </entry>
   <entry>
     <title>東証、一時6万1000円回復 AI向け半導体需要に期待</title>
@@ -55,6 +146,13 @@
     <id>https://aimatome.gamelab.website/#bfb9c6b3e738</id>
     <updated>2026-12-02T01:30:00.000Z</updated>
     <summary>Business Insider Japan ／ 最新の調査で、アメリカのスモールビジネスの経営者たちは、インフレにもかかわらず、AIツールを積極的に活用し、ビジネスの先行きに対して楽観的な見方を示していることがわかりました。</summary>
+  </entry>
+  <entry>
+    <title>Function Calling / Tool Useとは何なのか？ AIに外部の処理を実行させる仕組み</title>
+    <link href="https://zenn.dev/tessei/articles/38b32cf42cbc99"/>
+    <id>https://aimatome.gamelab.website/#dce20d66dca4</id>
+    <updated>2026-12-02T01:29:42.000Z</updated>
+    <summary>Zenn ／ ChatGPTに「今日の大阪の天気を教えて」と質問すると、天気を回答してくれることがあります。 では、LLMはどうやって現在の天気を知っているのでしょうか。 LLMは、学習した情報をもとに文章を生成するモデルです。そのため、学習後に発生した天気の変化や、最新の気象情報を最初から知っているわけではありません。 実際に最…</summary>
   </entry>
   <entry>
     <title>Linux技術者認定「LinuC」が刷新、生成AIの回答が正しいか判断する力を重視</title>
@@ -95,13 +193,6 @@
     <title>S2W、シンガポール政府とセキュリティAIで3年契約更新…捜査エージェントDRIを追加供給</title>
     <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNjhQa1p5S1dhVm1pVXRHSFBfeW9id1lvLWIwSzZkaDZiaHBMdUNpM3VFaDN2YlpKVmZua0pWaHlmYjdvNEVGejdpZU9KWnlCQThhVTJCLTZZQ2w3b2xMTXBqX2tkTVJiMkhkUFQzdEZfRDI1?oc=5"/>
     <id>https://aimatome.gamelab.website/#72ce75db25b2</id>
-    <updated>2026-12-02T01:26:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>セレブラス株17%高、エヌビディアとAI推論で複数年提携－分離型でエージェント高速化</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBDZHZSdmlSWHdCWXVjTTNMTWY4ZFdZVDhZTGVwMDhaOXpkd3lkZS0xWDh3V2pwTnBwSDFxSExpT2lTNE9nbmRqMkFxVjBKeFRNaGlQY3Etd2lUcGRaVHV5WjhaUmhiejc3OE0yUGxIc3ZXV2JE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#e666ef57d459</id>
     <updated>2026-12-02T01:26:00.000Z</updated>
     <summary>BigGo ファイナンス</summary>
   </entry>
@@ -162,11 +253,25 @@
     <summary>ITmedia AI+ ／ 国語辞典編集者による例文：「そんなんじゃ、AIにまた仕事をギュられるぞ」「いくらプログラミングを学んで手に職付けたとしても詰まるところギュられるだけだ」</summary>
   </entry>
   <entry>
+    <title>用語集を翻訳の後で当てる TermFit 訳文の品質低下は置換方式の約25分の1、用語の適用漏れは LLM 方式の半分以下に</title>
+    <link href="https://zenn.dev/kozo_ki/articles/ea0712d8045992"/>
+    <id>https://aimatome.gamelab.website/#22c956b21591</id>
+    <updated>2026-12-02T01:09:41.000Z</updated>
+    <summary>Zenn ／ これまでの記事 自社の API をエージェントのプラグインにして、3つの環境で同じ1分の音声を処理してみた 会議の録音から英語字幕と吹き替えまで 2回確認するだけ。誤認識を直し、検証・修正まで実施できる LDX Voice の仕組み 機械翻訳の訳文を LLM で検証・修正し続けたら 精度は77%から95%に、修正対象…</summary>
+  </entry>
+  <entry>
     <title>〔東京株式〕1300円超高＝AI・半導体関連株がけん引（2日前場中盤）(時事通信)</title>
     <link href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXlLbWNXZXd0WWNPZUhDU3otOGRqZ0NXSUJqa1IteXdqR3VOajlrbEZVY1hKV2NaVC1qNnRZWlYyenNDVVpmMFF2ekMwcVozZGVGTVc4b3R5VTd2MkNHT3JqNWFieEVvX1RsaW5aRlR6ek1wQUZlZU0ycU5JRVU3TjBUeXhhZVU?oc=5"/>
     <id>https://aimatome.gamelab.website/#a69affd43add</id>
     <updated>2026-12-02T01:09:32.000Z</updated>
     <summary>Yahoo!ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>LLMチャットボットの評価データを、ケースの種類と期待結果から設計する</title>
+    <link href="https://zenn.dev/ai_kaishain_lab/articles/7f651f020a614d"/>
+    <id>https://aimatome.gamelab.website/#3841c03b2675</id>
+    <updated>2026-12-02T01:08:52.000Z</updated>
+    <summary>Zenn ／ LLMを使ったチャットボットの評価というと、スコアの付け方や評価用フレームワークの比較に目が行きがちです。ただ、手を動かし始めると先に詰まるのは、入力として何を流すかのほうでした。 FAQの質問文をそのまま評価データにすると、たいていよく当たります。元の文面と同じ聞き方をしているので、それは当然です。実際の利用者の入…</summary>
   </entry>
   <entry>
     <title>OpenAIの最新モデル、英サイバー演習環境を6時間足らずで突破 緊急のセキュリティ警告を発出</title>
@@ -183,11 +288,11 @@
     <summary>月刊私塾界</summary>
   </entry>
   <entry>
-    <title>サイバー防御特化のＡＩ導入促進 オープンＡＩとアマゾン連携強化 | | 全国のニュース</title>
-    <link href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wVWpPRjhnMTRSZ0FFaFA4VkFmZW9KbU1hOFdzeWJBVDNCaFU2ODVOajY3aWdoQll2LWFxcVh4Z0FsVTlmbXZWd19PRFlhX1NhSUZodk13?oc=5"/>
-    <id>https://aimatome.gamelab.website/#87a703574bb6</id>
-    <updated>2026-12-02T01:03:00.000Z</updated>
-    <summary>佐賀新聞</summary>
+    <title>サイバー防御特化のAI導入促進 オープンAIとアマゾン連携強化（共同通信）</title>
+    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9MRTlCZktvRjdyUlhJX1daQTlvd1A0RkYzaFl5WllJMmtZdUJPTHBrc1JMN01BZ0R2X1B0RXR2LWZ0ZWVHQXJ0S3RSTUhFaDJMSkIxY09WTFlhak4xZEc0MDJqWk9aM2U5NlNRMTExeUs1a29fRGhrRElWMXVxRE0?oc=5"/>
+    <id>https://aimatome.gamelab.website/#bceeac3e4f1b</id>
+    <updated>2026-12-02T01:02:59.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
   </entry>
   <entry>
     <title>生成AIリテラシー検定、機密情報を「学習させない」方法を正しく答えられたのは45%（WHITE株式会社）</title>
@@ -209,6 +314,13 @@
     <id>https://aimatome.gamelab.website/#ce7e615789bd</id>
     <updated>2026-12-02T01:02:00.000Z</updated>
     <summary>埼玉新聞</summary>
+  </entry>
+  <entry>
+    <title>株式会社Konnect-linK、LLMと物理機器をつなぐ汎用インターフェースを開発</title>
+    <link href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SdWk5eXhoYzZDMU95SmhWM3dYemJKcTFCTG40WkxMR2ZHNElnbTNGdmhha1dyM0t6cDFYcFFuSEhOdzJGdno4?oc=5"/>
+    <id>https://aimatome.gamelab.website/#a65627aa4bf4</id>
+    <updated>2026-12-02T01:00:02.000Z</updated>
+    <summary>Dellows News</summary>
   </entry>
   <entry>
     <title>Sakana AIがモバイルアプリを配信 現行機能は無料 有料プランの提供も予定</title>
@@ -244,117 +356,5 @@
     <id>https://aimatome.gamelab.website/#c61c180067d3</id>
     <updated>2026-12-02T01:00:00.000Z</updated>
     <summary>ASCII.jp</summary>
-  </entry>
-  <entry>
-    <title>Okta、AIエージェントのセキュリティ標準「Blueprint Alliance」を提唱──AWSやCrowdStrikeらと業界横断で統制へ</title>
-    <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQ0dNU0pkZUtHZnc5Q0hDcXV1YlFmdXhyYkJNODM1cnhpMWpoeVhiQTJfVlA1MjMxU1U4S3hHX05pRm9Ra1dXMWpDMVVERER2ZmpqcGFuU0YwUQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#00df67c5b28f</id>
-    <updated>2026-12-02T01:00:00.000Z</updated>
-    <summary>EnterpriseZine</summary>
-  </entry>
-  <entry>
-    <title>125B級LLMも手元で動く？ MSIの4L小型PC「PRO MAX EDGE AI+」で“ローカルAI”の実力を徹底検証（1/5 ページ） - ITmedia PC USER</title>
-    <link href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1FS0dFTkxidGN1ckExX0ZfbURvN0o3ckVIMk15cy05ZXV0cXY4bWdEbFNJUlItRHhSTnZJMi1kQ2ZFaE5Dd2p5QV9wUGg3TVJlNy1oY2xuMTVaVmlaUTFqNENMcjRuYkQzTTVPSWR0SdIBaEFVX3lxTE5td1dNNHFfQWZMU2FPb25ldkpxN2xDdERZMy0yUlAwSzVBdVFkMXhLeXBhNmpCRGhndDU2aUxvSXRCaEZ6VXFQZFV3RFl2cmVILTBJc2tTajF6cnVXckd0ZnRxbG1VQ3BO?oc=5"/>
-    <id>https://aimatome.gamelab.website/#d5de42ac91f4</id>
-    <updated>2026-12-02T01:00:00.000Z</updated>
-    <summary>ITmedia</summary>
-  </entry>
-  <entry>
-    <title>AIはクラウドから企業の中へ Claudeもオンプレミス提供</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWWRJR1ZvUDRHbFJaVW9xQUNRU095VEVXVUhxM0hZTmF0UTZMTFRnOEpMV0RUTVdaVnlQTHpiZzI1OVMxYnRHYVlsX3FqN1JfbFpvNTlSM0F1dkV3VEJuSUd6T05mMFZH?oc=5"/>
-    <id>https://aimatome.gamelab.website/#0767d5803c85</id>
-    <updated>2026-12-02T00:59:42.000Z</updated>
-    <summary>株式会社エクサウィザーズ</summary>
-  </entry>
-  <entry>
-    <title>1人の指摘がチーム全員のAIエージェントに効く、記憶と手順書を共有する開発チーム向けの仕組み AWSが「共有 Kiro Crew」</title>
-    <link href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEalVQSXhFU05haUdfcWZVVmtVMlZOR0tfQTFrMlpUMG5WOFNsS2NVMmtlQkY0cW40MFJLR2lNMEFNeklLam02eWo1YjdsT0g5YnpkdEtSVGxqSVpNTmJiSkEySW1qa2c?oc=5"/>
-    <id>https://aimatome.gamelab.website/#f3778ec47260</id>
-    <updated>2026-12-02T00:56:54.000Z</updated>
-    <summary>テクノエッジ TechnoEdge</summary>
-  </entry>
-  <entry>
-    <title>「Claude」開発のAnthropicが顧客企業58社に直接聞いたAI活用の調査レポート『Working with AI』を日本語で図解。業務可視化AI「メボシ」のRenewerが無料公開（PR TIMES）</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5Q2cxWGwtS2plQUdsWVlTU0FjNWF5TUF2aEpxQUFWMUhuTDdJbnhlWnNtcnVFTnNxclY5cU5RYnNFeDlnUlcxWnV3NWR0T1Q5bXNvWVpXMFhkZ3pieG1ZY3lUdmtWYkhZ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#a6c296989489</id>
-    <updated>2026-12-02T00:52:48.000Z</updated>
-    <summary>毎日新聞</summary>
-  </entry>
-  <entry>
-    <title>日経平均、一時1300円超値上がり 米エヌビディアCEO議会聴取後は一定の安心感広がる AI・半導体関連に買い注文</title>
-    <link href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RdDMtSW1fOUMyMjJwNXFlR1RsbDJRV2Z2bUVEa2RLMk9vRTJhT1NDOC02RG1JQm0zWVB5MlJuZDRGd0JTQVN2UUViWnZOQnBnempoVnRmNA?oc=5"/>
-    <id>https://aimatome.gamelab.website/#0aaa4f29297d</id>
-    <updated>2026-12-02T00:52:22.000Z</updated>
-    <summary>TBS NEWS DIG</summary>
-  </entry>
-  <entry>
-    <title>米セレブラス、ＡＩエージェント高速化でエヌビディアと提携 株価急騰（ロイター）</title>
-    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE83NmVsOVk0cUdvVGJBVklzUlRuUHZOTWYwMkp2cUUzUEdreWdIY19LNzJpZDFNd3RONTBJSmZUVEs0cjdYSVNQSURZT3JxTGlOWnFyZWZzTlVZemRyVTliLWN1SDVhd1QxRTB6M1lhV3hXeVU5WEVCejNGcmJNRTg?oc=5"/>
-    <id>https://aimatome.gamelab.website/#43dcbb95268a</id>
-    <updated>2026-12-02T00:50:47.000Z</updated>
-    <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>古河電工などAI･半導体関連株が高い､米国株高受け見直し続く</title>
-    <link href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qM0tTTGlhLTRSRmJzU0ZZdmdac0d6U3ZyTU1CM2xmMEIyNHlacFRUOVJXXzVqckVZaHpKZmNsYzFMRF8tdFA4UEdyeGFkZ1JBSl9NcFQ3TQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c1ed628391dc</id>
-    <updated>2026-12-02T00:50:30.000Z</updated>
-    <summary>四季報オンライン</summary>
-  </entry>
-  <entry>
-    <title>インディゴソリューションズ、企業のAI活用を担う「FDE」育成研修を提供開始</title>
-    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTE90dWczRmFqbHJsMk9rVWtMak1XOTlHd3NlWWdIdGN3c0FqdWZmYnU3dC1WcUZKMVB6Q3lmeC1tYWhEZU5IT19rdW5pd1RsWEIxUGdyX09UZnNfLTBCQU5fd1RnRGI1eHNBc2E1SnRMbVFUUQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#36ec8ca3eac7</id>
-    <updated>2026-12-02T00:45:24.000Z</updated>
-    <summary>Infoseek</summary>
-  </entry>
-  <entry>
-    <title>Metaのたまごっちのような「Muse Charm」、299ドルで発売</title>
-    <link href="https://www.itmedia.co.jp/news/article/2612/02/2000003618/"/>
-    <id>https://aimatome.gamelab.website/#e3709401ba71</id>
-    <updated>2026-12-02T00:30:41.000Z</updated>
-    <summary>ITmedia AI+ ／ Metaは、パーソナルAIエージェント「Muse」を搭載した小型ガジェット「Muse Charm」を米国で発売した。価格は299ドル（約4万8000円）。小型タッチスクリーンやカメラ、指紋センサーを備え、Verizonの5G通信が1年間無料で付帯する。米国以外での販売予定は不明だ。</summary>
-  </entry>
-  <entry>
-    <title>追加登録受付中！資生堂・花王ら登壇「Retail &amp; Commerce Standard 2026」</title>
-    <link href="https://markezine.jp/article/detail/78207"/>
-    <id>https://aimatome.gamelab.website/#8d03a81d30a3</id>
-    <updated>2026-12-02T00:30:00.000Z</updated>
-    <summary>MarkeZine ／ MarkeZineとCommerceZineは、明日12月3日（木）にJR東京駅から徒歩約1分の会場で「Retail &amp; Commerce Standard 2026」を開催します。AIやエージェンティックコマースが商いを変えるなか、ブランドはどう「選ばれ続ける理由」をつくるのか。資生堂ジャパン、カインズ、花王、サン…</summary>
-  </entry>
-  <entry>
-    <title>アップルがOpenAIを提訴、営業秘密481件窃取は「氷山の一角」</title>
-    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWURTMTI0Y0Y1ZGtxWTdPOWdJLURQSFByTXAzSC1DV2tjNkpsNDFsVE1zNmdRbjd5RUhIcW9wY1kyLWMycEJiMWxxaEpNdk1vNkxwT3VDS1owTVY0WEJ5ZU1BR0lnSWg1TUcxVHByNkdVNy1fWXVIYjJhVDdoWk0?oc=5"/>
-    <id>https://aimatome.gamelab.website/#81cb34bbab4f</id>
-    <updated>2026-12-02T00:30:00.000Z</updated>
-    <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>Steamの新作体験版イベント「Nextフェス」2月開催が中止に AI生成ゲームの急増が一因か</title>
-    <link href="https://japan.cnet.com/article/35255688/"/>
-    <id>https://aimatome.gamelab.website/#a1d0afc6211f</id>
-    <updated>2026-12-02T00:27:00.000Z</updated>
-    <summary>CNET Japan ／ Valveは、2027年2月に開催を予定していた「Steam Nextフェス」を中止すると発表した。</summary>
-  </entry>
-  <entry>
-    <title>中国の華勤技術、50億元の第三者割当増資案を発表 調達額の半分をAI算力インフラに投入</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1JSmdkRXo2LXZnX1JOa1lPZEd6enlKaHZQTDBxMUs0SU1hdE1CYlFKMGZqTUpWZzdFZDJILWtzdElvbTZTb0Q4cm5nR2dZaWRWX3otMXlEbkVCX1R0eTUwRDZQVlpFSVNiN1BsSDluNjRHdjEy?oc=5"/>
-    <id>https://aimatome.gamelab.website/#896af6faa393</id>
-    <updated>2026-12-02T00:26:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>AI半導体株、11月急落で「選別相場」へ ナスダックは18年ぶり安値</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBGVDR3MndFcWw2UUdEOGRLUGE5MENwNGc5VlVGMXAxUXltQURtUUF4cXVQMnZ6TUtHUEtHdkFXSl94NnZHdlgwdW5NRlo2ZGxucWhUVlE1WDN3cXM1NVRnYzAzRXR2Xy1BYzdSaVhJd1V6RHRv?oc=5"/>
-    <id>https://aimatome.gamelab.website/#6f1be39c1ea6</id>
-    <updated>2026-12-02T00:25:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>プレスリリース：［AI活用術］ChatGPT・Claudeのチャット利用から一歩先へ！12/23（水）「はじめてのClaude Code・Codex活用セミナー」（無料・オンライン）を開催!!（PR TIMES）</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Vm5QZDZ0UmVIQ2FMVWNDYml1T3pCel93NWM2VUtXamdfZF9VS0docnJ0VHlPUEx0Y0Y5ZnI5YVE4RjZQSjBlYy1rVVRveDdac3BMQ2NzcHZ1QmJMT0lLMEkxM1g0RTA1?oc=5"/>
-    <id>https://aimatome.gamelab.website/#7d7948039047</id>
-    <updated>2026-12-02T00:22:55.000Z</updated>
-    <summary>毎日新聞</summary>
   </entry>
 </feed>
