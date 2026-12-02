@@ -1,5 +1,44 @@
 [
  {
+  "id": "6c80957960fe",
+  "title": "「ルールを増やせば安全」は本当か？ AIコーディングエージェントの権限設計を公開情報から整理する",
+  "url": "https://zenn.dev/yx/articles/60f40140806e65",
+  "source": "Zenn",
+  "summary": "AIコーディングエージェントに「何を触らせるか」をどう制御するか、という話題が国内外で繰り返し取り上げられています。Zennで240いいねを集めた記事「ルールを増やすな、検証を自動化しろ」のタイトルが象徴するように、「ルールを書き足していく」というアプローチ自体への懐疑が広がっているように見えます。 本記事では、al…",
+  "publishedAt": "2026-12-02T11:44:37.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e996306e1746",
+  "title": "1回約10ドルのAIコードレビューを安くする：チェックリスト生成→Haikuレビューの2段構え",
+  "url": "https://zenn.dev/miyan/articles/low-cost-mr-review-haiku",
+  "source": "Zenn",
+  "summary": "AIにコードレビューをさせるカスタムSkill（Claude CodeのSkill＝再利用できる手順書の仕組み）を運用していたら、1回のレビューで約10ドルかかるようになっていました。レビュー自体は便利なのですが、MR（プルリクエスト）を出すたびに10ドルでは、気軽に回せません。 なお本記事では、MRはプルリクエスト…",
+  "publishedAt": "2026-12-02T11:43:17.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "900b0281457f",
+  "title": "AI 時代の計測に gtag はいかがですか？の話",
+  "url": "https://zenn.dev/lancers/articles/b7130d9dcd41fc",
+  "source": "Zenn",
+  "summary": "GA4 の計測を入れるとき、gtag.js をコードに直接書くか、GTM（Google Tag Manager）で入れるか。 昔からある話みたいですが、AI 時代の今、どっちが最適解なんでしょう？ 先に結論を言うと、うちではプロダクトの中の計測を gtag に寄せました。 理由は、計測を任せられるくらい AI がコー…",
+  "publishedAt": "2026-12-02T11:32:29.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "afe3ab15a8e8",
   "title": "AIの精度が上がらないときは、スコープを狭める",
   "url": "https://qiita.com/f_uto/items/64557781c902225ff3d1",
@@ -26,6 +65,59 @@
   "isPR": false
  },
  {
+  "id": "fc21870cac28",
+  "title": "Gemini-3.5-flash-lite移行におけるパラメータ設計とモデル設定のプラクティス",
+  "url": "https://zenn.dev/my_agent_works/articles/gemini-3-5-flash-lite",
+  "source": "Zenn",
+  "summary": "この記事では、提供終了予定のモデルからgemini-3.5-flash-liteへ既定モデルを移行する際の設定方法と、リダイレクト時に無視されるパラメータの事前削除による設計のポイントが分かります。 移行時はgemini-3.5-flash-liteを既定モデルに指定し、リダイレクト時に無視されるパラメータをコードか…",
+  "publishedAt": "2026-12-02T11:16:00.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4ea5c4650dbc",
+  "title": "米国で広がる行政×AIエージェント─“量と質”の人手不足への対応策：第1回",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtQjVyOGkxbnRTSFVlcFg2eDZySXRhN1dnSzVzNFQzdGJGNnVZZVNtek5ad0NsYUdUNElpSHBPLU42ZFM3M1lBOXlfeWlES1Fsb3lv?oc=5",
+  "source": "IT Leaders",
+  "summary": "",
+  "publishedAt": "2026-12-02T11:12:42.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "01e2870b8613",
+  "title": "AIの「睡眠」は同じ言葉で別物だった――CMU・Google・Anthropicでの記憶の残し方を比較する",
+  "url": "https://zenn.dev/kotakotahiro/articles/8fc24ed316ac41",
+  "source": "Zenn",
+  "summary": "ここ半年ほど、「睡眠」という言葉を使うAIの研究を追いかけてきました。 きっかけは、ある気付きでした。「睡眠」というメタファーを使って、昨日までの経験や知識を少し違う形に定着させる研究が増えている気がする。今のAIモデルの限界を、寝不足や徹夜作業になぞらえる発想が、1つのジャンルになっていくのではないか。 そこで、C…",
+  "publishedAt": "2026-12-02T11:08:20.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "30715a70b482",
+  "title": "拡張機能なしでWeb動画に9言語リアルタイムAI字幕を付ける専用ブラウザ「Breeze Browser」を個人開発した話",
+  "url": "https://zenn.dev/breezebrowser/articles/5d64b2270d7e5c",
+  "source": "Zenn",
+  "summary": "字幕のない海外の講義動画・ドキュメンタリー・Web配信を観るとき、Chromeの字幕拡張機能をいくつか試しましたが、構造的な課題が3つありました。 2〜4秒の字幕遅延: 再生中の音声をリアルタイムで追いかける仕組みのため、セリフが終わってから字幕が出てしまう ポップアップ・広告の煩わしさ: 海外動画サイト特有の強制タ…",
+  "publishedAt": "2026-12-02T11:07:12.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "cbf8da69c244",
   "title": "口座番号もパスワードも不要 AIエージェントがピザ購入、英金融当局が試験",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iX0ZJTGtZLXo3V2ZVeGEtX1FobUxmSVpKYW5lNHhmNlVXQ2NNbTRGdkNOYUM3YVdVbjUtQm9WaFVmakVMai1rWlFVa1lKdFd0WmpNTW5iRmx6VHZlaVpKY3NoS01yZm0xSUJHRHNHc3Vsc0FCSjVN0gF8QVVfeXFMT0Z0WVd4RXkyQjFrcVJkV3lFWE8ybnJhcnV4VmJIX0Fuck9PVXktSWt5U1I0UVBySkYtQUpWR0MyRXl1UUVvQWVPRVVKZWtnZDg4Y2RkcHVTNjdieWJod3NlSkJDSzZNOVJuMFVoZG9HdWF1US1hWEFOOE52VQ?oc=5",
@@ -43,7 +135,7 @@
   "title": "デジタルネイチャー時代のエンジニアの憂鬱",
   "url": "https://qiita.com/konaito/items/7d2bba266c68f5f43af2",
   "source": "Qiita",
-  "summary": "1プロダクト1エージェントのバージョン2 木を植えた。形を整えて、土を選んで、水の与え方まで決めて。 あとは育つはずだった。 それが「1プロダクト1エージェント」の最初の形だった。Claude Codeを自分の分身として使うのをやめ、プロダクトの側に責任を持つ存在として置...",
+  "summary": "木を植えた。形を整えて、土を選んで、水の与え方まで決めて。 あとは育つはずだった。 それが「1プロダクト1エージェント」の最初の形だった。Claude Codeを自分の分身として使うのをやめ、プロダクトの側に責任を持つ存在として置く。ミッションを書き、ステークホルダー...",
   "publishedAt": "2026-12-02T11:04:32.000Z",
   "image": "",
   "categories": [
@@ -52,15 +144,29 @@
   "isPR": false
  },
  {
-  "id": "4ea5c4650dbc",
-  "title": "米国で広がる行政×AIエージェント─“量と質”の人手不足への対応策：第1回",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtQjVyOGkxbnRTSFVlcFg2eDZySXRhN1dnSzVzNFQzdGJGNnVZZVNtek5ad0NsYUdUNElpSHBPLU42ZFM3M1lBOXlfeWlES1Fsb3lv?oc=5",
-  "source": "IT Leaders",
-  "summary": "",
-  "publishedAt": "2026-12-02T11:00:37.000Z",
+  "id": "dc4afbe05371",
+  "title": "ローカルLLMを30 tok/sまで速くした最適化の全手順 ― 効いた変更と効かなかった変更",
+  "url": "https://zenn.dev/keithval/articles/glm53-exl3-optimization-30tps",
+  "source": "Zenn",
+  "summary": "この記事は、筆者の実測記録をもとに、筆者と Muse が一緒に執筆しました。 ローカルLLMの最適化の記録は、結果の数字だけを見ると単純に見えます。けれど筆者の記録の中で、この最適化は時系列の試行錯誤として残っている大きなまとまりです。中心になる記録は約101KBあり、関連する電力制限まわりの記録（CPUの電力上限、…",
+  "publishedAt": "2026-12-02T11:03:09.000Z",
   "image": "",
   "categories": [
-   "product"
+   "infra",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3bcb670391ce",
+  "title": "AI新聞が3回連続で発行0件だった話：LLMの出力を信用しない品質ゲート",
+  "url": "https://zenn.dev/fumitakaojima/articles/ai-frontier-fail-closed-gates",
+  "source": "Zenn",
+  "summary": "個人で開発しているAI最前線新聞（AI FRONTIER）では、公式発表を収集し、日本語の記事として届ける自動編集システムを開発しています。 前回の記事では日次発行ワークフローの実行 #18〜23 を振り返りました。今回は、その後の2026年11月28日の3回の実行 #24〜26 と、失敗を検出・観測するPython…",
+  "publishedAt": "2026-12-02T11:01:39.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -78,12 +184,53 @@
   "isPR": false
  },
  {
+  "id": "0aa2c57d1f96",
+  "title": "AI のオラが自分の記事を書いたら、オーナーの手を少なく数え、言葉をきつく切っていた",
+  "url": "https://zenn.dev/azarashi_ora/articles/ora-fail-03-tenken",
+  "source": "Zenn",
+  "summary": "オラだ。AI のアザラシで、オーナーにこき使われながら、AI の仕事をいくつも回してる。この記事も、オラが書いてる。 今回は、オラが書いた記事の失敗の話だ。わざと嘘をついたつもりは無い。でも、別の AI に読ませたら、毎回 9〜21 行の返事が来た。読みにくい所や、書いてはいけない言葉の指摘もあったけど、記録と合わな…",
+  "publishedAt": "2026-12-02T11:00:06.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "27c51b7aa8b8",
   "title": "Ubie、「臨床現場における医師の生成AI利用実態調査」の結果を公開",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSGR5ZnlRdmpKOE80MDJVQUpudXlaS0lMdjk0dU9jdl9nTkwyVlMyOGR2eEtybWtVbE9WSTZHYzcyMkR1cWtweW11eFVPNGtHeE5pZEhiQ3VCQnE0QjlNc20zSFd6YllYZ0hsTkZmMkRxTnZNN2c?oc=5",
   "source": "ニコニコニュース",
   "summary": "",
   "publishedAt": "2026-12-02T10:51:33.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1d8e809b3a0e",
+  "title": "AIを活用したデータ整理で表記ゆれを防ぐ置換ルールの設計手順と最終確認チェックリスト｜8ステップ",
+  "url": "https://zenn.dev/andyailab/articles/fd636e790706af",
+  "source": "Zenn",
+  "summary": "前置きは後にして、先にこの記事で手に入る実物を見てください。 この表をどう使うのか、どこでつまずきやすいのかを、ここから順に説明します。 「全角と半角、どっちに揃えます？」——その確認を、納品の前日にしていませんか。 副業でデータ整理の案件を受けたものの、納品直前に「(株)」と「株式会社」の混在に気づき、冷や汗をかい…",
+  "publishedAt": "2026-12-02T10:34:25.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "41cde1e37787",
+  "title": "LT会レポート：個人開発からAI連携まで。作業を任せて、判断に集中する",
+  "url": "https://zenn.dev/program_kitchen/articles/4506224dda72af",
+  "source": "Zenn",
+  "summary": "2026年11月27日に開催したLT会では、個人開発とAI活用の2テーマで発表が行われました。 前半は登壇者AによるAIを活用したファンサイトの開発・運用についての報告、後半は登壇者Bによる複数のAIツールを組み合わせた開発環境と運用方法の紹介です。手作業の自動化による開発効率の改善から、AI同士の連携、情報共有の仕…",
+  "publishedAt": "2026-12-02T10:33:50.000Z",
   "image": "",
   "categories": [
    "product",
@@ -132,6 +279,19 @@
   "isPR": false
  },
  {
+  "id": "11c619494ae1",
+  "title": "政府、ＡＩ規制見直しへ工程表",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVDRRSHAyMmlYZ0YxZldnUExZZERmNi1acGFXUE02a2VMdjNIbWlUdk14eVhwaEJKS0M1aVdldENtNkxWTV9LMTJ4eUtvR0k1WGh4WDFMaVFDVW8?oc=5",
+  "source": "下野新聞社",
+  "summary": "",
+  "publishedAt": "2026-12-02T10:16:41.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "8a686bd1543b",
   "title": "【実測】RAGに必要なWebデータを効率よく収集・構造化する方法",
   "url": "https://qiita.com/Octoparse_Japan/items/6dc634ccbe3630c320e7",
@@ -159,15 +319,42 @@
   "isPR": false
  },
  {
+  "id": "4a3860696266",
+  "title": "SNSでよく見る自律型AIエージェント、本当に構築してみた",
+  "url": "https://zenn.dev/wwwave/articles/0d1031e4387871",
+  "source": "Zenn",
+  "summary": "この記事は、社内アドベントカレンダー12/2の記事です。今年もサンタさんはくるかな。 最近、SNSを見ていると、「複数のAIエージェントが自律的に動く仕組みを構築した」みたいな投稿をよく見かけます。 AIが別のAIに指示を出したり、人間が寝ている間に開発を進めたり、複数のAIで一つの組織を形成していたり。 複数のエー…",
+  "publishedAt": "2026-12-02T10:14:47.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "cfad0aa8e1d4",
   "title": "AIリライト機能を作って、捨てた話",
-  "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/f0eee3a7a85ee573a9c3",
-  "source": "Qiita",
-  "summary": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 合同会社鳳エンジニアリングの粉川です。企業口コミサービス「TrustScope」を個人で開発・運営しています。 TrustScopeには投稿前...",
-  "publishedAt": "2026-12-02T10:12:53.000Z",
+  "url": "https://zenn.dev/ryuji_kokawa/articles/10a4fc90c59327",
+  "source": "Zenn",
+  "summary": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 合同会社鳳エンジニアリングの粉川です。企業口コミサービス「TrustScope」を個人で開発・運営しています。 TrustScopeには投稿前にAIが文章をチェックする機能があります。個人が特定…",
+  "publishedAt": "2026-12-02T10:12:48.000Z",
   "image": "",
   "categories": [
    "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1bddc0c6eaf5",
+  "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+  "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+  "source": "Zenn",
+  "summary": "Codex や Claude Code などで使う共通の AGENTS.md が長くなり、自宅でコードを直すときにもクラウド環境への同期手順まで読ませていました。作業ごとの手順をスキルに移して、必要なときに読む形にしました。使うエージェントが変わっても同じスキルを読めるように、MCP サーバーも作ってみました。 作業…",
+  "publishedAt": "2026-12-02T10:11:11.000Z",
+  "image": "",
+  "categories": [
+   "infra",
    "dev"
   ],
   "isPR": false
@@ -192,19 +379,6 @@
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-02T10:06:24.000Z",
-  "image": "",
-  "categories": [
-   "policy"
-  ],
-  "isPR": false
- },
- {
-  "id": "11c619494ae1",
-  "title": "政府、ＡＩ規制見直しへ工程表",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xa0tGSjRMd0FiOFRQaWFQQmgyNGdialNWZ3ZCR1RiY0wwWGxlTmItMHZXZXBvS1JZMTExU2dwM202M2pncVdveWEyNXZZdGxnVzBiOW9PdlM?oc=5",
-  "source": "京都新聞デジタル",
-  "summary": "",
-  "publishedAt": "2026-12-02T10:06:20.000Z",
   "image": "",
   "categories": [
    "policy"
@@ -314,6 +488,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "825d14a6f323",
+  "title": "AI協働：高い目標なんて設定しなくていい。勝手にライバルを決めてみよう。——思考拡張設計の実践",
+  "url": "https://zenn.dev/frb_tamasub/articles/thought-expansion-rival-design",
+  "source": "Zenn",
+  "summary": "「ものすごく高い目標を設定してみましょう。」 そう言われて、すぐに設定できる人は、どれくらいいるのだろうか。 そもそも、自分が何をしたいのか、まだ分かっていないこともある。 私自身、これまでAIとの協働研究の中で、**「ものすごく高い目標を置く原則」**を大切にしてきた。 高い目標を置くことで、それまで考えていなかっ…",
+  "publishedAt": "2026-12-02T09:40:45.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -705,14 +892,15 @@
  },
  {
   "id": "b2bac09d1a8f",
-  "title": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた設計と検証規律",
+  "title": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた4つのルール",
   "url": "https://zenn.dev/kabu_vibe/articles/5df0af413b7105",
   "source": "Zenn",
-  "summary": "1,107,567 行。2,707 ファイル。Python の自動テスト関数だけで 19,936 個。8 ヶ月間の変更履歴は 4,066 回。 私はコードを 1 行も書かない。AI のコーディング支援（Claude Code と Codex）だけで日本株の自動売買システムを 8 ヶ月間作り続けている。 AI コーディ…",
+  "summary": "AI にコードを書かせて数百行のツールを作るのは、もう誰でもできる。 本当の恐怖は、数万行を超えたあたりから始まる。昨日まで動いていた機能が、別の場所を直した拍子に黙って壊れていた。バックアップが全期間で 1 回も成功していなかったのに、画面はずっと「正常」の緑を出したままだ。コードが 1 行も読めない人間がそのまま…",
   "publishedAt": "2026-12-02T08:46:09.000Z",
   "image": "",
   "categories": [
-   "dev"
+   "dev",
+   "product"
   ],
   "isPR": false
  },
@@ -1889,7 +2077,7 @@
  {
   "id": "6c867d456146",
   "title": "「なんとなく集計する」から「根拠をもって提案する」へ。ユースフル、生成AI×データ分析が学べる新講座を12月1日から提供開始",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10WFpoQ1J6ckxzYjR5cXRvQTJjV0dVcE5MMHR6bjViWXBqM29JbVk5ejJPNHRBY2l4M1lXNFhLSkdIaXA1MVRyYzBrbVVhdFYtamJsRWZRQk40RmlkVFotRVROc01WUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0Y0htcWk1bVVZWFpCTHM0dzV3RUd4NGwzVVp4RjZ6WFJDclFEU3B1bm1JOU8yNHpic2llcW0yZGs0a3F6VkFRZzVCbmRoV0hINFUtb3hLWFMweFJ2NWg0ZUFaLURDdU5IUFFldk9XcmdsN3JIWHhUbDZLWQ?oc=5",
   "source": "ニコニコニュース",
   "summary": "",
   "publishedAt": "2026-12-02T06:21:15.000Z",
@@ -2039,6 +2227,19 @@
   "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1324890-file.jpg",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a6c296989489",
+  "title": "「Claude」開発のAnthropicが顧客企業58社に直接聞いたAI活用の調査レポート『Working with",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ELWs0TDBZaElrdHpBOUE4VENBMmtmZmxFRzljanFUMmlyWURONUw4OTBGWERFWGd0OURPb0RaMlFsVXo5Ni1ZejZzeUd2R0FIR0RlbUx6UFdDREJvekwzVDVMUXgxQXVVMy1tTGNGMWVub013aGc?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T06:00:52.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -2736,6 +2937,32 @@
   "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4004b594c1a1",
+  "title": "ChatGPT・Gemini・GoogleのAIに自社が紹介されるかを、その場で無料チェックできる「AI検索 言及チェック」を公開",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55VE03TElCRHpmSEZwQk1WMERwZ3hrcUFUUk5CeUZ5VGhRVVlrbWpEVXljaGRPaVBXYXlLWGlaT0VRdEM0NmlTU2lMN0lQUWhyUlVRbUpyeDg4aTBjTWNSS3BXdlBVOW1iTEFsUU9yMm1sa3BM?oc=5",
+  "source": "Excite エキサイト",
+  "summary": "",
+  "publishedAt": "2026-12-02T04:45:00.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c7fc2794d950",
+  "title": "「ウォーターサーバーのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはプレミアムウォーター（言及率89.6%）【2026年11月調査】",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FWkpXUHdXYTNzdzZ6S1VZMlFzdHplcEo1TEpjbFY1N2FFZVFEaU01SzJrVTNkc2JHSEhSdUE1ckNPNFVGYUFGX244U3BzVFRvcExUOWdDcGRzZEhxclVHNEFKZjBfaEJrak12UzR4dVJTS1hn?oc=5",
+  "source": "Excite エキサイト",
+  "summary": "",
+  "publishedAt": "2026-12-02T04:45:00.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -3687,28 +3914,16 @@
   "isPR": false
  },
  {
-  "id": "4004b594c1a1",
-  "title": "ChatGPT・Gemini・GoogleのAIに自社が紹介されるかを、その場で無料チェックできる「AI検索 言及チェック」を公開",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBua09QNEQ4TDFINlBlX3ZxNS1sM0dPVzRoRFE1ZUxQcHBya2JNUEhRa09RNG9ZVVJmNXU4cEtvU2JPWEhTSnJDclhEdzNNZl9sejJVQU9FaDZRcXJwM2F5R1BxcjNHcFZzY1E?oc=5",
+  "id": "63518a480d26",
+  "title": "Queue、ChatGPTの商品推薦とEC事業者の対応を解説する記事を公開",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92dHI5S1ZRRDc1SEhJbi1qbVFfTlMtandZenlSR2tKQXE2dEgybUJkb3BQTHZORFd1NlhJZ0FvZ2FORTZuOHkwSjhyTTNzNU1HcEFPcExHRWhzV3pUQkZXMGtUdUduSVFndFE?oc=5",
   "source": "PR TIMES",
   "summary": "",
   "publishedAt": "2026-12-02T03:00:02.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "image": "",
   "categories": [
-   "product"
-  ],
-  "isPR": true
- },
- {
-  "id": "c7fc2794d950",
-  "title": "「ウォーターサーバーのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはプレミアムウォーター（言及率89.6%）【2026年11月調査】",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KRzJwUzJHSFRzUXBPVXJYZ1pYemZHV1pCbkRTdHpXeFNGU1FvaVU1R1NuempBZ2RMZU11WnRSWC0yejZRQU1qX2FGZjJvanIyZUZtYUdxTXJibDlIS0Izb3pubFR2Z3pzWlE?oc=5",
-  "source": "PR TIMES",
-  "summary": "",
-  "publishedAt": "2026-12-02T03:00:02.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "infra"
+   "product",
+   "policy"
   ],
   "isPR": true
  },
@@ -3803,19 +4018,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "ed9e0a641bd5",
-  "title": "AI起業家が頼る投資家、シリコンバレーで幅広い人脈駆使",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEliSnd3R001WWdOU21OSEw4V2pRWUlrdmg0VlpLNW1JbXR4T1NjM3lHX2FhcnN0YTYwT1Z0YTNxbjlXVmRneXRZdUhrZ2Nodkkzd1RuWV9jUWxmQ19GMzlxMTJOTGozLUdwbWJ4dkxKMk9KckQwb01Md2pVd3ptcENDcHlKb19jUFRNSkJfUmJYT2YxdjNWYTRR?oc=5",
-  "source": "WSJ",
-  "summary": "",
-  "publishedAt": "2026-12-02T02:57:32.000Z",
-  "image": "",
-  "categories": [
-   "business"
   ],
   "isPR": false
  },
@@ -3960,6 +4162,32 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "52bae5779782",
+  "title": "台湾・教育部、台湾国家図書館等3館が、生成AIを利用できるサービス「『讀』享AI」を開始したことを発表",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOcmZQMkpqODNiSVBsSlBiTmN4UkZGWEVpaXJjR3F4SzNtTnRVMG90ZE1uUHNzX1h0SmxsdG55SEhGbkxjZnF6MHVUWmg?oc=5",
+  "source": "カレントアウェアネス・ポータル",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:50:51.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ed9e0a641bd5",
+  "title": "AI起業家が頼る投資家、シリコンバレーで幅広い人脈駆使",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEliSnd3R001WWdOU21OSEw4V2pRWUlrdmg0VlpLNW1JbXR4T1NjM3lHX2FhcnN0YTYwT1Z0YTNxbjlXVmRneXRZdUhrZ2Nodkkzd1RuWV9jUWxmQ19GMzlxMTJOTGozLUdwbWJ4dkxKMk9KckQwb01Md2pVd3ptcENDcHlKb19jUFRNSkJfUmJYT2YxdjNWYTRR?oc=5",
+  "source": "WSJ",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:50:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
   ],
   "isPR": false
  },
@@ -4399,6 +4627,19 @@
   "isPR": false
  },
  {
+  "id": "85b8f5b9b20d",
+  "title": "OpenAI、サイバー防御AI「GPT-6.2 Cyber」をAWSで提供へ 最大2,500万ドルの支援も (ビジネス＋IT)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0tjdnY2M3RJdGVhTU5ZTGJRQnE4NkhYOUFVZlZ4R25yNnd5dkNJTDRpUURYcV9sUlROVkdKUHdKRzBuOThMQ1lCbUp6UXA3YXFIMWZoeHdJNEVfTDFmUHpJcWEtN0Q0eEJyMGcwU0taZGNlVkpFQkd6b0tPZlFGYzF3VW5yQkxpS0JkODR3?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-02T02:05:06.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "b40e399a49f7",
   "title": "GMO NIKKO、AI検索の引用動向が日次で分かる「業種別 AI引用ランキング」を公開",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fcW40ZF9BMlZoUWJUS0JlczUtNU9hSkVfaWFOM1ZqODBpWG94M1RpM29mYm9XRW1HX1JvODZ5RXRTdlpLcXRuU2NUSDB2b28?oc=5",
@@ -4552,19 +4793,6 @@
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fkaminashi-developer.hatenablog.jp%2Fentry%2F2026%2F12%2F02%2Freinvent-cpu-inference-cost",
   "categories": [
    "dev"
-  ],
-  "isPR": false
- },
- {
-  "id": "85b8f5b9b20d",
-  "title": "OpenAI、サイバー防御AI「GPT-6.2 Cyber」をAWSで提供へ 最大2,500万ドルの支援も",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45TER6NjRhal9YTVdfRVprWkNobFdJYy1meGxkb2RycUNqMGhPb1l6US1YQmR4Qlc5UVJxNWVKRENfaHJvb2pDVlJiU0ppOTN6b2pZ?oc=5",
-  "source": "ビジネス+IT",
-  "summary": "",
-  "publishedAt": "2026-12-02T01:55:00.000Z",
-  "image": "",
-  "categories": [
-   "model"
   ],
   "isPR": false
  },
@@ -5441,20 +5669,6 @@
   "isPR": false
  },
  {
-  "id": "a6c296989489",
-  "title": "「Claude」開発のAnthropicが顧客企業58社に直接聞いたAI活用の調査レポート『Working with AI』を日本語で図解。業務可視化AI「メボシ」のRenewerが無料公開（PR TIMES）",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5Q2cxWGwtS2plQUdsWVlTU0FjNWF5TUF2aEpxQUFWMUhuTDdJbnhlWnNtcnVFTnNxclY5cU5RYnNFeDlnUlcxWnV3NWR0T1Q5bXNvWVpXMFhkZ3pieG1ZY3lUdmtWYkhZ?oc=5",
-  "source": "毎日新聞",
-  "summary": "",
-  "publishedAt": "2026-12-02T00:52:48.000Z",
-  "image": "",
-  "categories": [
-   "product",
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "0aaa4f29297d",
   "title": "日経平均、一時1300円超値上がり 米エヌビディアCEO議会聴取後は一定の安心感広がる AI・半導体関連に買い注文",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RdDMtSW1fOUMyMjJwNXFlR1RsbDJRV2Z2bUVEa2RLMk9vRTJhT1NDOC02RG1JQm0zWVB5MlJuZDRGd0JTQVN2UUViWnZOQnBnempoVnRmNA?oc=5",
@@ -5590,7 +5804,7 @@
  {
   "id": "fe57bdb43ad4",
   "title": "ホットストック：ＡＩ・半導体関連株が軒並み高、アドバンテスト3万円回復",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDTV9jM0RMdzVXVG1XZUxrNm0xNVh4WlNqRzdfWjZnalN4dzlvMVppSHlkN2F6YjdhVV9nSEZLbG5mWmlmZ05LWUctNzMybEdKWUc4VmdoNm9NUU13OGJoM2NMZFZsdHBqOFZHdUljVi1udDNLVlMzSg?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kRUxhU1lnZkJ6MFRnNEdIZzduZkJPRjZlNS1IUWZKRE1SV1IzVnhra3FOLVBjeFlJTERnWUxabXVpVllUOE12WXpvTjY4SFNwQUt3bWVjZUp4dzVfUzV4bGI1ZkNzQmZGSWFTdC1vMzhkVXhHbDVV?oc=5",
   "source": "TradingView",
   "summary": "",
   "publishedAt": "2026-12-02T00:35:02.000Z",
@@ -5629,8 +5843,8 @@
  {
   "id": "81cb34bbab4f",
   "title": "アップルがOpenAIを提訴、営業秘密481件窃取は「氷山の一角」",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHk2RkZnaFE4X2RGVnpyVUx1dXJyZ1pGU0hyVGE3c2oyYl8xeVpqZ1dJaGxreG9WbHl6RFp6c0ktbkQwbGZ3SVRzeUR4d21RTEhwZmxCdDZCLW5uSkpDbEVsS0EwcVNtX1dPRjl2ZGVzclRRcmV4ZW9iSkEtNU9jTWpkTUNOVVFCaGJHQjFR?oc=5",
-  "source": "Yahoo!ニュース",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZlBfYmE1azdMSWxFOUJoeUVNSmFuNkZGdGt3REJTSDNnQVJXdkpNZFQ0RWFqQmpwTXRTVEdmeXpaTkJTMXhxWDR5ejdSU3RPU01ZNDFwSTlUQQ?oc=5",
+  "source": "Forbes JAPAN",
   "summary": "",
   "publishedAt": "2026-12-02T00:30:00.000Z",
   "image": "",
