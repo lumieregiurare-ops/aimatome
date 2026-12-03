@@ -1,5 +1,83 @@
 [
  {
+  "id": "e4ab49de80db",
+  "title": "AGENTS.md だけではコーディングエージェントは自走しない：形式検証、E2E、PR レビューまで自動化する",
+  "url": "https://zenn.dev/orcalogy/articles/8cb83ae9f623aa",
+  "source": "Zenn",
+  "summary": "コーディングエージェントを使えば、実装そのものは数分で終わるようになった。ところが並走させるエージェントを 2 つ、3 つと増やしても、開発全体の進み具合は思ったほど速くならない。エージェントが書き終えた差分を読み、画面を動かして崩れを見つけ、手直しを指示する「人間の確認待ち」がボトルネックになるからだ。 この手戻り…",
+  "publishedAt": "2026-12-03T14:56:43.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ee24d56773f5",
+  "title": "Telegram、Mac向けAIエージェント「Dictator」を公開 音声でメッセージ送信が可能に",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUkhjQTBIWlBTTzNmaWdEZ2VtcEVPTlVpRXZRSEo5eEFDbDJqWENfdjJWNnJGRFNkZU5uOHdoSFo3R0VLZjJuYllMNkhaTnRLRlZGUDRqQURSaXJsUkRwdnByOTdrNGdacFZiNU9NQnZlLW1y?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-03T14:55:00.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "51e2809e9054",
+  "title": "ループエンジニアリングとは何か — CIハーネスを4本完走させて分かった「設計のレイヤー」の話",
+  "url": "https://qiita.com/august009/items/47d13d6942af03b10e43",
+  "source": "Qiita",
+  "summary": "こちらはジャンルなしオンラインもくもく会 Advent Calendar 2026( https://adventar.org/calendars/12691 )3日目の記事です。 結論 ループエンジニアリングの核は「プロンプトを打つ役を手放す」こと。 並列化による高...",
+  "publishedAt": "2026-12-03T14:50:55.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "07b0bc5963ad",
+  "title": "AIエージェントのテストで「合格」1回は何の証拠か ― 未確認・再試行・結果の記録",
+  "url": "https://zenn.dev/agent_dev_field/articles/9186cefb61a7e0",
+  "source": "Zenn",
+  "summary": "テストを1件実行して「合格」と記録しました。打ち合わせで「では、この機能は大丈夫ですね」と聞かれたら、どう答えればよいでしょうか。 前回のZenn記事では、受入テストの回数とケースの分け方を考えました。今回は実行した後の話です。結果から何が言えるのか、次に何を試すのか、どう記録するのかを扱います。以前noteに書いた…",
+  "publishedAt": "2026-12-03T14:48:27.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "5bc73e9beb7c",
+  "title": "AIに丸投げしたら「作成完了」と嘘をつかれた話：アリエクセールカレンダー",
+  "url": "https://zenn.dev/cocoa3j21/articles/aliexpress-sale-calendar",
+  "source": "Zenn",
+  "summary": "公開URL: リポジトリ: AliExpress（通称アリエク）のセール日程を、日本時間でカレンダー表示する静的ウェブページを作りました。上部に次のセールまでのカウントダウン、中央に月別カレンダー、下部にセール一覧があり、各セールには「Googleカレンダーに追加」ボタンとしてICSファイルのダウンロード機能を付けて…",
+  "publishedAt": "2026-12-03T14:32:49.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "91da7123278c",
+  "title": "Claude、Anthropic本社を爆破するとの脅迫を受け、ユーザーデータをFBIに提供",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3VW1iVHE0WTBQQWNwRWRnUXhhb0wzRjdRSlMzdEJPRDhFQ0lra2RDWmMyc3Y5RFNqUmpNZmFPM1NEU1hLenRGOHA4TktjYkJnR1BKQnFrX241emtVQXphTndXcWlzSGRi?oc=5",
+  "source": "mobidevices.com",
+  "summary": "",
+  "publishedAt": "2026-12-03T14:30:18.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "cb265046fc04",
   "title": "Cursorで使えるAIモデル比較 2026/12",
   "url": "https://qiita.com/yashi84/items/20de9cf24caf6f480450",
@@ -26,15 +104,41 @@
   "isPR": false
  },
  {
-  "id": "d76c8796c96d",
-  "title": "テストが通っても、仕様の根拠は合っているとは限らない",
-  "url": "https://qiita.com/Renga/items/e4826aac3bfce0604779",
-  "source": "Qiita",
-  "summary": "実装と同じ誤読で期待値を作れば、テストもその誤読に同意できます。 この説明のために定義した架空のワークショップW-01で、旧式に合わせた3件の期待値と、仕様から導いた4件を比べました。どの条件から期待値を決めるか、直しすぎをどのケースで見つけるかを整理します。 TL;DR ...",
-  "publishedAt": "2026-12-03T14:10:32.000Z",
+  "id": "8302bf4e3af4",
+  "title": "[AI エージェントシリーズ] AIエージェントは仲介の権力をどこへ移すのか――発見・選択・承認・実行を読み解く（第0回）",
+  "url": "https://zenn.dev/mstmt/articles/2026-12-01-ai-agent-series-0",
+  "source": "Zenn",
+  "summary": "本稿は LinkedIn に掲載していた記事の内容の転載である。 元記事は こちら 生成AIに携わるソフトウェアエンジニアとして私が気にしているのは、AIエージェントが人間の仕事を何時間分代行するかだけではない。人間の意図を、選択肢の探索、比較、交渉、承認、取引や業務の実行へ変換してきた仲介者の位置が、どこへ移るかで…",
+  "publishedAt": "2026-12-03T14:24:55.000Z",
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "27193211c83e",
+  "title": "レビューが承認まで収束しないときの対処",
+  "url": "https://zenn.dev/toshibowie/articles/f1b116ea7b9f88",
+  "source": "Zenn",
+  "summary": "エージェント同士が修正と再レビューを延々と繰り返して承認にたどり着かないという状況を整理しました。直し続けるより先に、止まる仕組み作りをするが定石のようです。 レビュー・ループの罠にハマる原因は次のどれかに落ち着くようです。 「何をもって承認か」が、合否を判定できる形で先に決まっていない。 レビューが差分全体を毎回読…",
+  "publishedAt": "2026-12-03T14:20:48.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "26fed7ef0a9d",
+  "title": "【製造業の生成AI活用に関する現状と展望調査】標準AI普及率は約8割。業務は便利になるも「利益・ROIの底上げ」には至らず",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56ejNMZDZIdmI3QTlPaV92OW1YSHRzZWVORktkcFJsaFFyeGVDX05ZRDktVm81YllrUE95a3dmVDZVNTh1Wi1uSUp1blFOcjRPV3pPdFBEcC1yUFBXUE1wRTJpZVhTM3lIUlVTQzB2T0FyUQ?oc=5",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-03T14:15:24.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -48,6 +152,19 @@
   "image": "",
   "categories": [
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d76c8796c96d",
+  "title": "テストが通っても、仕様の根拠は合っているとは限らない",
+  "url": "https://zenn.dev/bricks/articles/expectations-need-an-independent-spec",
+  "source": "Zenn",
+  "summary": "実装と同じ誤読で期待値を作れば、テストもその誤読に同意できます。 この説明のために定義した架空のワークショップW-01で、旧式に合わせた3件の期待値と、仕様から導いた4件を比べました。どの条件から期待値を決めるか、直しすぎをどのケースで見つけるかを整理します。 今回の架空仕様は2文です。 登録会員が2人以上であれば参…",
+  "publishedAt": "2026-12-03T14:07:57.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -89,6 +206,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "92f67e52ba50",
+  "title": "Claude Codeの複数セッション開発──全体管理・進捗管理・作業者の役割分担",
+  "url": "https://zenn.dev/ichikawa_y/articles/claude-code-pm-worker-roles",
+  "source": "Zenn",
+  "summary": "この記事は、筆者が 1 人で進めている小規模なプロジェクトで、2026-11-20 から 12-03 まで（うち PR のマージがあった日は 11 日）に使った運用の記録です。環境は Claude Code のデスクトップアプリ（Code タブ、Windows 11）で、start_session などのツール名や通…",
+  "publishedAt": "2026-12-03T14:01:01.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -241,6 +371,20 @@
   "isPR": false
  },
  {
+  "id": "f9553d38bfb5",
+  "title": "AIに仕事を任せるほど、人間の責任は重くなる。 そして仕事は楽にならない・・",
+  "url": "https://zenn.dev/syoshida07/articles/f3d0bf51aa10d3",
+  "source": "Zenn",
+  "summary": "先日 Microsoft AI Economy Institute（AIEI）は「Beyond adoption: How organizations shape AI's effects on work」レポートを公開した。 9カ国15の大学・研究機関に所属する研究者とMicrosoftが、AI、雇用、そして企業と…",
+  "publishedAt": "2026-12-03T13:24:16.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "7e71af4d3c44",
   "title": "ラピダス主力品先送り AI半導体競争で設計高度化、先行顧客との調整に集中",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tYi1XWEMyOEZhYU90ZjF1Z0ZWU29yQkExenpnMm45blBScWNCc2psaG4yLW5INzgxYnh4SnBjcFNhR1V2eEhKSnYtRGhVYVptdnZPNmF6c1Fadw?oc=5",
@@ -346,6 +490,19 @@
   "isPR": false
  },
  {
+  "id": "cbe7d8e2496a",
+  "title": "Google Workspace導入企業向け｜Geminiで進める社内FDE育成の進め方レポート【2026年12月版】",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SRlNUUHpxUW5GTVk5ZnNkR285UDNXdExjOEFsd0c3aHlBOFBYUDJVT2VBV1dnNklhZ05xVGxoUFpaVkhVSDVyb2pDX3cwcmdMUTF3SWV1dEJpOXZzYjZOV282ZmwzY0ttdExMcHpRc1QyZDF1emNhUklVdw?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-03T13:00:36.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "df958c6e3a7d",
   "title": "【セミナー】弁護士が実践すべき、プロンプトの\"次\"とは？「AIを経営に活かす、AI導入の勘所―法的観点と実践的観点から",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GcHhib1IwakhPUWRjdDFvYUhrZWxnTzNybzYxOVJoM3liRUlSSzdTbVVDSlJ1SUJoVkZjTlRqcExSSnpueUhuLURLeHR3dnBYMHBpdThNX0lva0FLZUl6U3hjT25LUTMt?oc=5",
@@ -441,10 +598,10 @@
  {
   "id": "ec01bd5e4ec0",
   "title": "米銀のAI融資リスク、監督当局が把握しきれない恐れ―FOMC議事要旨",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tSzE1S3dyVUhDOTBUSXR2dklLWDdWZXBBek9ZSUJ4Z0JXdXIwcUFHQnQ3UXVEajdtczBLWjdrSzNzc1ZRRFRhRzFXSUljc2lVa0FTTUtPSHdlSTlVYllzS29tSHRid2Vs0gFoQVVfeXFMTm1LMTVLd3JVSEM5MFRJdHZ2SUtYN1ZlcEF6T1lJQnhnQld1cjBxQUdCdDdRdURqN21zMEtaN2tLM3NzVlFEVGFHMVdJSWNzaVVrQVNNS09Id2VJOVViWXNLb21IdGJ3ZWw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PaWs3OE9zaVA2Ylh5LXNjcmZnQjlhUTdwS3dXWmFPTTEyMW5XZUN6YXNBT2JSZHlaWjduRWhySWxjb21QMEpLQkVKTGlPYjVqSnl4VDUtc1ljU1JmV1oyU0dmVdIBaEFVX3lxTE5tSzE1S3dyVUhDOTBUSXR2dklLWDdWZXBBek9ZSUJ4Z0JXdXIwcUFHQnQ3UXVEajdtczBLWjdrSzNzc1ZRRFRhRzFXSUljc2lVa0FTTUtPSHdlSTlVYllzS29tSHRid2Vs?oc=5",
   "source": "財経新聞",
   "summary": "",
-  "publishedAt": "2026-12-03T12:30:00.000Z",
+  "publishedAt": "2026-12-03T12:30:36.000Z",
   "image": "",
   "categories": [
    "other"
@@ -555,6 +712,19 @@
   "categories": [
    "model",
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "92773b07b2c5",
+  "title": "石川県金沢市、生成AIの実務定着に向け職員研修を実施ーイマクリエが伴走",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcDdpVUoyUFpoSldXZGZFLUtFR1oyOFFIZmRXUU9zRlVVMWttV1hpSGNEWGwtR0dycnE2V0cyLTlVOGxiUHJlb01ZcW1nZFhEb2JCMzRlM01UWmhyLVVHcnJ3cFpEbWMzZ3JxTEt4OXp0Zw?oc=5",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-03T12:10:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -1780,19 +1950,6 @@
   "isPR": false
  },
  {
-  "id": "26fed7ef0a9d",
-  "title": "【製造業の生成AI活用に関する現状と展望調査】標準AI普及率は約8割。業務は便利になるも「利益・ROIの底上げ」には至らず",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWl9VN210a0RjVDZFRkp0M3lUdEUwY0x0amVpbGxzQ2h4NDRjejl4VngwSXpEdjRrM0REeEVoT1lVUURUMUlBQTQ0Y19CaW9DTlk4bGFtdzZrcWR2SV84RkszWFRFVXBJ?oc=5",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-12-03T08:48:21.000Z",
-  "image": "",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "a4459cfb79bd",
   "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
   "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
@@ -2138,7 +2295,7 @@
  {
   "id": "3bac8a6d13d7",
   "title": "ほぼ全国民が情報流出の被害者…生成AIの攻撃から身を守るため､じわじわ広まる｢脱ネット自衛策｣の中身",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOam1JUW1SaExjVEw3NlpKdlBTSlRYWDl6NjVfZW1jU2tBVm9LQV9XS2JQVThoRDFEYzBlLVN6b2ZUdUotSlB6eW9fbzJEbGNNQk0yenhvZDJnXy14UUxDUlZ6UFBoczJQcEJkWnlvTHByU2NWa3c3bWN2NEU0eFM4bHdnZzVNZTRnVDJsQlln?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrdWtWVTluUl9YTWM2M1dpSnJFbWgwcFJPNXBUd1B4WHdOc0F0WUl0bTRZUFFuRTgtSHVxc19CNlY5SGVzc1d6ampDR0FfYnlJUkxIUDV0R2Y0aFQtcTlZZURhanlQTTNDUTlDT0RKLW9EdHBmaUVHTHpabHZZUG8?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-03T08:15:36.000Z",
@@ -2588,7 +2745,7 @@
  {
   "id": "da29a5a40b3c",
   "title": "（まとめ）日経平均は977円高の61,609円 AI・半導体株が堅調",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVXdkRWlEUG8tdnUyOU5mMkQ4V3VhU2d2VVd1Y09kTFlFTXNva0NidG4tc1FRaXNTb2hhbDRMbmp1MG5SLVdGd2swX1dSV1VIS1RvMNIBV0FVX3lxTE5IbGJRbXlWQVZ2dkJqY2V6Ul9idFdqVF9HMHFBV1dMZzEtYWNUUm5zOVd6S0llaUtIOThoNzI2VVFkaXpTdkg3NmE2dDNlWlptcWp2VzU0SQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IbGJRbXlWQVZ2dkJqY2V6Ul9idFdqVF9HMHFBV1dMZzEtYWNUUm5zOVd6S0llaUtIOThoNzI2VVFkaXpTdkg3NmE2dDNlWlptcWp2VzU0SdIBV0FVX3lxTE5IbGJRbXlWQVZ2dkJqY2V6Ul9idFdqVF9HMHFBV1dMZzEtYWNUUm5zOVd6S0llaUtIOThoNzI2VVFkaXpTdkg3NmE2dDNlWlptcWp2VzU0SQ?oc=5",
   "source": "マネクリ",
   "summary": "",
   "publishedAt": "2026-12-03T07:26:00.000Z",
@@ -4491,7 +4648,7 @@
  {
   "id": "ce5b6e5e09ca",
   "title": "製造業の生成AI、ツール満足度73.8％もROIを把握するのは8.1％ ストックマーク調査",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53bFRVdEQ4WE5uQzc4aEFGak9rQnpWQWlwc2JOUWh3RUgxNXJrbC1CSHVxMVFYQTF0VjNnRzRqRWNfYnd4MHJ6Q2VKR19qZ2oy?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zM2M1eGpPTnRqaWRGbktHalVnaHRTb2tmRG1HLUc1NlNpaHJnUG9ldTJ2c21WYlpHcVFwU0lWRXZzeW51T3VwVWN2WGY?oc=5",
   "source": "Biz/Zine",
   "summary": "",
   "publishedAt": "2026-12-03T04:15:00.000Z",
@@ -4726,19 +4883,6 @@
   "isPR": false
  },
  {
-  "id": "cbe7d8e2496a",
-  "title": "Google Workspace導入企業向け｜Geminiで進める社内FDE育成の進め方レポート【2026年12月版】",
-  "url": "https://ascii.jp/elem/000/004/457/4457652/?rss",
-  "source": "ASCII.jp",
-  "summary": "",
-  "publishedAt": "2026-12-03T04:00:00.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "8a3f3885faca",
   "title": "AI関連株7銘柄、損益計算書に載らない「隠れた財務リスク」",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTcGpkWWNVLV81WDE1N0pRcGVxaGxvN2JJMk1KYmptMERwdUJ4aFFsVFVGdDJwdmFCTzBKSXY5LXMwNWI4emtqd1I2WEUxWFVtSDhFeVRzOXhVUQ?oc=5",
@@ -4819,10 +4963,10 @@
  {
   "id": "8f22a08c11eb",
   "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
-  "url": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
-  "source": "はてなブックマーク",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOExlOEJwMmlwUTBuR0tWQWh3SmNJWGVXamloanN1TngtejFIRU5Pek5DXzZKNU41bHJvd2JxbmRjVjEzdElUbHpYWUNiNGt5RlpGQkZaSmtzVGpNWElXNVZXeHlYSVU1ZEVN?oc=5",
+  "source": "GIGAZINE",
   "summary": "Googleがリアルタイムでユーザーと会話できる音声会話AI「Gemini 4 Live」と、リアルタイムで音声を翻訳可能な通訳AI「Gemini 4 Live Translate」をリリースしました。 Gemini 4 Live & Gemini 4 Live Translate: Real-time AI htt…",
-  "publishedAt": "2026-12-03T03:49:45.000Z",
+  "publishedAt": "2026-12-03T03:46:00.000Z",
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261203-gemini-4-live-translate%2F",
   "categories": [
    "product",
@@ -5121,7 +5265,7 @@
  },
  {
   "id": "724f4d80cef3",
-  "title": "７千億円稼ぐ生成AI 「燃料」にされる人間の作品、作者の危機感（朝日新聞）",
+  "title": "7千億円稼ぐ生成AI 「燃料」にされる人間の作品、作者の危機感（朝日新聞）",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Oby1nbFhhdkNfM0RjN3RCLVlGXzhDeTMtUzZ1eFRLN3hiNVEySXRrLUU5bWdacU9tcjZqSUphcDUwdFh0ekpjVF9PVEFpNDlsSk1ERGVaM044ZTdMLU5LT0cxR0lNUGZaVm5feTVZaURhcE13VF9pdUk2dldnVVE?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
@@ -5775,6 +5919,19 @@
   "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ff67e0d19b25",
+  "title": "日経平均、一時600円超高 AI関連株に買い戻し",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oRm9kbXJpOVBKN1l6SnkwendWbmFqN200RG1ZeEJtWW9jUFJRMnFnbVVBWlUtZWpsWDA1OG5JOWloY3lHS0YyWlNLU1h4S3hCUzM1b18wbGpDRTIybzI3cm1DS2Z5aEdWYzVQWHRlcTdPSXl6?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-03T02:26:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
