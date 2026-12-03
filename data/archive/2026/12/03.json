@@ -1,5 +1,45 @@
 [
  {
+  "id": "fbdfa37caeff",
+  "title": "重み共有は本当に効くのか: LoopTitanの反証をトイ実験で確かめる",
+  "url": "https://zenn.dev/matsushima_a/articles/day-065-looptitan-weight-sharing-vs-optimizer",
+  "source": "Zenn",
+  "summary": "day-064では、「鎖をたどる(chain-following)」タスクで、1個のTransformerブロックを**同じ重みで4回ループさせたモデル(looped、36,752パラメータ)**が、**別々の重みを持つ4層モデル(deep、137,168パラメータ)**とほぼ同じ精度(hops=4で100.00% …",
+  "publishedAt": "2026-12-03T14:59:03.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "46e2dd5351fd",
+  "title": "Windows の Claude Code の Bash ツールでは、\\\\ が黙って \\ 1つになる（単引用符の中でも）",
+  "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-bash-backslash-pair",
+  "source": "Zenn",
+  "summary": "Windows の Claude Code で、Bash ツール（Claude がコマンドを実行するための道具）に次のコマンドを流させました。 od -c は、受け取った中身を1文字ずつ表示するコマンドです。bash の決まりでは、単引用符（'...'）の中の文字は何も変わりません。だから a \\ \\ b と出るはず…",
+  "publishedAt": "2026-12-03T14:56:55.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2c3b260144f7",
+  "title": "【個人開発】1億円分のコードをAIに書かせて分かったAI時代のソフトウェア設計の極意（要約）",
+  "url": "https://zenn.dev/noarts/articles/b7e3762d26eaaa",
+  "source": "Zenn",
+  "summary": "AIにコードを書かせる機会が増えた一方で、「思った通りのものができない」「修正を重ねるうちに破綻する」という声も少なくありません。 原因の多くは、データ構造やUI/UXの設計を人間が考えずにAIへ丸投げしていることにあります。 3年間でAIに大量のコードを書かせ、大規模相当の個人開発を回してきた経験から、AIと協業し…",
+  "publishedAt": "2026-12-03T14:56:45.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e4ab49de80db",
   "title": "AGENTS.md だけではコーディングエージェントは自走しない：形式検証、E2E、PR レビューまで自動化する",
   "url": "https://zenn.dev/orcalogy/articles/8cb83ae9f623aa",
@@ -1316,10 +1356,10 @@
  {
   "id": "b4c18e8da74a",
   "title": "AIエージェントの買い物、アマゾンは遮断・ウォルマートは容認―割れる米小売り大手",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZWRqZHNCcURBWTBhc2dNRngwTzg1ZDdJNG0xVzRyX3BFNi1UNnMtUlNyYXZZQlRPZU9TRnRPN3lGa2tsU0kycXlfQjJwdGV3WEtFRTY3c2VtSmo0YXFJOEtGaXE4ME020gFoQVVfeXFMUGFlZGpkc0JxREFZMGFzZ01GeDBPODVkN0k0bTFXNHJfcEU2LVQ2cy1SU3JhdllCVE9lT1NGdE83eUZra2xTSTJxeV9CMnB0ZXdYS0VFNjdzZW1KajRhcUk4S0ZpcTgwTTY?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMeEIxVy1kdTdvLXBhM2lDOWhXcHZBY2pZRVRDdmNGMDBOREtSbzRvUFVPUXI2T05hV01zR3o2SnNIeVl6cEZRZlpLMTlicmx5OW5qdW9lLXRhSmFvdXRQcTFXTdIBaEFVX3lxTFBhZWRqZHNCcURBWTBhc2dNRngwTzg1ZDdJNG0xVzRyX3BFNi1UNnMtUlNyYXZZQlRPZU9TRnRPN3lGa2tsU0kycXlfQjJwdGV3WEtFRTY3c2VtSmo0YXFJOEtGaXE4ME02?oc=5",
   "source": "財経新聞",
   "summary": "",
-  "publishedAt": "2026-12-03T11:17:00.000Z",
+  "publishedAt": "2026-12-03T11:17:39.000Z",
   "image": "",
   "categories": [
    "other"
@@ -4964,7 +5004,7 @@
  {
   "id": "ce5b6e5e09ca",
   "title": "製造業の生成AI、ツール満足度73.8％もROIを把握するのは8.1％ ストックマーク調査",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53bFRVdEQ4WE5uQzc4aEFGak9rQnpWQWlwc2JOUWh3RUgxNXJrbC1CSHVxMVFYQTF0VjNnRzRqRWNfYnd4MHJ6Q2VKR19qZ2oy?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zM2M1eGpPTnRqaWRGbktHalVnaHRTb2tmRG1HLUc1NlNpaHJnUG9ldTJ2c21WYlpHcVFwU0lWRXZzeW51T3VwVWN2WGY?oc=5",
   "source": "Biz/Zine",
   "summary": "",
   "publishedAt": "2026-12-03T04:15:00.000Z",
@@ -6132,19 +6172,6 @@
   "isPR": false
  },
  {
-  "id": "bf64207a989c",
-  "title": "最大4枚でVRAM合計128GB！ ASUS、AIアクセラレータ「UGen Intel Arc Pro B70 32GB」発売",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HX3FDYTB4SEdHckhQYU1RVDZlblRlekcxLS1La0Q4d25pU2VsOTJ5R3h6a3FSekZFelBsNHdNX2Q1ejNKMm0tbjVwWlRrc0JvU1VHMWNZaElvb2J6UUcySHRYRExxM3pSRllfN21fWkRTVDVNMk9tdmZoZw?oc=5",
-  "source": "ニコニコニュース",
-  "summary": "ASUS JAPANは「ASUS UGen Intel Arc Pro B70 32GB GDDR6」を12月4日に発売。32GB GDDR6 ECCメモリーと最大367 TOPSのAI演算性能を備え、ローカルLLM運用やAIエージェント構築を支援する。最大4枚でVRAM合計128GBの構成に対応し、Ollamaやl…",
-  "publishedAt": "2026-12-03T02:42:18.000Z",
-  "image": "https://ascii.jp/img/2026/12/03/4560224/s/4ff8db1204b76e43.png",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "c55614f2509f",
   "title": "Akamai Inferenceとは ― オープンウェイトモデルをOpenAI互換APIで呼び出してみる",
   "url": "https://qiita.com/isss802/items/3af3d3db865d7aec2bbc",
@@ -6399,10 +6426,10 @@
  {
   "id": "e3f487273a47",
   "title": "AIは賢すぎる？ 電通が開発した、あえて言葉を忘れさせるLLM",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IdTFRX0JUQjQtRUF4WFhZMTZHR3lDcDNTWERYdm9LRGlybEYyWjhhbFlSdXZSM1U5bzRuX01nVkkzNU82TXB1eDlEXzB3TjdxZWJ0VjhlS2pNb1oxM3ZWbm5Jbk9qWHBE?oc=5",
-  "source": "マイナビニュース",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ta2lkSlR6UDByUUdvU1ZPTTgyRUJhR2hvbEw2ejNXb3ZHSTdBQ3BJMW9JSzYzM3E4UUJ4SExzUEJzTnNvQ2t3aXV3Snh4WFhtZHh3bmtCRVFkSnN6ZkFVcWN1MkdPVHdRbkFZUE9lSlZNdmliRVZGZV9pYmvSAXxBVV95cUxOU2tpZEpUelAwclFHb1NWT004MkVCYUdob2xMNnozV292R0k3QUNwSTFvSUs2MzNxOFFCeEhMc1BCc05zb0Nrd2l1d0p4eFhYbWR4d25rQkVRZEpzemZBVXFjdTJHT1R3UW5BWVBPZUpWTXZpYkVWRmVfaWJr?oc=5",
+  "source": "ｄメニューニュース",
   "summary": "",
-  "publishedAt": "2026-12-03T02:21:51.000Z",
+  "publishedAt": "2026-12-03T02:21:00.000Z",
   "image": "",
   "categories": [
    "other"
@@ -6473,6 +6500,19 @@
   "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bf64207a989c",
+  "title": "最大4枚でVRAM合計128GB！ ASUS、AIアクセラレータ「UGen Intel Arc Pro B70 32GB」発売",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9odnFVcm83cC12MTdjVTVwNW5BTnlZMWlYUk14bGs1VTdqYTRmMHE0dXI5U1pSZFlORDFqLXE2X081MjVRWTB4cm81MXdQWERZMDFNbQ?oc=5",
+  "source": "ASCII.jp",
+  "summary": "ASUS JAPANは「ASUS UGen Intel Arc Pro B70 32GB GDDR6」を12月4日に発売。32GB GDDR6 ECCメモリーと最大367 TOPSのAI演算性能を備え、ローカルLLM運用やAIエージェント構築を支援する。最大4枚でVRAM合計128GBの構成に対応し、Ollamaやl…",
+  "publishedAt": "2026-12-03T02:15:00.000Z",
+  "image": "https://ascii.jp/img/2026/12/03/4560224/s/4ff8db1204b76e43.png",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -10089,7 +10129,7 @@
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12RFFublVRQkhFdWg1Y3RMQ3Zjc2o0Q2VTLW5EMjVmVjlVSVE5YWc4dkREb09abVJ4cjVwajBJWE8tZDl6WnFPdU14ZHU0Y05wTlR4MzRKOEFjd1BaUDNkSERpcjZhM1RySHQ3SnlDbnZxVjhX?oc=5",
   "source": "BigGo ファイナンス",
   "summary": "",
-  "publishedAt": "2026-12-02T21:10:59.000Z",
+  "publishedAt": "2026-12-02T21:10:38.000Z",
   "image": "",
   "categories": [
    "policy"
