@@ -5,8 +5,29 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-04T17:00:25.871Z</updated>
+  <updated>2026-12-04T17:30:27.324Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>商品写真1枚から7秒ループ動画を作るパイプラインを組んだので、つまずいた点を全部書く</title>
+    <link href="https://qiita.com/happywanai/items/d76151aa5f114e38a8f1"/>
+    <id>https://aimatome.gamelab.website/#63c748a59fb6</id>
+    <updated>2026-12-04T17:20:11.000Z</updated>
+    <summary>Qiita ／ EC の商品ページ用に、静止画から短いループ動画を作る作業を自動化寄りに組み直しました。結論から書くと、難しいのは生成ではなく「入力の設計」と「出力の検証」でした。同じところで詰まる人が多いと思うので、手順と雛形を残します。 前提と構成 入力: 商品写真（透過なし、長辺...</summary>
+  </entry>
+  <entry>
+    <title>新東通信、「スキンケア商品選択における生成AIの利用実態調査」を実施</title>
+    <link href="https://news.google.com/rss/articles/CBMieEFVX3lxTFAzaUJsMkE2Y3N6MkpXcUF2Q05NN0lTZElRS2Y2dTJXWWlSekN2cTBIcTZ1M2YzbWJwZk91bVlWMVhHLXhKZWJLWDR3ZnZqaWNrcF9lRGh2TWJvaXJPX0JGaEJlZUJZZVBwZ1NFRlZZNm5PNmJkYVVYSA?oc=5"/>
+    <id>https://aimatome.gamelab.website/#278ea513697b</id>
+    <updated>2026-12-04T17:00:32.000Z</updated>
+    <summary>ニコニコニュース</summary>
+  </entry>
+  <entry>
+    <title>オラクルのクレジットコストが過去最高、OpenAIの収益未達で債券投資家に動揺</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5QS191V2xLTm9fMm1vMHdyTlRDeUhoVjdITTlEUDJqcEprbGNCaDJ6UE9RRkZwWGVya09vZUd5cWptcldxSFVLR0d6aHQxbWd6eUxGNFhuN0F4RFJzOERhNmlybEt1c09Wc19iR3ZTYnBtdVR2?oc=5"/>
+    <id>https://aimatome.gamelab.website/#bf377c8a882c</id>
+    <updated>2026-12-04T16:55:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
   <entry>
     <title>【第25回】ゼロから目指す! CCDV-F合格への道：合格体験記</title>
     <link href="https://qiita.com/Ray_T/items/cd4b71ee2153a92b23cb"/>
@@ -34,13 +55,6 @@
     <id>https://aimatome.gamelab.website/#4f3cfa0d57c8</id>
     <updated>2026-12-04T16:30:21.000Z</updated>
     <summary>ニコニコニュース</summary>
-  </entry>
-  <entry>
-    <title>Claude Code セッション 再開のやり方：公式の続け方と、スマホからも同じ会話を続けるセルフホスト型 ADE</title>
-    <link href="https://qiita.com/devEric_ai/items/cc1db49c6301522ec009"/>
-    <id>https://aimatome.gamelab.website/#89625a1a84b2</id>
-    <updated>2026-12-04T16:29:05.000Z</updated>
-    <summary>Qiita ／ Claude Code セッション 再開、と検索したなら、探しているのはおそらく「昨日の会話に戻って、そのまま続きを頼みたい」ということだと思います。Claude Code には claude --continue と claude --resume があり、Codex に...</summary>
   </entry>
   <entry>
     <title>CoreWeave株が急落、OpenAIの収益未達でAIクラウド支出の見通しに暗雲</title>
@@ -71,6 +85,13 @@
     <summary>Infoseek</summary>
   </entry>
   <entry>
+    <title>生成AIに「不動産投資会社のおすすめは？」を144回質問、言及率50%超は4社【2026年11月調査】</title>
+    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTFBNMk04Wlk2aVpMdVlZaWxWTlBMWWw2RTA5dktwbXhsSm1ZV3JpMjE4UWxDalpsbktEZ1RVNjNvWThDbTNTTWxQSmJEZEx0dFV2YXVSLV81aURFdWRlTWNTOUhXMkxlY282czFrbmFvU1liZw?oc=5"/>
+    <id>https://aimatome.gamelab.website/#61bfe5614bff</id>
+    <updated>2026-12-04T15:10:02.000Z</updated>
+    <summary>Infoseek</summary>
+  </entry>
+  <entry>
     <title>「neoAI Chat for オンプレミス」を機能強化 ～AIエージェント機能に加え、画像の読み取りやExcel・PowerPointの生成にも対応～</title>
     <link href="https://news.google.com/rss/articles/CBMickFVX3lxTFBxSFBMMFJtdzZrWXJtbV9CM3JPZFotR3FsTlhUTUZYbU1JQ19DalctdExQdE4xdkJtYzNXbGk4VDRLay0xeWRJS3hzbzR0bU85OW5tM2c0MFhBdWFnYnVnRjJGb0xvN0pKVTg2djlGWHpmdw?oc=5"/>
     <id>https://aimatome.gamelab.website/#2729406b3f8c</id>
@@ -85,11 +106,11 @@
     <summary>Infoseek</summary>
   </entry>
   <entry>
-    <title>多様性摩擦×生成AI</title>
-    <link href="https://news.google.com/rss/articles/CBMieEFVX3lxTE04SjRlbFBsMVN6S1RTRTByMmNhRnRDSWxMa3JFSVpEUmdTbC1xSDB6OHY4NG9BQnh3dlhfY2V6cmN2UTlhSFhzX1hiQi15NnBsYmJncE5jZllVYVptalpHWUZ2TjZpZnJMeGdPLVlnb1FxRGxHSGhZYQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#f9372b5a9343</id>
-    <updated>2026-12-04T15:00:29.000Z</updated>
-    <summary>ニコニコニュース</summary>
+    <title>厳格なセキュリティ基盤のもとClaude Enterpriseを導入、システム開発においてAI活用を加速</title>
+    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTFBXUHFPNDhIMDkxZDFqbS1OZEhSaEdLVWlHV1Z6R3ZZQ3BudURjallnNEMyeTV0UWpnYUtyM1h5YU5hY19HeHZFek0xOUljZlB5dmZwV0d5TVc2Wmo2alpCd2owaUx1cjJYZjVablFlcEtoUQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#240c545f2a57</id>
+    <updated>2026-12-04T15:10:02.000Z</updated>
+    <summary>Infoseek</summary>
   </entry>
   <entry>
     <title>ChatGPT Plusに常時稼働AI「dots」―日本でも提供、保存済みログインに対応</title>
@@ -121,9 +142,9 @@
   </entry>
   <entry>
     <title>AIエージェント導入企業の99%がトラブルや「ヒヤリハット」を経験―EY調査</title>
-    <link href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FbWJ3djRnZ1BuSWJUQk1ZUDNzZXR1a1dkd0c2VHN2Tlg1bGtBMVhOVGw4bXFIMTJBNzVIZWI0eVM5TzQ4NjFNMXB6SG9KVndELTRINk5pMFFhMTUxX0t1bjZVa9IBaEFVX3lxTE1qOXphY3A0VDUtZGNnU1FPYnZsbTJxYTE5UWoxcWxZUmtyOE5rajRjNE11aE9CZXJXM2FEcHpnYUprazlOOS10MjRLRS1XNHdyYWx6d2xDNm9RdUxDRVl1UkFKWEhMd3Bf?oc=5"/>
+    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qOXphY3A0VDUtZGNnU1FPYnZsbTJxYTE5UWoxcWxZUmtyOE5rajRjNE11aE9CZXJXM2FEcHpnYUprazlOOS10MjRLRS1XNHdyYWx6d2xDNm9RdUxDRVl1UkFKWEhMd3Bf0gFoQVVfeXFMTWo5emFjcDRUNS1kY2dTUU9idmxtMnFhMTlRajFxbFlSa3I4TmtqNGM0TXVoT0JlclczYURwemdhSmtrOU45LXQyNEtFLVc0d3JhbHp3bEM2b1F1TENFWXVSQUpYSEx3cF8?oc=5"/>
     <id>https://aimatome.gamelab.website/#ca76a12b82b0</id>
-    <updated>2026-12-04T14:22:05.000Z</updated>
+    <updated>2026-12-04T14:22:00.000Z</updated>
     <summary>財経新聞</summary>
   </entry>
   <entry>
@@ -134,6 +155,13 @@
     <summary>Pasquale Pillitteri</summary>
   </entry>
   <entry>
+    <title>AI戦略、人員数ありきは誤り―製造業経営者が説く全体最適</title>
+    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4X09hTEl5dmI1R0c1cU05YUlRTml5T19odTg2MGRtOVZ0UG5RTm9XWGNEOG15dzAzdmZCeGZUbk5HX3picDZPQ0FxMjR6Vmd4Z1YwVzZrZDNqS2Z6RWo0b0ZiT005eWRH0gFoQVVfeXFMUHhfT2FMSXl2YjVHRzVxTTlhSVFOaXlPX2h1ODYwZG05VnRQblFOb1dYY0Q4bXl3MDN2ZkJ4ZlRuTkdfemJwNk9DQXEyNHpWZ3hnVjBXNmtkM2pLZnpFajRvRmJPTTl5ZEc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#30babcf069f3</id>
+    <updated>2026-12-04T14:15:00.000Z</updated>
+    <summary>財経新聞</summary>
+  </entry>
+  <entry>
     <title>OpenAI収益が2か月停滞 米国半導体株が再下落</title>
     <link href="https://news.google.com/rss/articles/CBMic0FVX3lxTE56R1lLSWs2U0VXWWlkbjRaa3JHRWlJdkl3YTM5MDNibEhuZ2E0SlBJN3VJUUtONHJ4bWVTaVVZSmdGQjFOTkVvbTdkRHZNa1VwOEM5SE54aVprYWtESDVTNzJnS1cwalllWUV0Z0F2SDRSX00?oc=5"/>
     <id>https://aimatome.gamelab.website/#0514bebef626</id>
@@ -142,7 +170,7 @@
   </entry>
   <entry>
     <title>OpenAI、年換算収入が社内目標を約20%下回る―AI関連株に売り広がる</title>
-    <link href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BTEgyUE5OaUNxbGJkZTdhM2EyR2tPTXR0UUoyZTVJSGgtVmJtUzhnT1hia0tlWnZPWmNjTkEtT041UGtpdHRNS240azZpZElPQWpQY1c2SkRYbXcxaW1FLVhn0gFoQVVfeXFMUHV6UXZoOW1PSGZjRXNUUkZaV2JxM3ZKSk16eVdZVm1pdXBMSGMtdERia0xEdmVydHFrWTRac3pIWWFJZDZMZWpfQVNoOE8zRFdFc1dDaGk3Q2JFYlFqd3pxVGRuemsySFI?oc=5"/>
+    <link href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpTHRKSm9qdEFfMlJUV05reHN0VG1ycG8tOEZiQmNRQWZuWm9yb3BmUHpsWFU4amRhbjQyQzZ4YXNaVVZxR0RReUZvY29tdlNWT2RLNk9aSXFsX2xZTUFQZW9PNNIBaEFVX3lxTFB1elF2aDltT0hmY0VzVFJGWldicTN2SkpNenlXWVZtaXVwTEhjLXREYmtMRHZlcnRxa1k0WnN6SFlhSWQ2TGVqX0FTaDhPM0RXRXNXQ2hpN0NiRWJRand6cVRkbnprMkhS?oc=5"/>
     <id>https://aimatome.gamelab.website/#2b9a05ceb05d</id>
     <updated>2026-12-04T14:03:51.000Z</updated>
     <summary>財経新聞</summary>
@@ -204,6 +232,13 @@
     <summary>ビジネス+IT</summary>
   </entry>
   <entry>
+    <title>OECD 世界経済成長率上方修正 AI投資が押し上げるも 日本は主要国で最低水準</title>
+    <link href="https://news.google.com/rss/articles/CBMiekFVX3lxTE81VFRzX0g1OVliUk5kdzN6RFBUWnZDVjRuT1o5QThhVnlmVnFJZzRYTkZVU0NyVjBTMGZ0OFhmSjN4NkprUXFnYmxodEt1WDQ1eUZNUmJpbGZseDJIN0c0bUZPNTRkdVRlUU5qNVRjZlRCaTZfaUhGT0ZB?oc=5"/>
+    <id>https://aimatome.gamelab.website/#e4cbff46dcd5</id>
+    <updated>2026-12-04T12:57:06.000Z</updated>
+    <summary>テレ朝NEWS</summary>
+  </entry>
+  <entry>
     <title>OpenAIの売上伸び悩みでAI関連取引に動揺：ソフトバンク反落、CoreWeave・オラクル・デルも下落</title>
     <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBveGhGaVJOaElPV0NLbklmc1BjRC1KNFBodVpoTWJXY3p0QzVnYXhxRUZiOEhvN2ZhUWM2blBlWDJrT3ZwbE9fZHh1ZFQyVnhFNWR4T0ZYc2pGRzNGZWt3eHkyOVFoWVBYeXhVMzROSU82QVVV?oc=5"/>
     <id>https://aimatome.gamelab.website/#4a3ab69b248b</id>
@@ -239,11 +274,11 @@
     <summary>Unite.AI</summary>
   </entry>
   <entry>
-    <title>OpenAIの売上が2カ月足踏み、社内目標を約2割下回る AI関連株が軒並み下落</title>
-    <link href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxNemljMnVvYnZnMDlUeUpBRmxGSjE2cThIQlZXWklxclZ4a1ZfeEhkWW4xR3lUMDJVWVFhY0xucm5nOUE2SFlwTkNJR05fUFljdGpFWVdJWHlZS3JtMjF4WWJ2RUtQLVJtbGVEQVFGdHp0ZFlsMm1hZWlqTW5sREx5ZUhWR3dqbWpZQWVDY3BJbERYQkoyWVo0MzJZNW9BUXVVRFlYeVhBVl9zWXFOV2pTN2stcnJEM0JuWVlVVkdZQVpsei1XX0ItNUpXbnpZZVJoeExzanI2d283aEdWd25XYnlVZndYUHJ2Y2toMEp6VTU3Z3pV?oc=5"/>
-    <id>https://aimatome.gamelab.website/#79a1606986f7</id>
-    <updated>2026-12-04T12:16:27.000Z</updated>
-    <summary>Martin Cid Magazine</summary>
+    <title>J1長崎、AI検知導入でSNS誹謗中傷対策！「担当者の負担軽減しながら…」</title>
+    <link href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lblJaVFQxREhKWnpSUEtfV2ZOUnRDZVhqaTRZa2ZUZFhyWHdzSENUWGxaVk5sQlZFb2ZuYnJENFdLWnBDakFRVUYtYkZ4TXRqQzdTSk1kX0pucDNXaHpiRmFOVWQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#3d5fd3d4e01f</id>
+    <updated>2026-12-04T12:03:12.000Z</updated>
+    <summary>千葉テレビ放送</summary>
   </entry>
   <entry>
     <title>Googleが2026年11月のAIアップデートを公表、「Gemini 4」シリーズや検索・マップ・端末連携を拡張</title>
@@ -321,40 +356,5 @@
     <id>https://aimatome.gamelab.website/#a61ad0b30c73</id>
     <updated>2026-12-04T11:39:27.000Z</updated>
     <summary>はてなブックマーク ／ 野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう 2026-11-13 23:50…</summary>
-  </entry>
-  <entry>
-    <title>ファーウェイのスマートフォンはChatGPTを使えますか？使い方は？</title>
-    <link href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHREZW50UEM5QjE2cXBxR1lIXzRHOEdBYW5kanh6ZTRsdTFMN3JaTndtZlN0YWpMWWJ3SElFTVQxc1lwaHpCVHlFbURnMG5xQUhqNWh5QjNKVjFTS2lGN0JJNjZrTnN6WUhDQnNDbG9mZDFadUhJcVRRNi1wb3RFVjJUMFJ3bWs?oc=5"/>
-    <id>https://aimatome.gamelab.website/#2d12ba8337b1</id>
-    <updated>2026-12-04T11:33:46.000Z</updated>
-    <summary>Vietnam.vn</summary>
-  </entry>
-  <entry>
-    <title>顧客理解のためのAIエージェント「チャネルトーク」を展開するChannel Corporation、35億円を調達！フュージョンエネルギーの実現に取り組むStarlight Engine、25億4,500万円を調達！【最新スタートアップニ…</title>
-    <link href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9waWZiQzhoWVVURzV5em9CbE0yZm56eFViVmhmZGtlcGNueVBhU0lhLWV5U08zeThnOE5KWllSaEo2dmlYRU1senl0X0xzQjd4V2NFMk1XSDIxVnVhcElOSWdseFU?oc=5"/>
-    <id>https://aimatome.gamelab.website/#5d0ee4733d56</id>
-    <updated>2026-12-04T11:31:35.000Z</updated>
-    <summary>STARTUP DB ENTERPRISE</summary>
-  </entry>
-  <entry>
-    <title>「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測</title>
-    <link href="https://zenn.dev/semjin/articles/673eef432a14b4"/>
-    <id>https://aimatome.gamelab.website/#9f292bca2225</id>
-    <updated>2026-12-04T11:30:51.000Z</updated>
-    <summary>Zenn ／ 個人で AI エージェントを毎日運用する中で、最上位モデル1つで回すのをやめた。詰まるのは性能ではなく、利用量の枠・機密・コストの3点だったからです（前提は自宅 PC・RTX 3070 Ti／VRAM 8GB での個人運用） 代わりに、仕事の要件で「席」を6つに分けました。判断／調査／下処理／ローカル頭脳／ローカル汎…</summary>
-  </entry>
-  <entry>
-    <title>日経平均が一時６万円割れ、ＡＩ・半導体株が売られる</title>
-    <link href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZEdINlpnZ1JBcm9DOTNfbHEwV3U1YUV0QVItbUVGSjZUdnpvcmpkTzB5cHJ2ZUZDQ05COUx6TnRxc2xzUGY2X2Y3NFNzeDdFZmc?oc=5"/>
-    <id>https://aimatome.gamelab.website/#3100b6f42904</id>
-    <updated>2026-12-04T11:30:50.000Z</updated>
-    <summary>株探</summary>
-  </entry>
-  <entry>
-    <title>グーグル、検索に「パーソナル・ナレッジ・エージェント」の未来像－AI競合の追い上げで</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9iOS1IZFhQNjZiUXdiN2d0cUhiUG5ONGM2VXdfS0NUSVdNYThHSnprUGtEc1ViU2hiMUlLS0pSc1NpaWI5UWFvZkhJck9qM1lTVzJLQTNiR2ZYRFlVUG11VV9aanp5dmE0R2JvYmRoNW1Qa0pp?oc=5"/>
-    <id>https://aimatome.gamelab.website/#59dbaae8ae46</id>
-    <updated>2026-12-04T11:25:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
   </entry>
 </feed>
