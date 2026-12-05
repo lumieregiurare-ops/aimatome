@@ -130,6 +130,33 @@
   "isPR": false
  },
  {
+  "id": "5510cc555008",
+  "title": "AIによるWebサイト自動監視・防御システムの設計",
+  "url": "https://zenn.dev/quantumaisafe/articles/912f29ed30d639",
+  "source": "Zenn",
+  "summary": "量子AIセーフガードで実際に動かしている見守りの設計を、判定のロジックを中心に紹介します（2026年12月2日時点）。「AIが24時間監視」とは書きません。判定はルール、AIは説明役という分担の理由も含めて書きます。 対象は「作ったきり」の中小企業・クリニックのサイト。サーバーには入れない（外から見えるものだけ） 運…",
+  "publishedAt": "2026-12-05T15:39:36.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f764ab39e455",
+  "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
+  "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+  "source": "Zenn",
+  "summary": "私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 …",
+  "publishedAt": "2026-12-05T15:38:33.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "598456af9aef",
   "title": "AI連携 - Zscaler AI Guard data into the CrowdStrike Falcon",
   "url": "https://qiita.com/mizumoto-da/items/32b84b16294fb182b488",
@@ -139,6 +166,33 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "952ed602ab0c",
+  "title": "Eng ThriveでAI時代の開発生産性を考える",
+  "url": "https://zenn.dev/appleworld/articles/7e33f5961a637d",
+  "source": "Zenn",
+  "summary": "こんにちは。株式会社アップルワールドのプロダクト開発部部長の高丸（@takamario）です。 弊社ではこの半年ほど、EngThrive というフレームワークを使った開発生産性の計測に取り組んでいます。 AIコーディングツールの普及によって、コードを書くスピードやPRの数は以前と比べて大きく増えました。 しかし、AI…",
+  "publishedAt": "2026-12-05T15:27:26.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2b2b467901e7",
+  "title": "Claude Code を Python から「関数」として呼ぶ：claude -p で JSON Schema どおりの出力を得る",
+  "url": "https://zenn.dev/zyunn93/articles/c36a2a671ee63f",
+  "source": "Zenn",
+  "summary": "Claude Code は対話して使うツールですが、claude -p（ヘッドレスモード）を使うと、Python から関数のように呼び出して、決まった形の JSON を受け取ることができます。 私は日本株デイトレードの売買判断を Claude にさせる検証システムを作っていて、バックテストのたびに判断を数百回呼び出し…",
+  "publishedAt": "2026-12-05T15:19:29.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -178,6 +232,59 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d06f5a1381d0",
+  "title": "AIへの指示ファイルを目次にする設計：膨らむCLAUDE.mdやAGENTS.mdを短く保つための運用",
+  "url": "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
+  "source": "Zenn",
+  "summary": "CLAUDE.mdやAGENTS.mdのような指示ファイルは、使っているうちにどんどん長くなります。AIが同じ間違いをするたびにルールを一つ足し、新しい業務を頼むたびに手順を書き足していくと、気づけば数百行を超えています。 私は指示ファイルに中身を書き込まず、目次の役目だけを持たせるようにしています。指示ファイルには…",
+  "publishedAt": "2026-12-05T15:01:05.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "565bdf315afd",
+  "title": "企画から発表資料まで、Claudeと人間2人でカメラ×AIのプロトタイプを作った話",
+  "url": "https://zenn.dev/safie_inc/articles/778d70b30fe1b1",
+  "source": "Zenn",
+  "summary": "この記事はセーフィー Advent Calendar 6日目の記事です。 こんにちは。セーフィーエンジニアの村尾です。 少し前になりますが、開発本部のワーキンググループで、こんなものを作りました！！ これは「Safie Coach」という、子どもの練習をSafieのカメラで録画して、回数を自動で数えるWebアプリのプ…",
+  "publishedAt": "2026-12-05T15:00:06.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d1c42d44295a",
+  "title": "code is memory - レセプト基盤のアーキテクチャとAI",
+  "url": "https://zenn.dev/litalico/articles/1e75a172425dbb",
+  "source": "Zenn",
+  "summary": "この記事はLITALICO Engineers Advent Calendar 2026 カレンダー1の6日目の記事です。 2026-11-15に、potetoことLauren Tan氏の講演「All Code Is Slop」がYouTube上で公開され、この記事を書いている時点で193万回再生されており、話題とな…",
+  "publishedAt": "2026-12-05T15:00:06.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7332fd7de52e",
+  "title": "自分がボトルネックにならないために「手放す」",
+  "url": "https://zenn.dev/kazudeath1/articles/dea6bb31371769",
+  "source": "Zenn",
+  "summary": "この記事は Goodpatch Advent Calendar 2026 の6日目の記事です。 Goodpatch で ReDesigner というプロダクトの開発をしている、かずです。 AI によって、仕事も含めた生活が大きく変わってきています。これまで当たり前だと思っていた常識も、どんどん覆されていきます。 その…",
+  "publishedAt": "2026-12-05T15:00:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  }
