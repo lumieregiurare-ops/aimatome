@@ -1,5 +1,60 @@
 [
  {
+  "id": "113baa3bdda2",
+  "title": "MediaPipe Face Mesh（478ランドマーク）をブラウザ完結WASMで動かし、黄金比・左右対称性・目尻の角度をゼロGPUコストで計測する設計",
+  "url": "https://qiita.com/dshuang341/items/62249516c6c5555678f0",
+  "source": "Qiita",
+  "summary": "背景：顔分析WebアプリのプライバシーとGPUコスト問題 顔型診断や黄金比計測のWebアプリでは、ユーザー画像をバックエンドへ送信してGPU推論を行う構成が一般的ですが、無料ユーザーのトラフィックが増えるほど推論コストが膨らみ、プライバシー懸念も大きくなります。 Face...",
+  "publishedAt": "2026-12-05T13:23:14.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "58b2e05718f9",
+  "title": "安いAIモデルは、本当に安いのか？ 画像認識AIの実測から考えるコスト最適化",
+  "url": "https://qiita.com/harupython/items/922b9378def9b7f335f6",
+  "source": "Qiita",
+  "summary": "はじめに 家計簿アプリ「マネーちゃん」の開発で、レシートから商品名や金額、支払い方法を読み取る機能に取り組んでいます。 画像認識をAIに任せると、OCRの結果を構造化する処理を自分で細かく実装せずに済みます。一方で、サービスとして提供する以上、精度だけでなく応答時間や1回...",
+  "publishedAt": "2026-12-05T13:21:45.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b48e3ef82811",
+  "title": "OpenClawの59体専門エージェントを動かす方法",
+  "url": "https://qiita.com/fukukei23/items/3c5515ca91355a2a2f07",
+  "source": "Qiita",
+  "summary": "AIエージェントに「今のタスクに合った専門家」を自動で呼び出せる仕組みがあります。OpenClawのagency-agents機能です。 59体の専門エージェントを5カテゴリに分類し、タスクに応じて最適なペルソナをロードする仕組みを3ヶ月運用しているので、設計思想から具体的...",
+  "publishedAt": "2026-12-05T13:08:58.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e86578275042",
+  "title": "Cloudflare Pages FunctionsだけでMCPサーバーを公開した手順と、ハマった4つの欠陥",
+  "url": "https://qiita.com/algoent/items/2dc5bd5c3388d82a1bf4",
+  "source": "Qiita",
+  "summary": "何を作ったか フリマ・ECの販売手数料を計算するMCP（Model Context Protocol）サーバーを公開しました。ツールは5つあります。 booth_fee：BOOTHの販売手数料と受取額 mercari_fee：メルカリの販売手数料と受取額 raku...",
+  "publishedAt": "2026-12-05T13:08:05.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "92b20db2dbb9",
   "title": "HappyWan (happywanai.org) を使った生成 AI ワークフロー整理：入力設計と検証ポイント",
   "url": "https://qiita.com/mryangsd/items/c15223b200c1cd9760bc",
@@ -22,6 +77,19 @@
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b91b7e107be5",
+  "title": "国内株式市場見通し：AI・半導体関連株のリバウンドには目先一服感が強まる公算",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yLUtDdHhIaDhacXpQWFBZc2lnd0doMDBRT3NkaXlzSG9ndkxzN3QxbENtUDVCQmpXVG0yRjRwbGhJc0FRWVJmUmpIUTVZa1l6elE?oc=5",
+  "source": "株探",
+  "summary": "",
+  "publishedAt": "2026-12-05T12:30:11.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -621,6 +689,19 @@
   "categories": [
    "product",
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "cc9dba497566",
+  "title": "AI時代のジャーナリズム：報道機関が直面する3つの生存課題",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXlXQmdUMkpRSHhRcG8weHlBaWpBdWx4Y05PWmZObDk4T2NWVEUycGdDWnZDLXd2QjhxdlZDOFlyekdJR3Raa0JvN0VmYlIwMXg1aU1qbE5wNVRvNkpIZDNQa1FOQWJlVU53M2xIYXZqWEFyNlpWUDh4QlRCcjFseHZnbEpwT0ptY25adFhB?oc=5",
+  "source": "Vietnam.vn",
+  "summary": "",
+  "publishedAt": "2026-12-05T09:36:22.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -1322,6 +1403,19 @@
   "isPR": false
  },
  {
+  "id": "5f8aa0ab37b9",
+  "title": "Anthropicの15億ドルAIサービス投資の内側——Ode | Eddie Siegel & Hugh Wimberly｜Latent Space",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sdzlqZDctbTgwc1pkdW9oZm9IVXhnS1E3WFJrVWM2dG1VbUwyVE9KXzVJOFYyWU9Td00ybmQ0Wi1COFVlU1hxd2VoZUhGS1ZIeDloRndpMFNhZmlINnc?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-05T06:33:19.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4fb2af1bdc09",
   "title": "0。Prefectが『完成した見た目の出力だけが残り、途中で人が止まれる点がない』と課題視してThruWireを買収した日、自分のステップ0・ステップ1に残っていた外部検証可能な記録の数だった",
   "url": "https://qiita.com/Hideki_Tamae/items/fcd3edadc880094a2b09",
@@ -1503,19 +1597,6 @@
   "image": "",
   "categories": [
    "model",
-   "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "b91b7e107be5",
-  "title": "国内株式市場見通し：AI・半導体関連株のリバウンドには目先一服感が強まる公算",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yLUtDdHhIaDhacXpQWFBZc2lnd0doMDBRT3NkaXlzSG9ndkxzN3QxbENtUDVCQmpXVG0yRjRwbGhJc0FRWVJmUmpIUTVZa1l6elE?oc=5",
-  "source": "株探",
-  "summary": "",
-  "publishedAt": "2026-12-05T05:36:57.000Z",
-  "image": "",
-  "categories": [
    "infra"
   ],
   "isPR": false
@@ -2840,7 +2921,7 @@
  {
   "id": "0c3e6ddb964b",
   "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ (1/3)",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wVmVuUWJ5VTgwcWY3XzJPeWVXc2sxdnBpYnp2RTJSeHJyNHlEVF9ydFU5QTI2eFlOdmdfYVlzZHlpQlJpMl9QbUI0c1ZrVEpuV19CMnpwYXFzNEg3TzFaSw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWOUhqS2NUcXF2eld0LXh1a2ZBVVRJdjFhSGNFOWZwcHVoMGlHdldMZTlRYy16b0pETnJmSUNTbTFtMVBPeWRhMmRlSnF6cC1KZ09wMw?oc=5",
   "source": "ASCII.jp",
   "summary": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。",
   "publishedAt": "2026-12-05T01:00:00.000Z",
@@ -3101,19 +3182,6 @@
   "isPR": false
  },
  {
-  "id": "da0460c8908e",
-  "title": "国立大１５校、ＡＩ就活支援 検討含め２割、活用講座も",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZk5rVWVBLWE4eFQ3djBWZVpmOUlBLUxaWjBPd1FaNnlJN09BMlh5aEM1MU1JQXctUExGQ3oxTjI0SEhLbmVFbzc2OThZUWpqWElUdFRLWWI2YXdISEx2Q2lfTHpFWjdJTVhWcG9ld213eXlYTWc?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-05T00:11:15.000Z",
-  "image": "",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "66c808f6a07d",
   "title": "Fivetran CEOジョージ・フレイザー氏、データチームの新たな仕事はAIへのコンテキスト供給だと語る―その答えはすでにウェアハウスにある",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01bkdYY3d6RUw1VFpRYTdGeWVPcnlTLXhtcmZtZE5EdDV1SVlkeEtJaXZ6VE5rZ01aM2ZudWVhRWhvb0U0UmhzZTg5S2RXTlRmcTgzQ2hrYjBBZw?oc=5",
@@ -3175,6 +3243,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "da0460c8908e",
+  "title": "国立大１５校、ＡＩ就活支援 検討含め２割、活用講座も",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02aHZMRDBULXVzZGlpT3JIU2lFNXpnWDBLbEVmdWtsTnY5RDVndE9WX3dXNXlCSU5uSHVxRWlDeW16WWFicXVDUTR3RGJSbjlhRTZSTDktUmRkZk1TbmZ0YUVTV3hnYk54YnlqRG43bFBCWUVLcEdSMS13Q2E?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T00:01:49.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -4569,6 +4650,19 @@
   "isPR": false
  },
  {
+  "id": "64564259f0a3",
+  "title": "マーケティング業務を自社で回せる形へ。生成AIを活用した内製化・自動化支援を開始",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55OXZYcF9saHpHYTB5TW9vRTluRkJEdDEzc09rT2t3V1NkdzMtYXEwZ2w3TEVodjVhVVNCU2k1M3pnZVFNMlBfZEFYNUMtX2RyTThzaHBIa1huRUk?oc=5",
+  "source": "朝日新聞",
+  "summary": "",
+  "publishedAt": "2026-12-04T20:34:07.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c69b078b81c5",
   "title": "【開催報告】生成AIが通話の文脈から危険を察知する「みやブルフォン」ラウンドテーブルを開催",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xS3hEdUFRRDlpa2tETzg4UndaZDVJbG9LaHd2U3QtU29iZW9JcWNXRENUaWRVeFVQZWdvbDY3bHVvY213UTZ6bFBTNmQ4eGZydWc?oc=5",
@@ -4578,19 +4672,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "5f8aa0ab37b9",
-  "title": "Anthropicの15億ドルAIサービス投資の内側——Ode | Eddie Siegel & Hugh Wimberly｜Latent Space",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sdzlqZDctbTgwc1pkdW9oZm9IVXhnS1E3WFJrVWM2dG1VbUwyVE9KXzVJOFYyWU9Td00ybmQ0Wi1COFVlU1hxd2VoZUhGS1ZIeDloRndpMFNhZmlINnc?oc=5",
-  "source": "BigGo ファイナンス",
-  "summary": "",
-  "publishedAt": "2026-12-04T20:17:02.000Z",
-  "image": "",
-  "categories": [
-   "business"
   ],
   "isPR": false
  },

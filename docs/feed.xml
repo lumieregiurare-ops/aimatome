@@ -5,35 +5,42 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-05T13:00:27.157Z</updated>
+  <updated>2026-12-05T13:30:29.709Z</updated>
   <author><name>AI matomechatter</name></author>
   <entry>
-    <title>HappyWan (happywanai.org) を使った生成 AI ワークフロー整理：入力設計と検証ポイント</title>
-    <link href="https://qiita.com/mryangsd/items/c15223b200c1cd9760bc"/>
-    <id>https://aimatome.gamelab.website/#92b20db2dbb9</id>
-    <updated>2026-12-05T12:55:30.000Z</updated>
-    <summary>Qiita ／ 概要 本記事では、生成 AI ツール HappyWan（happywanai.org）の公開仕様をベースに、実務検証で確認すべき入力設計・出力チェック項目を整理します。 対象プロダクト: HappyWan 概要: Live AI video &amp; image gener...</summary>
+    <title>MediaPipe Face Mesh（478ランドマーク）をブラウザ完結WASMで動かし、黄金比・左右対称性・目尻の角度をゼロGPUコストで計測する設計</title>
+    <link href="https://qiita.com/dshuang341/items/62249516c6c5555678f0"/>
+    <id>https://aimatome.gamelab.website/#113baa3bdda2</id>
+    <updated>2026-12-05T13:23:14.000Z</updated>
+    <summary>Qiita ／ 背景：顔分析WebアプリのプライバシーとGPUコスト問題 顔型診断や黄金比計測のWebアプリでは、ユーザー画像をバックエンドへ送信してGPU推論を行う構成が一般的ですが、無料ユーザーのトラフィックが増えるほど推論コストが膨らみ、プライバシー懸念も大きくなります。 Face...</summary>
   </entry>
   <entry>
-    <title>【LangChain】ModuleNotFoundError: No module named ‘langchain.chains’ の原因と解決法</title>
-    <link href="https://qiita.com/boku_research/items/8268866d72bbeca1e718"/>
-    <id>https://aimatome.gamelab.website/#b0b76b4f2fe7</id>
-    <updated>2026-12-05T12:32:37.000Z</updated>
-    <summary>Qiita ／ PythonでLangChainを使用している際にModuleNotFoundError: No module named &#39;langchain-community&#39;や関連するインポートエラーが発生する場合、v0.1.0以降におけるライブラリのパッケージ構造の大幅な変更が原...</summary>
+    <title>安いAIモデルは、本当に安いのか？ 画像認識AIの実測から考えるコスト最適化</title>
+    <link href="https://qiita.com/harupython/items/922b9378def9b7f335f6"/>
+    <id>https://aimatome.gamelab.website/#58b2e05718f9</id>
+    <updated>2026-12-05T13:21:45.000Z</updated>
+    <summary>Qiita ／ はじめに 家計簿アプリ「マネーちゃん」の開発で、レシートから商品名や金額、支払い方法を読み取る機能に取り組んでいます。 画像認識をAIに任せると、OCRの結果を構造化する処理を自分で細かく実装せずに済みます。一方で、サービスとして提供する以上、精度だけでなく応答時間や1回...</summary>
   </entry>
   <entry>
-    <title>AI時代になぜ人は非効率に熱狂するのか</title>
-    <link href="https://qiita.com/maskot1977/items/cf827fd88f6c0971d80c"/>
-    <id>https://aimatome.gamelab.website/#383064f9ecae</id>
-    <updated>2026-12-05T12:28:48.000Z</updated>
-    <summary>Qiita ／ 提供された情報源では、生成AIの活用による開発プロセスの効率化やコードレビュー、テスト設計、エージェントシステムの構築に関する実践的な知見が多数共有されています。また、クラウドインフラやネットワークの移行手法、古いハードウェア上でのシステム稼働といった技術的な挑戦も取り上...</summary>
+    <title>OpenClawの59体専門エージェントを動かす方法</title>
+    <link href="https://qiita.com/fukukei23/items/3c5515ca91355a2a2f07"/>
+    <id>https://aimatome.gamelab.website/#b48e3ef82811</id>
+    <updated>2026-12-05T13:08:58.000Z</updated>
+    <summary>Qiita ／ AIエージェントに「今のタスクに合った専門家」を自動で呼び出せる仕組みがあります。OpenClawのagency-agents機能です。 59体の専門エージェントを5カテゴリに分類し、タスクに応じて最適なペルソナをロードする仕組みを3ヶ月運用しているので、設計思想から具体的...</summary>
   </entry>
   <entry>
-    <title>アンサンブル学習とは？基礎から応用までわかりやすく解説</title>
-    <link href="https://qiita.com/mrmrmr/items/15dc232464e6fd9386bc"/>
-    <id>https://aimatome.gamelab.website/#e26bf4295ae9</id>
-    <updated>2026-12-05T12:24:31.000Z</updated>
-    <summary>Qiita ／ アンサンブル学習とは 複数のモデルを組み合わせて、より良い予測を目指す手法。機械学習やディープラーニングを学ぶ際に、非常に重要な概念です。 基本的な定義 アンサンブル学習（Ensemble Learning）は、複数の弱学習器を組み合わせることで、より強力な予測器を構築...</summary>
+    <title>Cloudflare Pages FunctionsだけでMCPサーバーを公開した手順と、ハマった4つの欠陥</title>
+    <link href="https://qiita.com/algoent/items/2dc5bd5c3388d82a1bf4"/>
+    <id>https://aimatome.gamelab.website/#e86578275042</id>
+    <updated>2026-12-05T13:08:05.000Z</updated>
+    <summary>Qiita ／ 何を作ったか フリマ・ECの販売手数料を計算するMCP（Model Context Protocol）サーバーを公開しました。ツールは5つあります。 booth_fee：BOOTHの販売手数料と受取額 mercari_fee：メルカリの販売手数料と受取額 raku...</summary>
+  </entry>
+  <entry>
+    <title>国内株式市場見通し：AI・半導体関連株のリバウンドには目先一服感が強まる公算</title>
+    <link href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yLUtDdHhIaDhacXpQWFBZc2lnd0doMDBRT3NkaXlzSG9ndkxzN3QxbENtUDVCQmpXVG0yRjRwbGhJc0FRWVJmUmpIUTVZa1l6elE?oc=5"/>
+    <id>https://aimatome.gamelab.website/#b91b7e107be5</id>
+    <updated>2026-12-05T12:30:11.000Z</updated>
+    <summary>株探</summary>
   </entry>
   <entry>
     <title>Google「Gemini Drop」特設サイト閉鎖</title>
@@ -41,20 +48,6 @@
     <id>https://aimatome.gamelab.website/#58a6ba86d412</id>
     <updated>2026-12-05T12:09:21.000Z</updated>
     <summary>Jetstream</summary>
-  </entry>
-  <entry>
-    <title>音声も、AIも、翻訳も。すべてあなたのPCの中で完結するローカルAI音声翻訳ソフト「Aletheion」を公開しました</title>
-    <link href="https://zenn.dev/repogami/articles/f31533bfbd1dc8"/>
-    <id>https://aimatome.gamelab.website/#fb263f4e1fe1</id>
-    <updated>2026-12-05T11:55:20.000Z</updated>
-    <summary>Zenn ／ 「音声も、AIも、翻訳も。すべてあなたのPCの中で。」 長時間の英語音声や動画を日本語に翻訳したいとき、「クラウド API の従量課金がかさむ」「機密・プライベートな音声を外部サーバーに送りたくない」という課題があります。 これを解決するため、Windows + NVIDIA GPU 上で 100% ローカル・オフラ…</summary>
-  </entry>
-  <entry>
-    <title>エージェントは「見回り」と「台帳」で仕事をする — 業務管理エージェント Kagari の運用実録</title>
-    <link href="https://zenn.dev/makoshino/articles/b1-kagari-ledger-patrol"/>
-    <id>https://aimatome.gamelab.website/#a629cae5997b</id>
-    <updated>2026-12-05T11:50:09.000Z</updated>
-    <summary>Zenn ／ 業務管理エージェント「Kagari」を作りました。方針は一行です。 頼まれる前に見回り、進められる所まで進め、owner にしかできないことだけを owner に出す。 Kagari はチャットで話しかける相手ではありません。裏で動き続ける「見回り役」です。Slack・メール・カレンダー・日報などを読み、仕事の進み具…</summary>
   </entry>
   <entry>
     <title>YouTubeが歌手まねたAI動画に歯止め策「声の不当利用防ぐ」 [AIの時代]</title>
@@ -106,20 +99,6 @@
     <summary>ビジネス+IT</summary>
   </entry>
   <entry>
-    <title>Knowledge Studio を試してみました:ナレッジ管理は楽になるか</title>
-    <link href="https://zenn.dev/yuji_sakurai/articles/02332863fadd68"/>
-    <id>https://aimatome.gamelab.website/#e9640784e6ba</id>
-    <updated>2026-12-05T10:38:32.000Z</updated>
-    <summary>Zenn ／ GitHub で管理しているナレッジを、Knowledge Studio（Knowledge Catalog のプレビュー機能）のコンテキスト セットに反映して使えるかを、前回の記事で試しました。今回は、その続きとして、ナレッジの管理がやりやすくなるかを確かめました。実際の社内資料と、ダミーの 1 件を使っています。…</summary>
-  </entry>
-  <entry>
-    <title>同じAIモデルでも廃止日が90日ズレる：8プラットフォームの公式終了日を追跡するカレンダー</title>
-    <link href="https://zenn.dev/decisionary/articles/62f0713f9aa404"/>
-    <id>https://aimatome.gamelab.website/#5edaee9fc0f0</id>
-    <updated>2026-12-05T10:38:15.000Z</updated>
-    <summary>Zenn ／ 複数のクラウドやAPIで同じAIモデルを使っていると、公式の廃止（Deprecation / Retirement）日がプラットフォームごとに全然違うことがありますよね。 直近の公式ドキュメントを見ても、これくらい差があります。 gpt-4o-mini-2024-07-18：OpenAI API は 2027-01-…</summary>
-  </entry>
-  <entry>
     <title>GoogleのGeminiが2週間でClaudeのコーディング呼び出し14%を奪取、月額200ドルプランのコスパが逆転</title>
     <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBSZzB0dXN6QkltWURsYTZKcHZ1MEdWR2ctMkVObGN2RDlrZFdwNEJmMFhZRXlvQTlVS1ZJNmsySU8zbXlpOEotcTFlbUNvZUptdHVHWjRqbVRsZWs2bmxQdHF0V1FqZnJJdW5mVVRfUGt1QkF2?oc=5"/>
     <id>https://aimatome.gamelab.website/#e1d2e20b9a5d</id>
@@ -148,13 +127,6 @@
     <summary>EnterpriseZine</summary>
   </entry>
   <entry>
-    <title>LLMから確実にJSON構造化出力を引き出すフォールバック設計</title>
-    <link href="https://zenn.dev/aman179102/articles/ai_agent_structured_json_groq-2026"/>
-    <id>https://aimatome.gamelab.website/#e9c80b20ae33</id>
-    <updated>2026-12-05T10:06:56.000Z</updated>
-    <summary>Zenn ／ 近年、LLM（Large Language Model）を活用したデータ生成は多くの業務で不可欠になっています。 しかし、実際にプロダクションで運用する際には以下のような課題が頻繁に発生します。 これらを解決するために、JSONスキーマ検証、レートリミットバックオフ、決定的フォールバックを組み合わせたパイプライン設計…</summary>
-  </entry>
-  <entry>
     <title>ケイト・ブランシェット、ケイト・ウィンスレットら、AIの「偽物」規制を英政府に要求（映画.com）</title>
     <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1kSmtTamE3dGRvcGJuM3ZsdXU0TV9nX0hJU3lmRVJwdlhudXNuNFFXc3FFR2QyVUtoN2pVbXBvTkx5Q1dhT1lMa21URklVdXV6bkNWU3NWRnNGS0dSQmZDcUliTzVXUVVIekpiMDlkeEt6NG1LeFNFV2pOR0g4eUE?oc=5"/>
     <id>https://aimatome.gamelab.website/#8fc1917d3736</id>
@@ -169,18 +141,18 @@
     <summary>Vietnam.vn</summary>
   </entry>
   <entry>
-    <title>ローカル翻訳の間違いを TranslateGemma の 4B・12B・27B で比べたら、大きくして直るものと直らないものに分かれた</title>
-    <link href="https://zenn.dev/maruhana/articles/translategemma-size-quality"/>
-    <id>https://aimatome.gamelab.website/#b6df0b1c54d3</id>
-    <updated>2026-12-05T09:52:08.000Z</updated>
-    <summary>Zenn ／ XRグラスのカメラで視界の英語を翻訳する実験の続きである。構成とアプリの仕組みは計測の落とし穴の記事とGPUで測り直した記事に書いたので、この記事では繰り返さない。 ひとことで言うと メガネ型の画面に字幕を出す趣味の実験で、翻訳の間違いがいくつか残っていた。翻訳の頭脳を小・中・大と取り替えて、同じ文で間違いが直るかを…</summary>
-  </entry>
-  <entry>
     <title>ChatGPTの「dot」がフランスにも上陸</title>
     <link href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HUXVZdHVLZDJheVVFNnlMemJ2ZHBINDJuRkIzQW5hc2hUa09qQ3pGcWd1US1mUnNHTm1jb0NxYUVPUWx3bmR3aDdfcDFNNXQtNWVFVTVuUDByRUFmUHlXWmk3QQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#63475714d582</id>
     <updated>2026-12-05T09:37:15.000Z</updated>
     <summary>Korben</summary>
+  </entry>
+  <entry>
+    <title>AI時代のジャーナリズム：報道機関が直面する3つの生存課題</title>
+    <link href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXlXQmdUMkpRSHhRcG8weHlBaWpBdWx4Y05PWmZObDk4T2NWVEUycGdDWnZDLXd2QjhxdlZDOFlyekdJR3Raa0JvN0VmYlIwMXg1aU1qbE5wNVRvNkpIZDNQa1FOQWJlVU53M2xIYXZqWEFyNlpWUDh4QlRCcjFseHZnbEpwT0ptY25adFhB?oc=5"/>
+    <id>https://aimatome.gamelab.website/#cc9dba497566</id>
+    <updated>2026-12-05T09:36:22.000Z</updated>
+    <summary>Vietnam.vn</summary>
   </entry>
   <entry>
     <title>【米中間選挙】民主党が上下両院で過半数確実 劣勢トランプ氏は「拒否権」示唆で徹底抗戦か、AI・半導体株など日本への影響は？【Nスタ解説】</title>
@@ -195,13 +167,6 @@
     <id>https://aimatome.gamelab.website/#2cc256804520</id>
     <updated>2026-12-05T09:14:00.000Z</updated>
     <summary>Zenn ／ この記事は、社内アドベントカレンダー12/5の記事です。 最近、脆弱性の情報が次から次へと発表されて大変ですよね。 どういう脆弱性なのか、自分たちのプロダクトには関係あるのかなどなど 情報のキャッチアップと対応の判断がとにかく求められて大変です。 今回はその問題を少しでも解決するための脆弱性検知ツールを作成してみまし…</summary>
-  </entry>
-  <entry>
-    <title>【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表</title>
-    <link href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCR1gxRXBXS2NEcHliS3hQSDlYZ0ZLdGpDbTdGd2pFZEJQdUx0WklEZTJnb19TSzF5LTBSSDNNMzduVnhzVXlJb2lqLWVGZERrVmc?oc=5"/>
-    <id>https://aimatome.gamelab.website/#b20ecae3bb64</id>
-    <updated>2026-12-05T09:13:35.000Z</updated>
-    <summary>DXマガジン</summary>
   </entry>
   <entry>
     <title>GoogleのAIエージェント「Antigravity」、セキュリティ変更で利用枠回復し実用性向上 - X</title>
@@ -246,13 +211,6 @@
     <summary>AppBank</summary>
   </entry>
   <entry>
-    <title>Claude Code の使用量は、1時間あけた次の返事で増える</title>
-    <link href="https://zenn.dev/xblacktea/articles/fb7ef219fcbe38"/>
-    <id>https://aimatome.gamelab.website/#9359e0ccf611</id>
-    <updated>2026-12-05T08:52:41.000Z</updated>
-    <summary>Zenn ／ Claude Code を定額のプランで使っていると、5時間や1週間の使用量の上限が気になる。よく聞くのは「会話が長くなると重くなるから、こまめに新しい会話にしよう」という話だ。 私の Mac mini に残っていた、Claude Code の10月24日から11月30日までの記録（会話 435・返事 約8.2万回）…</summary>
-  </entry>
-  <entry>
     <title>ユナイテッド航空がAIエージェントによる航空券予約を禁止 — 利用規約で制限、FAA規制上の確認義務が主な根拠</title>
     <link href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9BU2pPY2lMVTVEZUFISF9TbTAxdjN2QllYWDQ1NWZLVENqLUhISXVyR2JFTnRZb2Z6SERmSmpDOXVIT1FhS2xLeE9ldmoxRTh3WUxuWk1Obkl0eGxXWUxyV0tPV0pHOFE3Rlo3VXVR?oc=5"/>
     <id>https://aimatome.gamelab.website/#09c97ff3d172</id>
@@ -279,13 +237,6 @@
     <id>https://aimatome.gamelab.website/#42ba36fbe8d3</id>
     <updated>2026-12-05T08:35:07.000Z</updated>
     <summary>Zenn ／ ポエムです！ なぜ個人ならmain直pushでいいのに、チームだと不安なのかという問いから 最近、AIコーディングの議論の中で Verification Engineering（検証エンジニアリング） や、Formal Verification、形式手法 という言葉を目にする機会が増えてきました。 ここでいうVeri…</summary>
-  </entry>
-  <entry>
-    <title>そのまま使える形で返ってくる AIへの頼み方</title>
-    <link href="https://zenn.dev/tsumugi1031/books/ddbb86b41213d2"/>
-    <id>https://aimatome.gamelab.website/#a6305579151e</id>
-    <updated>2026-12-05T08:34:29.000Z</updated>
-    <summary>Zenn ／ AIに頼んでも『なんとなく違う』答えが返ってくる――原因はAIの性能ではなく、頼み方の解像度不足です。本書では、頼む前に決める4要素（対象・形・材料・確認）を軸に、調べものと文章の下書きを『そのまま使える形』で受け取るための手順と型をまとめました。専門用語は使わず、明日の仕事にそのまま使える依頼文テンプレートも収録し…</summary>
   </entry>
   <entry>
     <title>SnapdragonでOKなら、32GBの900gアンダーのノートPCが20万円切り！ ASUS「Zenbook SORA」が買い</title>
@@ -356,5 +307,54 @@
     <id>https://aimatome.gamelab.website/#74c66cccf4e4</id>
     <updated>2026-12-05T07:43:02.000Z</updated>
     <summary>AT PARTNERS</summary>
+  </entry>
+  <entry>
+    <title>ドキュメントと実装の乖離を防ぐ〜温故知新トレーサビリティマトリクス〜</title>
+    <link href="https://zenn.dev/edash_tech_blog/articles/06c33f0ca9baf6"/>
+    <id>https://aimatome.gamelab.website/#3e3b733f9374</id>
+    <updated>2026-12-05T07:42:24.000Z</updated>
+    <summary>Zenn ／ こちらはe-dash advent calendar 2026の5日目の記事となります。 AI 駆動開発が広がるなかで、Spec-Driven Development（SDD）が注目を集めました。要件 → 設計 → タスク → 実装と順に詰めていけば、要件と実装は自然に対応する、という考え方です。ところが現実には、「…</summary>
+  </entry>
+  <entry>
+    <title>AI と作る電子工作 ― 基板を設計して、検品して、売るまで</title>
+    <link href="https://zenn.dev/satokokit/books/ai-denshi-kousaku"/>
+    <id>https://aimatome.gamelab.website/#59473e9cc6e4</id>
+    <updated>2026-12-05T07:37:16.000Z</updated>
+    <summary>Zenn ／ Claude Code と一緒に FM 音源ボードの回路図・基板・ファームウェア・書き込みページを作り、手はんだで組んで検品し、販売するまでの記録。AI がどこでまちがえたか、人が何を確かめたかを、失敗も含めて書きます。</summary>
+  </entry>
+  <entry>
+    <title>そろそろ決断のタイミング!? CORSAIRのDDR5-6000 32GB（16GB×2）が約6万7000円は今だとお買い得</title>
+    <link href="https://ascii.jp/elem/000/004/458/4458255/?rss"/>
+    <id>https://aimatome.gamelab.website/#056eca6d5d95</id>
+    <updated>2026-12-05T07:35:00.000Z</updated>
+    <summary>ASCII.jp ／ AIデータセンターの需要が一段落して、メモリー価格の下落を待っている人は多いはず。でも、それが2年以内に起きるか、起きたところで今より大幅に価格が下がるか……正直わからないんですよね。というわけで、そろそろDDR5メモリー購入の決断するタイミングかも。</summary>
+  </entry>
+  <entry>
+    <title>ジェンスン・フアン氏、中国へのAIチップ密輸を認める…トランプ氏「支持撤回もあり得る」</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTGNLMzI5ekh1TXhHRldhYVFyRF8xVi1IZ1NFNUxvQkpaNWxjcG15WU9iVy1ZbVQ3T2VWdmFHM2EzS044b2pvVEM5X1o3alptVU9VdElfY3NuWlZaaUsyWDNIT2MyM3A2bzZ5UUJOWjdIVUdz?oc=5"/>
+    <id>https://aimatome.gamelab.website/#fdc5ff86cb57</id>
+    <updated>2026-12-05T07:35:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>Cursor公式プラグイン集166件を読む：plugin.jsonとMCP、スキル／フックの構成</title>
+    <link href="https://zenn.dev/shun_producer/articles/cursor-plugins-166-official"/>
+    <id>https://aimatome.gamelab.website/#f71c85fca7c3</id>
+    <updated>2026-12-05T07:33:51.000Z</updated>
+    <summary>Zenn ／ cursor/pluginsは、Cursor公式のプラグイン仕様と公式プラグイン集のリポジトリだ。2026年12月4日時点でスター21,379、フォーク2,532、コミット888回、作成2026-01-23、GitHub Trending 5位。.cursor-plugin/marketplace.json の登録数…</summary>
+  </entry>
+  <entry>
+    <title>DSHのセッション一覧にプロジェクト名と色を取り戻すプラグインを作った</title>
+    <link href="https://zenn.dev/tonbi_attack/articles/dsh-session-list-project-labels"/>
+    <id>https://aimatome.gamelab.website/#bb1cf12c82fa</id>
+    <updated>2026-12-05T07:26:09.000Z</updated>
+    <summary>Zenn ／ DSH（DeepSeek Harness）のWeb GUIでは、サイドバーの表示を「In one list」に切り替えると、すべてのセッションが1本のリストに並びます。セッション名と更新時刻は分かりますが、どのWorkspace（プロジェクト）の作業なのかは分かりません。Workspaceごとの見出しが消えるためです…</summary>
+  </entry>
+  <entry>
+    <title>PCC(Private Cloud Compute) で日記から物語を生成するアプリを作った</title>
+    <link href="https://zenn.dev/musatarosu/articles/c3f9ae4cf2d566"/>
+    <id>https://aimatome.gamelab.website/#392676083830</id>
+    <updated>2026-12-05T07:14:23.000Z</updated>
+    <summary>Zenn ／ 個人で「日々ノ文庫」という iOS アプリを作っています。 日記を書くと、その日の出来事が短い物語になって届き、7日たつと1冊の小説として本棚に並ぶ、というアプリです。 物語を書いているのは、Apple の Foundation Models です。 日記はとてもセンシティブなものなので、外のサービスには絶対に送りた…</summary>
   </entry>
 </feed>
