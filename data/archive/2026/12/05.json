@@ -1,5 +1,97 @@
 [
  {
+  "id": "78fc707c0516",
+  "title": "【ハンコ文化再臨】AIで作ったドキュメントを信じてもらいたい",
+  "url": "https://qiita.com/omt_teruki/items/0053df19f5825c106193",
+  "source": "Qiita",
+  "summary": "こんにちは。 テックリードのTerukiです。 皆さんClaudeなどのAIでいろいろな調べ物をさせたりドキュメントを作成したりしていると思います。 私も特に最近ドキュメントを作りがちなのですが、テキトーに作ったものとめちゃくちゃ時間を掛けて作り込んだものが同じように見えて...",
+  "publishedAt": "2026-12-05T14:55:48.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f3068b4ae9bd",
+  "title": "Gemini 4のリーク、VSCode拡張機能に見つかったGluon、Cobalt、Krypton",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmt6SFVKTmlDY1JObmR0WFpybGlGaXNleUI5SkRNc0paUnpBUWhNN0JCVVNLTVZCU1EwZlF2UldmNHdnV0tyUUpidTJqcDltYXZxOEVLYkJfREhIYlhwZ2RaUzJpamY0R1dCaTBSMTNEd3VKcXdiYkw0SkgxWExYTDVjYXZVbks1N2hxWkZB?oc=5",
+  "source": "Pasquale Pillitteri",
+  "summary": "",
+  "publishedAt": "2026-12-05T14:50:53.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "de58bb867c92",
+  "title": "ブラックフライデーでAI代理購入額が95％急増、ストライプが集計（ビジネス＋IT）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QTC1HM0UwT19PRlRDTFYzeFhkNi1iRUFneHRSV29ZcUdHdHBYajd5RHpmZHdZLTlGY3BWSDJfeXFTRlBIZGt4QTg0ejhqalRSX0l0YTVoOU02d3RQQnhxazBRUGlqWlE4SkVSZVhDdE8wQUlpOEplUzhPWVBzWWs?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-05T14:50:06.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "401bde2316bf",
+  "title": "AIデータセンターの監視データ設計：GPU・電力・液冷を同じ時刻で比較するためのイベントモデル",
+  "url": "https://qiita.com/REALPARTNERS/items/028145f8c0b38e312f02",
+  "source": "Qiita",
+  "summary": "GPU利用率が落ちたとき、原因がGPU側とは限りません。電力制限、冷却条件、通信待ちなど、複数の層を同じ時間軸で確認する必要があります。 ところが、GPU監視と設備監視では計測周期も時計も単位も違います。この記事では、別々のシステムから来る値を比較するための最小イベントモデ...",
+  "publishedAt": "2026-12-05T14:40:03.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f97195ce2f7f",
+  "title": "GPU液冷の必要流量をPythonで計算する：800kWとΔTから始めるCDU設計の整理",
+  "url": "https://qiita.com/REALPARTNERS/items/38e48e47cc1089db915a",
+  "source": "Qiita",
+  "summary": "GPUサーバーの液冷を検討するとき、冷却能力のkWと冷却水のL/minを同じ表で扱う必要があります。必要流量を一度コードで計算しておくと、温度差や液冷への熱移行率を変えたときの影響が見えます。 この記事では、熱収支から流量を計算し、CDU（Coolant Distribut...",
+  "publishedAt": "2026-12-05T14:39:04.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c9240cd3e50e",
+  "title": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5",
+  "source": "ビジネス+IT",
+  "summary": "",
+  "publishedAt": "2026-12-05T14:37:03.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1aa5e5bac70e",
+  "title": "AIデータセンターの「1MW」をPythonで分解する：IT負荷・施設電力・ラック数の計算",
+  "url": "https://qiita.com/REALPARTNERS/items/29778205663ce6cd5d5b",
+  "source": "Qiita",
+  "summary": "AIデータセンターの容量を扱うとき、「1MW」が何を指すかで計算結果が変わります。受電点の電力なのか、IT機器が消費する電力なのか。ここを同じ値として扱うと、GPUに使える電力を過大に見積もります。 この記事では、設備計画の初期比較に使う小さなPythonモデルを作ります。...",
+  "publishedAt": "2026-12-05T14:34:19.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "2c1b01313e91",
   "title": "自分の学びを放ったらかしてないか？",
   "url": "https://qiita.com/lonely_kenty/items/46b051a4b2217d0c2e85",
@@ -319,6 +411,19 @@
   "isPR": false
  },
  {
+  "id": "707f6a6a1030",
+  "title": "Gemini 4 Neon、Google検索での利用条件と使い方",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85V1AzWUVOdTBsNXB5X1RKbjd2bGVfcTNVQllMMmNTQ0xKcm9CeUVSRVoxWlJXVXY2NVpBQll4YkszNE9qcDBHMEZxUmJZa3pXdnR3cGhycEg5UjRVZS14Q3VnUEJWb1FENHQxaTlkVVloSW42RlBJckFIRHJOMFk?oc=5",
+  "source": "Meteora Web",
+  "summary": "",
+  "publishedAt": "2026-12-05T11:36:03.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d2d9fb01ebec",
   "title": "AIバブル警戒が再燃する12月 「夢のある株」だけのポートフォリオを、ストック型ビジネスで守るという発想",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Kak5NWUt5aWdBOGVwMHF5ZThZZmNickhKVUZ5R1Nob0RGYl91a0lwMWxxLWFOTXA2Y3pHWkNiZU5DUl9XNlZ0cHdNclB5Njd4UGNxRUp6ZjNyTFk?oc=5",
@@ -413,10 +518,10 @@
  {
   "id": "6e3104912ca1",
   "title": "【NTTデータ】古い基幹システムを生成AIで再設計！開発工期約4割短縮・保守開発工数約5割削減を見込む新サービス",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUSmVZWG82R2ZPSzZKRndTclUyNFBLUkd5QzZEeHpxeUllMFdJRVR4d0FIc09Wa0dhZUREWm9iWXNvbDNPeVE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kcE5wdHhSVTRxREI5aV9jaWZDWm1fNE9sMGRvWEJLMGJZZUNqelJrREt4ZDA1ZFAyXzNlS0tNNmVqakFjV05JY2ZHMjJQdUJL?oc=5",
   "source": "DXマガジン",
   "summary": "",
-  "publishedAt": "2026-12-05T11:02:47.000Z",
+  "publishedAt": "2026-12-05T11:03:45.000Z",
   "image": "",
   "categories": [
    "case"
@@ -1027,6 +1132,19 @@
   "source": "Qiita",
   "summary": "資格問題集サイトのトップページで、Claude Codeは、まだ作っていない機能を別枠にまとめました。4項目すべてに「準備中」の札が付いていました。「作ると決まった機能は、できている扱いで書いてよい」というルールは、メモリに書いてありました。ただ、そのメモリは対象を「店舗向...",
   "publishedAt": "2026-12-05T08:48:21.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fab54758d98d",
+  "title": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxSmNLX2ZyUXE4N3JIenhoM0tnSjJHSFJVWWJwZFFWcWdtVVBZeUZRVzRnVk13SXhycTRjUHNMODRtYlAyWXNCM3RGMWtNbzMtSExJTlZfN0NBaVY0VVFV?oc=5",
+  "source": "千葉テレビ放送",
+  "summary": "",
+  "publishedAt": "2026-12-05T08:48:07.000Z",
   "image": "",
   "categories": [
    "other"
@@ -2472,6 +2590,20 @@
   "isPR": false
  },
  {
+  "id": "a27346961256",
+  "title": "政府「エッセンシャルサービス」AI導入加速へ 中小企業支援も | NHKニュース | ＡＩ・ネット・ＩＴ、企業・経営、医療・健康",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjZlb1lXRkZiaEdmZlBMV19WYnRmbldENEp3NjdkT3F1aERRczlPWk1jSjZkcUFiTF9LSThGVU5YcUpnMFdKcmR4bEdRN3hJWU5NaW9obklhVVZubXJj?oc=5",
+  "source": "NHKニュース",
+  "summary": "",
+  "publishedAt": "2026-12-05T02:52:23.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "971147f68211",
   "title": "政府 社会支える「エッセンシャルサービス」にAI導入加速へ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjZlb1lXRkZiaEdmZlBMV19WYnRmbldENEp3NjdkT3F1aERRczlPWk1jSjZkcUFiTF9LSThGVU5YcUpnMFdKcmR4bEdRN3hJWU5NaW9obklhVVZubXJj?oc=5",
@@ -2684,6 +2816,19 @@
   "isPR": false
  },
  {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWnpta0FnOFNrRDczaFJiNGV5RDNZZ0ZaMVNReG94SzZHOHBscDVUbUJ1VFVrUUJoSE5RcUNTd251b0NRMmtnbm5lMzRoYUhRaXhLWFBNNFc0R0x0YXVINzBHanprVDNjaDZSbGxnQThPOWlaNXpMY0FpNHQ1SXd4RkhLRlA5MnE5?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T02:08:52.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "a8d60bd1d5cc",
   "title": "【素材探し・サイズ展開が時短】Adobe Photoshopの生成AIで制作はどれだけ速くなる？デザイナー2人が実際に使ってレビュー！",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03am9FOUN4UF9UVGVSNXdjSC1ZLXBFenhYdU1pRjlPS2xBbmlVVUlXSHVJSXlTMmFCV2JOWXZlaFJteWphaTI0SGJsSEtpUQ?oc=5",
@@ -2707,19 +2852,6 @@
   "categories": [
    "policy",
    "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "2dde4c079057",
-  "title": "ＡＩ自主規制団体の新設を検討か グーグルなど開発３社、年末にも",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yMEFoV3NEa3NEX3I4NGNuOU5aYXV1dkhZcnMwNktVOUZsb2VOdVpIMno5RzJCMzU5VUtNVnQzOXdfWGtSTUc3Tkw2eUpTWUNieGRzdjZ1dEJEOG9sLWxFck5ZMFdqV2tiZTdnMEg0aw?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-05T02:03:45.000Z",
-  "image": "",
-  "categories": [
-   "policy"
   ],
   "isPR": false
  },
@@ -2856,19 +2988,6 @@
   "isPR": false
  },
  {
-  "id": "fab54758d98d",
-  "title": "「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる 1枚目の写真・画像",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UZnNzaFJGeXJqMzRDcnRVWFdIdGp4NUMzVWV1c0dlVEx5TFZBdnZybjVkTHpIdnE1ako3Z1I3ZUhxd0pRNXdjXzJIaTc3M0ZoTUY4d2JtakVCbmZLQ1ctTVlkWTczemZWLW5uQWtwcllfMTZUWFRJ?oc=5",
-  "source": "GameBusiness.jp",
-  "summary": "",
-  "publishedAt": "2026-12-05T01:45:03.000Z",
-  "image": "",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "ecd7a7517d3f",
   "title": "Muse交換ノート：同じモデル、違う調教 — AIパートナーの「人間臭さ」はどこから来るのか",
   "url": "https://qiita.com/mii2026/items/aaacb7974e06cc9cb815",
@@ -2970,6 +3089,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2dde4c079057",
+  "title": "ＡＩ自主規制団体の新設を検討か グーグルなど開発３社、年末にも",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjhuNG9TSEFCUmhRRlRzQnJqdU95bHpEZEZWWWRhWkpQLWhNTWpMeTM2N1BQVzJjMklhbEItQldYQXh3TkhkX2s5eVhON2VyNGtTelJpbnBwajVkb0FYR1hCRGdGRGF0SEtWSXpHTWlVVHBBTXBBZm93MmpFWk9jUGVONERsMjVV?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T01:24:07.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -3372,10 +3504,10 @@
  {
   "id": "1c767f7172f8",
   "title": "西武HD、株主総会の質問にAIが「5秒」で回答生成 精度約9割を実現した裏側とは",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRjFBZmU4bE1pdEh0cHdTaWtHckNYMmZmanpmVUprVFAtd0FnNzNQcGtJU1E4ZVJpUEI4elJuRjVsaHVQbUFsOVFJUVFOeFFSRXp0Y3NhNVVaOTBLNTV6aktkbTFBMVNXRHZOdzBTenZad1Zj?oc=5",
-  "source": "Infoseek",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVo2aXdEaHl3QTM0MktJX1pfbUxpVTBqUnNNUFFENmhYU21OTWh3WHlKQ0haRzJPX0h4cDJIZVB6MjNldFdySmRYWDQ2NTVDeVlYWXBYdWVWX25wS01qNW4yOThPY1VtNXpiUzlEbWozak0yTXVKSmx3MVJoRzFza0IyNjZIY0hsSnVhX0wtZlREeHdra1BVZDBwWGY0cXNm0gGcAUFVX3lxTE5sRlk4Y2NEZHBwYVI5MVhuTW5OX05jUGw2aE94eTI4cXVWODFhQkVYTVJidFVKaGJwVEVrRnBnV2d4RnFocW5jVEVpejVxZE9SVzY2a2JpYjdqVVFkdGp1dENlTHVPbUwzb014M29oTER4NnJrREtQZHBUSHF4aFQzbUppZTRXVkJjUXpzTzBDVE9ONzJ6bVp1WTgtOA?oc=5",
+  "source": "ｄメニューニュース",
   "summary": "",
-  "publishedAt": "2026-12-05T00:05:08.000Z",
+  "publishedAt": "2026-12-05T00:05:00.000Z",
   "image": "",
   "categories": [
    "other"
@@ -4723,6 +4855,19 @@
  {
   "id": "4c8c74d6e395",
   "title": "グーグルやオープンAIなどが声明 新たな暗号技術の導入を 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUkFjY0N4M2x3U1BnRm0tRldHTFJ4eXhEZnpiZXB0endaZ2lKWHVsUEp4NzJOcDhsVnFIbXBkdmxNUmU5RHRac2xhU3NVM2xWVU0tVm5SeDgza00?oc=5",
+  "source": "ABEMA",
+  "summary": "",
+  "publishedAt": "2026-12-04T20:45:16.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "9da6ca74cbc0",
+  "title": "グーグルやオープンAIなどが声明 新たな暗号技術の導入を",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUkFjY0N4M2x3U1BnRm0tRldHTFJ4eXhEZnpiZXB0endaZ2lKWHVsUEp4NzJOcDhsVnFIbXBkdmxNUmU5RHRac2xhU3NVM2xWVU0tVm5SeDgza00?oc=5",
   "source": "ABEMA",
   "summary": "",
