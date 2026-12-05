@@ -5,8 +5,15 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-05T15:30:23.228Z</updated>
+  <updated>2026-12-05T16:00:25.613Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>AI連携 - Zscaler AI Guard data into the CrowdStrike Falcon</title>
+    <link href="https://qiita.com/mizumoto-da/items/32b84b16294fb182b488"/>
+    <id>https://aimatome.gamelab.website/#598456af9aef</id>
+    <updated>2026-12-05T15:30:44.000Z</updated>
+    <summary>Qiita ／ 先にネタバレしておきますが、内容はCrowdStrike連携が主役。ただしFalconの環境は手軽に立てられないので、ダミーのHTTPSエンドポイントを立ててBearerトークンで受け、実際に飛んでくるJSONペイロードを覗くということです。普通はやらないが、中身を見るには...</summary>
+  </entry>
   <entry>
     <title>ロボットを操るClaude Haiku、幼児に包丁を渡す 100回中30回</title>
     <link href="https://news.google.com/rss/articles/CBMiogJBVV95cUxPb2tnZEgxN3BfMEZlVnpvWmNpS1R3anZBQjlONFBzWHZEWHc0eXIwMV81Um9PWUJTRDRWX0dvWEMzdHhfQ0Z1NDVsdldwVGU2VWk2MmR4Ujl6ajZFNnYyOXBxLVo5UlN6cWZRWGdya2NLZHNkTTFrZ0g5Zi05cjA2SVZBNkEtMGZSRTFBQ3RoZVlwUjV6aGI1LWVuT1BGNGU5LVRlTERMbjJJM3B6WHc5LWVGNGo3bXRkUGZpaWFULTd4VkFnUEwwLVlubzhHQ0hmc0xTQWVVZmNuMTU4WU55UjFWNl9FV1JQZVp6VHRCQkI2dmR2cWE2RFJKTjRvVnFZdEdtQTRsd3FLQWZmbGtqMnpCdUctZUxsUGY1S051SGRfZw?oc=5"/>
@@ -43,13 +50,6 @@
     <summary>Pasquale Pillitteri</summary>
   </entry>
   <entry>
-    <title>AIデータセンターの監視データ設計：GPU・電力・液冷を同じ時刻で比較するためのイベントモデル</title>
-    <link href="https://qiita.com/REALPARTNERS/items/028145f8c0b38e312f02"/>
-    <id>https://aimatome.gamelab.website/#401bde2316bf</id>
-    <updated>2026-12-05T14:40:03.000Z</updated>
-    <summary>Qiita ／ GPU利用率が落ちたとき、原因がGPU側とは限りません。電力制限、冷却条件、通信待ちなど、複数の層を同じ時間軸で確認する必要があります。 ところが、GPU監視と設備監視では計測周期も時計も単位も違います。この記事では、別々のシステムから来る値を比較するための最小イベントモデ...</summary>
-  </entry>
-  <entry>
     <title>最後に残る仕事は「判断」——Google DeepMindのIshaan Dey氏｜AI Engineer</title>
     <link href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aTlpcXhYZTh5ZkV6YzhxSGlqNm9zTm82NHdIWE9aSThoVjQ3eXdsazJuSm9haXE1MlVUeUtVNEFnU0JiVFlVaE9qa2t3Zmx3X2NzWXVKbGJfcXdZS1E?oc=5"/>
     <id>https://aimatome.gamelab.website/#83a8f3bc1d54</id>
@@ -69,13 +69,6 @@
     <id>https://aimatome.gamelab.website/#daf02df2f955</id>
     <updated>2026-12-05T14:10:00.000Z</updated>
     <summary>ビジネス+IT</summary>
-  </entry>
-  <entry>
-    <title>2027年の注目投資先は？「AI・半導体」が1位も「エネルギー・電力」「防衛」に関心が拡大</title>
-    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTE0tWGxOU1NRdmNVZFVRTFNEbkoycVlTYmlWNXpWRlBqNDVYNkhwREpOallLamZsLXo3VnhPMVhwQ19LMkVzaWlSWUVFbFE3UFlYUGdnNzdVTkt4SUFGQ1BCRWZjT0VnN3l4aUhCOUlsT0lMd9IBd0FVX3lxTE1HSlFTcDJRZF80UFBVcU5WSmcyNDcwdmhaREFUdDNGWWIwbGppbmFOekJlazE3YWk5aVlFcEpUcTlrbEpLc3hScXp6RlQxWVB2SnQ3WTJDejFqWVV4Vm9FRTUwZ0FwM1NzbTdILUY4ckZmV0Z1NUpF?oc=5"/>
-    <id>https://aimatome.gamelab.website/#7057d204c30a</id>
-    <updated>2026-12-05T14:00:00.000Z</updated>
-    <summary>ｄメニューニュース</summary>
   </entry>
   <entry>
     <title>14歳が自作LLM「Lyra-326M」、RTX 3060 Ti 1枚でゼロから学習させた</title>
@@ -99,6 +92,13 @@
     <summary>産経ニュース</summary>
   </entry>
   <entry>
+    <title>AIで失敗しがちなHTMLコーディング</title>
+    <link href="https://speakerdeck.com/clockmaker/261205-ai-slop"/>
+    <id>https://aimatome.gamelab.website/#ca47ffdbedf5</id>
+    <updated>2026-12-05T13:17:34.000Z</updated>
+    <summary>はてなブックマーク ／ AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…</summary>
+  </entry>
+  <entry>
     <title>Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒</title>
     <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5"/>
     <id>https://aimatome.gamelab.website/#c9240cd3e50e</id>
@@ -106,11 +106,11 @@
     <summary>ビジネス+IT</summary>
   </entry>
   <entry>
-    <title>Google「Gemini Drop」特設サイト閉鎖</title>
-    <link href="https://news.google.com/rss/articles/CBMic0FVX3lxTE00U1dYLXZ3bC1iTHlEUUJmNUJaYkUwam9LUEp2WU5XWlN6b3N6S0pmdVF4RFFlU2VXbHVJUFE4djdEa0ZHaVdNenZHRWpYMThKT3FZbDdXQkZyZ2EyQVZfUV8zYlJhOV9OVzZqNFRTMXhXVms?oc=5"/>
-    <id>https://aimatome.gamelab.website/#58a6ba86d412</id>
-    <updated>2026-12-05T12:09:21.000Z</updated>
-    <summary>Jetstream</summary>
+    <title>OpenAI「P=BQP証明」噂が市場を揺さぶる、研究者が全面否定も量子株・ビットコイン急落</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5uZGd0bmUwN1pHc1l3b2c4al9uc1J0b1U2ZlBaVkJIcWlwNTBmNnBybjJndkZFbDc0TEd5dG92dXFTNlNVQmNRcTlCazJaRUNKUDRtMzRiZmRqbXZxQTNDUUhXQkI3eGROazc0OC0tbmJtRmZK?oc=5"/>
+    <id>https://aimatome.gamelab.website/#dd0797ef5b23</id>
+    <updated>2026-12-05T12:25:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
     <title>音声も、AIも、翻訳も。すべてあなたのPCの中で完結するローカルAI音声翻訳ソフト「Aletheion」を公開しました</title>
@@ -302,6 +302,13 @@
     <summary>Zenn ／ XRグラスのカメラで視界の英語を翻訳する実験の続きである。構成とアプリの仕組みは計測の落とし穴の記事とGPUで測り直した記事に書いたので、この記事では繰り返さない。 ひとことで言うと メガネ型の画面に字幕を出す趣味の実験で、翻訳の間違いがいくつか残っていた。翻訳の頭脳を小・中・大と取り替えて、同じ文で間違いが直るかを…</summary>
   </entry>
   <entry>
+    <title>Google「Gemini Drop」特設サイト閉鎖</title>
+    <link href="https://news.google.com/rss/articles/CBMic0FVX3lxTE00U1dYLXZ3bC1iTHlEUUJmNUJaYkUwam9LUEp2WU5XWlN6b3N6S0pmdVF4RFFlU2VXbHVJUFE4djdEa0ZHaVdNenZHRWpYMThKT3FZbDdXQkZyZ2EyQVZfUV8zYlJhOV9OVzZqNFRTMXhXVms?oc=5"/>
+    <id>https://aimatome.gamelab.website/#58a6ba86d412</id>
+    <updated>2026-12-05T09:50:29.000Z</updated>
+    <summary>Jetstream</summary>
+  </entry>
+  <entry>
     <title>OpenAIに出資した後、SequoiaがAnthropicを支援した理由｜Sources Podcast</title>
     <link href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mQ09GcmNSS1FxUERlNVMtYnRnNVNBclZiMFNGZDRSZ2N5T1RCNkgxUlNld25QTEdDOUdnalplMWhRWWUyUVNIZlI3RHRTdEVKNHRfV0RKS1daZUtJREE?oc=5"/>
     <id>https://aimatome.gamelab.website/#e26d542639e2</id>
@@ -349,12 +356,5 @@
     <id>https://aimatome.gamelab.website/#4212d6388781</id>
     <updated>2026-12-05T09:23:36.000Z</updated>
     <summary>Zenn ／ 本記事の試験情報は2026年12月5日時点のものです。 2026年12月7日から Associate / Developer – Foundations / Architect – Professional の出題内容が更新されます（問題数も70問に変更）。本記事の体験談は更新前の試験に基づくため、これから受ける方は…</summary>
-  </entry>
-  <entry>
-    <title>脆弱性検知ツール作ってみた</title>
-    <link href="https://zenn.dev/wwwave/articles/25eedc6bb7a468"/>
-    <id>https://aimatome.gamelab.website/#2cc256804520</id>
-    <updated>2026-12-05T09:14:00.000Z</updated>
-    <summary>Zenn ／ この記事は、社内アドベントカレンダー12/5の記事です。 最近、脆弱性の情報が次から次へと発表されて大変ですよね。 どういう脆弱性なのか、自分たちのプロダクトには関係あるのかなどなど 情報のキャッチアップと対応の判断がとにかく求められて大変です。 今回はその問題を少しでも解決するための脆弱性検知ツールを作成してみまし…</summary>
   </entry>
 </feed>
