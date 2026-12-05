@@ -1,5 +1,18 @@
 [
  {
+  "id": "52b780ef091b",
+  "title": "エージェントが失敗から立ち直れる API にする ― devhub の承認とエラーの設計",
+  "url": "https://qiita.com/Imohiyoko/items/c49c7bf12d16356fe078",
+  "source": "Qiita",
+  "summary": "この記事は imohiyoko Advent Calendar 2026 の8日目の記事です。 はじめに 昨日紹介した devhub は、ローカル開発の道具を集めたダッシュボードです。最初から、coding agent に操作させることも想定して、/ai-api という入...",
+  "publishedAt": "2026-12-05T04:26:29.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e22670009637",
   "title": "coding agent のサンドボックスを調べてみた ― OpenShell・Kubernetes・Docker・sandbox-exec・bwrap",
   "url": "https://qiita.com/Imohiyoko/items/f9627b469a6b66c970fb",
@@ -80,10 +93,10 @@
  {
   "id": "d7f57f106497",
   "title": "グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VZWJoelJoNDY1XzhQUUlZSnlQSVk1Wm16NnVPdXY4QTJ6RVE4TEgtQTFZQW1lS1hQVE9mTHA2a3NKVXlYLVo4Q2l4N0ZmVnlKNk5pY3ItRWNib0Q1SGZsTzB6Mm5fdzhqb2pCaXkyN2d5ZjR6dG01VjRSN01Xcm8?oc=5",
-  "source": "Yahoo!ニュース",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0RwZ3Q5djhjeWFnXzljSWRzUnlybWF1cDE5Y2xLUzBqN0dhRFNWcUNiUU9FMkFLLVBaUURGeG1aa1M1TjduMmVIRmZRYWVlS0cwTWZSdExuUQ?oc=5",
+  "source": "Forbes JAPAN",
   "summary": "",
-  "publishedAt": "2026-12-05T03:41:00.000Z",
+  "publishedAt": "2026-12-05T03:40:00.000Z",
   "image": "",
   "categories": [
    "model",
@@ -164,6 +177,32 @@
   "source": "Qiita",
   "summary": "この記事は Jev Advent Calendar 2026 の 5 日目の記事です。 はじめに 対象読者は、自分やチームの執筆規範を正規表現の lint で機械チェックしていて、「言い回しを少し変えただけで素通りされる」ことに困っているエンジニアです。Jev を触ったこ...",
   "publishedAt": "2026-12-05T03:09:29.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "29bb3e7f4265",
+  "title": "ユナイテッド、AIエージェントの航空券予約禁止－プライバシー懸念で フォトギャラリー | TBS CROSS DIG with Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGgzUEFOSWo4TjZHU3RGdDlrVENzd3NqdTlOV0RfaFRkTm9fQXN6Zmt3UWxwZDI4QTM1ZVo3b3E3TXV6V29IY0NaZWZjNjJyRXJvbElXa0FzZFpaVjhNTnFGWDJUX0otX2ZmNzlsZ2F6Y1ZCMXhpUFFJaHd4Nmg3c3BRU0ZhV2c?oc=5",
+  "source": "TBS NEWS DIG",
+  "summary": "",
+  "publishedAt": "2026-12-05T03:07:46.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0288835dc1f0",
+  "title": "【実機ベンチ】Qwen4 と Qwen3.8 Flash Nextとの正答率をGX10で比較｜温度0・コード読解20問",
+  "url": "https://zenn.dev/masa7an/articles/e78b4427f02ebf",
+  "source": "Zenn",
+  "summary": "2026年12月新登場のLLMモデル Qwen4 35B-A3B と Qwen3.8 Flash Next に同じコード読解問題20問を解かせ、温度0での 正答率 を比較しました。実機はGX10（ユニファイドVRAM 128GB） （所要時間は、モデル読み込み後の1問目の送信直前から20問目の応答保存までをログの時刻…",
+  "publishedAt": "2026-12-05T03:03:16.000Z",
   "image": "",
   "categories": [
    "dev"
@@ -281,7 +320,7 @@
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjZlb1lXRkZiaEdmZlBMV19WYnRmbldENEp3NjdkT3F1aERRczlPWk1jSjZkcUFiTF9LSThGVU5YcUpnMFdKcmR4bEdRN3hJWU5NaW9obklhVVZubXJj?oc=5",
   "source": "NHKニュース",
   "summary": "",
-  "publishedAt": "2026-12-05T02:52:23.000Z",
+  "publishedAt": "2026-12-05T02:52:00.000Z",
   "image": "",
   "categories": [
    "policy",
@@ -415,6 +454,19 @@
   "source": "Zenn",
   "summary": "育休中で、自由に使える時間は1日およそ1時間です。しかも時間帯は日によってバラバラで、朝のこともあれば、寝かしつけのあとの夜のこともあります。この1時間で、ニュースを要約するbotの改善、Kindle本の執筆、Zennやnoteの記事、FXのペーパートレードの実験まで回そうとすると、「今日は何から手を付けるか」を考え…",
   "publishedAt": "2026-12-05T02:21:23.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a7c97f7614c6",
+  "title": "無料枠のGemini APIで、毎朝のバッチを落とさないためにやったこと",
+  "url": "https://zenn.dev/kobako_lab/articles/gemini-free-tier-daily-batch",
+  "source": "Zenn",
+  "summary": "前回の記事では、ニュースの要約botを各社の利用規約に合わせて設計し直した話を書きました。今回はその続き、運用編です。 おさらいすると、このbotは自宅のミニPCで動いています。 systemdのユーザータイマーで、1日3回（6:15・9:15・12:15）、前日分のニュースの要約を作る すでに作れていれば、その回は…",
+  "publishedAt": "2026-12-05T02:21:22.000Z",
   "image": "",
   "categories": [
    "other"
@@ -576,6 +628,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "862c40a3b582",
+  "title": "DGX Spark 2 台クラスターを NVIDIA Sync (Cluster Assistant) に移行する",
+  "url": "https://zenn.dev/st_little/articles/migrate-dgx-spark-cluster-to-nvidia-sync",
+  "source": "Zenn",
+  "summary": "以前、DGX Spark 2台を接続する で手動の CLI 設定（Netplan と discover-sparks.sh）により 2 台の DGX Spark クラスターを構築し、GLM 5.3 Flash (NVFP4) を DGX Spark 2 台で動かす で分散推論環境を整えました。 しかし、NVIDIA …",
+  "publishedAt": "2026-12-05T01:47:17.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
   ],
   "isPR": false
  },
@@ -1029,6 +1095,19 @@
   "isPR": false
  },
  {
+  "id": "2928cf4d96d0",
+  "title": "LLM本番運用を支える技術書5選",
+  "url": "https://zenn.dev/komatsu_ops/articles/20261205_book_ref",
+  "source": "Zenn",
+  "summary": "去年の秋頃から、自分のチームでもLLMを組み込んだ機能のリリースが増えてきた。最初はOpenAIのAPIを叩くだけで済んでいたが、プロダクション環境に載せた途端、問題が噴出する。レスポンスの品質がばらつく、コストが想定の3倍に膨らむ、ハルシネーションでユーザーからクレームが来る。 「動くデモ」と「本番で使えるシステム…",
+  "publishedAt": "2026-12-05T00:03:53.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ecb8e17d3914",
   "title": "耐量子暗号へ「できるだけ早く」 Anthropic、OpenAIなど8社が米政府方針を支持、NSAは国家安全保障システムの移行加速を直ちに求める",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xMXZzaWItMDhsUzhRekNKamhYYjZXYnl1QXJUV2VHQVprS1JIS0FSdGJjejV0R0ZSaFAtblBHR3JLN3ZKd0NHeEhZMFp6OUNLMlR4U1U3TDBSN1U2RFh4eDlDV2loN3Q5SlRCb1l6VkFSbEJnelE?oc=5",
@@ -1064,6 +1143,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "19bfee606b8e",
+  "title": "RTX 3060 12GB で Ternary Bonsai 2.5 27B を実測：約45トークン/秒, 原因読みは基準のモデルに並んだ",
+  "url": "https://zenn.dev/bpf/articles/daed9ca7531130",
+  "source": "Zenn",
+  "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Ternary Bonsai 2.5 27B は, PrismML が2026年11月2…",
+  "publishedAt": "2026-12-04T23:58:18.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
   ],
   "isPR": false
  },
@@ -1854,6 +1947,20 @@
  {
   "id": "e489c9a37ad6",
   "title": "Nvidiaが8%急落・OpenAIの売上不振も重なりナスダック2.37%下落",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BbjR4VU81U2IweEtsSnV2RUFhc2tlTnRZRURlWnBpY09lWnNFdWlicEljdDBld2hpWk4wcmpZeFc3RC1UaHNKVTlEMjJ6S193NW9GeUg2SUFNdm94SHhsa1hlc1NZLTdZcnVlWHRvS3lORHR1?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-04T21:55:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f3f9c5f0921f",
+  "title": "Nvidiaが8%急落・OpenAI売上未達の二重苦…ナスダック2.37%下落、ビットコインは5万ドル割れ",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BbjR4VU81U2IweEtsSnV2RUFhc2tlTnRZRURlWnBpY09lWnNFdWlicEljdDBld2hpWk4wcmpZeFc3RC1UaHNKVTlEMjJ6S193NW9GeUg2SUFNdm94SHhsa1hlc1NZLTdZcnVlWHRvS3lORHR1?oc=5",
   "source": "BigGo ファイナンス",
   "summary": "",

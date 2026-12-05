@@ -5,8 +5,15 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-05T04:00:27.462Z</updated>
+  <updated>2026-12-05T04:30:26.895Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>エージェントが失敗から立ち直れる API にする ― devhub の承認とエラーの設計</title>
+    <link href="https://qiita.com/Imohiyoko/items/c49c7bf12d16356fe078"/>
+    <id>https://aimatome.gamelab.website/#52b780ef091b</id>
+    <updated>2026-12-05T04:26:29.000Z</updated>
+    <summary>Qiita ／ この記事は imohiyoko Advent Calendar 2026 の8日目の記事です。 はじめに 昨日紹介した devhub は、ローカル開発の道具を集めたダッシュボードです。最初から、coding agent に操作させることも想定して、/ai-api という入...</summary>
+  </entry>
   <entry>
     <title>coding agent のサンドボックスを調べてみた ― OpenShell・Kubernetes・Docker・sandbox-exec・bwrap</title>
     <link href="https://qiita.com/Imohiyoko/items/f9627b469a6b66c970fb"/>
@@ -36,13 +43,6 @@
     <summary>Qiita ／ Hacker Newsをはじめとする海外のテックコミュニティで話題を集めているトレンドの中から、エンジニアの日常業務や技術的探求に直結するトピックを厳選してご紹介します。 今回は「AIと暗号セキュリティの未来」「SSH/PGP鍵の安全な最新化プラクティス」「ブラウザ内で動く...</summary>
   </entry>
   <entry>
-    <title>【小学5年生でもわかる】アンサンブル学習ってなに？</title>
-    <link href="https://qiita.com/mrmrmr/items/3bf5fc7293dfa373f788"/>
-    <id>https://aimatome.gamelab.website/#59d19753d99b</id>
-    <updated>2026-12-05T03:44:28.000Z</updated>
-    <summary>Qiita ／ アンサンブル学習ってなに？ 「複数の弱い予測者の意見を合わせて、強くする」方法のこと。 かんたんな説明 『大事な決断は、自分1人では決めずに、友達3人に相談して多数決で決めよう』という感じの学習方法です。 日常生活での例え 『誰と結婚すべきか』『何の仕事をすべきか』と...</summary>
-  </entry>
-  <entry>
     <title>生成AIのOpenAI、オーストラリアでDotsを展開しDesign.comの制作機能を連携</title>
     <link href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9XWG9FRE50c0xvS3pHS0IwNW9hWlBEYXE5b3lMRjBzOUNFVTVqRGRnVmtfSVhFWGFldEZSMzExQV9hblZLVWhwRW1oVC1hQjBic0hnZTcxNmlSSlg3UTcwS3JEUG9rSDgzUEMtOXhyb3o?oc=5"/>
     <id>https://aimatome.gamelab.website/#e83db861c830</id>
@@ -51,10 +51,10 @@
   </entry>
   <entry>
     <title>グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する</title>
-    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1VZWJoelJoNDY1XzhQUUlZSnlQSVk1Wm16NnVPdXY4QTJ6RVE4TEgtQTFZQW1lS1hQVE9mTHA2a3NKVXlYLVo4Q2l4N0ZmVnlKNk5pY3ItRWNib0Q1SGZsTzB6Mm5fdzhqb2pCaXkyN2d5ZjR6dG01VjRSN01Xcm8?oc=5"/>
+    <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0RwZ3Q5djhjeWFnXzljSWRzUnlybWF1cDE5Y2xLUzBqN0dhRFNWcUNiUU9FMkFLLVBaUURGeG1aa1M1TjduMmVIRmZRYWVlS0cwTWZSdExuUQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#d7f57f106497</id>
-    <updated>2026-12-05T03:41:00.000Z</updated>
-    <summary>Yahoo!ニュース</summary>
+    <updated>2026-12-05T03:40:00.000Z</updated>
+    <summary>Forbes JAPAN</summary>
   </entry>
   <entry>
     <title>動画、アプリ、ゲーム…生成ＡＩ使いアイデア多彩！「にいがたデジコングランプリ」新潟市中央区で表彰式</title>
@@ -62,13 +62,6 @@
     <id>https://aimatome.gamelab.website/#ad39148aacb4</id>
     <updated>2026-12-05T03:30:00.000Z</updated>
     <summary>新潟日報</summary>
-  </entry>
-  <entry>
-    <title>Apple Watch 録音 → 完全オフライン文字起こし → Obsidian へ Markdown 蓄積する個人ナレッジ管理ワークフロー</title>
-    <link href="https://zenn.dev/ronnie_hey/articles/de5fab6f91380e"/>
-    <id>https://aimatome.gamelab.website/#15e9da6e27f9</id>
-    <updated>2026-12-05T03:25:22.000Z</updated>
-    <summary>Zenn ／ 会議のメモ、散歩中のアイデア、1on1 の振り返り——「声で残したほうが圧倒的に速い」と分かっていても、音声記録はたいてい 録音アプリの奥底に眠ったまま二度と開かれない 運命をたどります。 理由はシンプルで、既存の音声ツールと Obsidian の間に 3 つの摩擦があるからです。 クラウド前提のロックイン：AI 録…</summary>
   </entry>
   <entry>
     <title>GPT-6.2 Cyber 対 Claude Opus 5 Security：2つのゲート、2つのリスク</title>
@@ -83,6 +76,20 @@
     <id>https://aimatome.gamelab.website/#60eef9dac879</id>
     <updated>2026-12-05T03:10:46.000Z</updated>
     <summary>Zenn ／ クラウドの生成サービスが使えないのは、品質の問題の前に、接続・認証・課金という失敗点の問題でした。その3つを全部外したら、動画制作は最後まで止まりませんでした。 国土交通省PLATEAUの3D都市データから観光スポット動画を作る制作で、ナレーション生成と動画生成を、クラウドの生成APIに頼らず回しました。最初からそう…</summary>
+  </entry>
+  <entry>
+    <title>ユナイテッド、AIエージェントの航空券予約禁止－プライバシー懸念で フォトギャラリー | TBS CROSS DIG with Bloomberg</title>
+    <link href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGgzUEFOSWo4TjZHU3RGdDlrVENzd3NqdTlOV0RfaFRkTm9fQXN6Zmt3UWxwZDI4QTM1ZVo3b3E3TXV6V29IY0NaZWZjNjJyRXJvbElXa0FzZFpaVjhNTnFGWDJUX0otX2ZmNzlsZ2F6Y1ZCMXhpUFFJaHd4Nmg3c3BRU0ZhV2c?oc=5"/>
+    <id>https://aimatome.gamelab.website/#29bb3e7f4265</id>
+    <updated>2026-12-05T03:07:46.000Z</updated>
+    <summary>TBS NEWS DIG</summary>
+  </entry>
+  <entry>
+    <title>【実機ベンチ】Qwen4 と Qwen3.8 Flash Nextとの正答率をGX10で比較｜温度0・コード読解20問</title>
+    <link href="https://zenn.dev/masa7an/articles/e78b4427f02ebf"/>
+    <id>https://aimatome.gamelab.website/#0288835dc1f0</id>
+    <updated>2026-12-05T03:03:16.000Z</updated>
+    <summary>Zenn ／ 2026年12月新登場のLLMモデル Qwen4 35B-A3B と Qwen3.8 Flash Next に同じコード読解問題20問を解かせ、温度0での 正答率 を比較しました。実機はGX10（ユニファイドVRAM 128GB） （所要時間は、モデル読み込み後の1問目の送信直前から20問目の応答保存までをログの時刻…</summary>
   </entry>
   <entry>
     <title>AntigravityのOrchestratorとGemini 4単体を3課題18試行で比較した実測と使い分け</title>
@@ -104,13 +111,6 @@
     <id>https://aimatome.gamelab.website/#2bf139b7267d</id>
     <updated>2026-12-05T03:00:53.000Z</updated>
     <summary>Ledge.ai</summary>
-  </entry>
-  <entry>
-    <title>AIの文章は読みづらいと言うけど、人間の文章も読みづらいときあるよね？</title>
-    <link href="https://zenn.dev/levtech/articles/0347171671eaec"/>
-    <id>https://aimatome.gamelab.website/#182ca1fbef7f</id>
-    <updated>2026-12-05T03:00:05.000Z</updated>
-    <summary>Zenn ／ この記事は レバテック開発部 Advent Calendar 2026 5日目の記事です。 こんにちは、レバテック開発部の宮下です。 「AIの文章は読みづらい」と言われるのをたまに見かけます。分かります。 普段使わないような硬い言葉、箇条書きと太字、前置きが長い、読み終わっても結局何が言いたいのか分からない。そんな文…</summary>
   </entry>
   <entry>
     <title>「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】</title>
@@ -137,15 +137,8 @@
     <title>政府 社会支える「エッセンシャルサービス」にAI導入加速へ</title>
     <link href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjZlb1lXRkZiaEdmZlBMV19WYnRmbldENEp3NjdkT3F1aERRczlPWk1jSjZkcUFiTF9LSThGVU5YcUpnMFdKcmR4bEdRN3hJWU5NaW9obklhVVZubXJj?oc=5"/>
     <id>https://aimatome.gamelab.website/#971147f68211</id>
-    <updated>2026-12-05T02:52:23.000Z</updated>
+    <updated>2026-12-05T02:52:00.000Z</updated>
     <summary>NHKニュース</summary>
-  </entry>
-  <entry>
-    <title>ROS 2で始めるAIロボットサンドボックス</title>
-    <link href="https://zenn.dev/hakuturu583/articles/ros2-ai-robot-sandbox"/>
-    <id>https://aimatome.gamelab.website/#0ead56f39c90</id>
-    <updated>2026-12-05T02:50:55.000Z</updated>
-    <summary>Zenn ／ えー、気がついたら遅刻していました。 すみません。 こちらの12/4分の投稿を担当します。片岡です。 普段はROS Japan UserGroupのオーガナイザーをしています。 本記事の内容をもう少し詳細にSI2026の会場で行う勉強会で発表します。 遠隔もありますし、ぜひ僕の地元大阪で美味しいたこ焼きを食べるついで…</summary>
   </entry>
   <entry>
     <title>Gemini 4 Live：レイテンシは0.39秒だが、ランキングでは4位</title>
@@ -197,11 +190,11 @@
     <summary>OrcaRouter</summary>
   </entry>
   <entry>
-    <title>Todoist×Claudeの定期タスクで、1日1時間の個人開発を回す ― 状態ラベル4つと毎朝の下ごしらえ</title>
-    <link href="https://zenn.dev/kobako_lab/articles/todoist-claude-routine-1hour"/>
-    <id>https://aimatome.gamelab.website/#ecb01bee6c08</id>
-    <updated>2026-12-05T02:21:23.000Z</updated>
-    <summary>Zenn ／ 育休中で、自由に使える時間は1日およそ1時間です。しかも時間帯は日によってバラバラで、朝のこともあれば、寝かしつけのあとの夜のこともあります。この1時間で、ニュースを要約するbotの改善、Kindle本の執筆、Zennやnoteの記事、FXのペーパートレードの実験まで回そうとすると、「今日は何から手を付けるか」を考え…</summary>
+    <title>無料枠のGemini APIで、毎朝のバッチを落とさないためにやったこと</title>
+    <link href="https://zenn.dev/kobako_lab/articles/gemini-free-tier-daily-batch"/>
+    <id>https://aimatome.gamelab.website/#a7c97f7614c6</id>
+    <updated>2026-12-05T02:21:22.000Z</updated>
+    <summary>Zenn ／ 前回の記事では、ニュースの要約botを各社の利用規約に合わせて設計し直した話を書きました。今回はその続き、運用編です。 おさらいすると、このbotは自宅のミニPCで動いています。 systemdのユーザータイマーで、1日3回（6:15・9:15・12:15）、前日分のニュースの要約を作る すでに作れていれば、その回は…</summary>
   </entry>
   <entry>
     <title>MetaのパーソナルAIエージェント「Muse」/バーガーキング、ジュニアサイズ「にんにく・ガーリックチーズバーガー」【まとめ記事】</title>
@@ -239,13 +232,6 @@
     <summary>マイベスト</summary>
   </entry>
   <entry>
-    <title>AIで書いたPRが外部OSSに3件マージされた — C# OSSの「通るPR」設計</title>
-    <link href="https://zenn.dev/jodycraft/articles/oss-pr-that-gets-merged"/>
-    <id>https://aimatome.gamelab.website/#c13770b4aaa7</id>
-    <updated>2026-12-05T02:00:45.000Z</updated>
-    <summary>Zenn ／ この記事の前提 C#/.NETのOSSにPRを出したい人、AIコーディングエージェントでPRを作っている人向けです。 2026年12月5日時点の実績です。PRの状態は変わるので、リンク先の現在の状態を確認してください。 自分が所有しないリポジトリへのmerged PRは3件（MudBlazor、AngleSharp、…</summary>
-  </entry>
-  <entry>
     <title>エヌビディアと競合セレブラス、複数年の協業を発表──AIエージェントの処理を高速化</title>
     <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHYjVJYUMzRTZScnluVGRKQllBY0E3Vy00bUFhTEZaeTE3T1ZRZFFDeWhjSjZCSXdDSXZmZ1FNb0NBM09vNUZDZFV6Q2FBN0p2SW8zY2RKY1dyUQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#604cfecb7892</id>
@@ -260,18 +246,18 @@
     <summary>毎日新聞</summary>
   </entry>
   <entry>
-    <title>AI駆動開発から本番運用へ、どこまでAIに任せるか｜AWS re:Invent 2026</title>
-    <link href="https://zenn.dev/koyasama/articles/aws-reinvent-2026-highlights"/>
-    <id>https://aimatome.gamelab.website/#b930c6d533b3</id>
-    <updated>2026-12-05T01:52:00.000Z</updated>
-    <summary>Zenn ／ AWS re:Inventは、AWSが新機能の発表や技術デモを行う年次イベントです。2026年は11月30日から12月4日までラスベガスで開かれました。 AWS公式のイベント紹介 AIが書いた変更がテストに通った。次の「本番に出す」も任せていいだろうか。 たとえばアプリを旧版に戻せても、同時に変更したDBはそのままで…</summary>
-  </entry>
-  <entry>
     <title>【PDFダウンロード】OpenAIの「dots」を優秀なAI秘書に、ChatGPT「dots」実践ガイド</title>
     <link href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvRE5zZDZSS3ZpZHppalpPUlhNbmxHTUZVdlR0QlVieTBfSjlEOXBhQjF3cVRqYW5DQ1E1dlJxbi1ib1BPeTE1Slg4TQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#9fd5821ea8f3</id>
     <updated>2026-12-05T01:48:54.000Z</updated>
     <summary>ビジネス+IT</summary>
+  </entry>
+  <entry>
+    <title>DGX Spark 2 台クラスターを NVIDIA Sync (Cluster Assistant) に移行する</title>
+    <link href="https://zenn.dev/st_little/articles/migrate-dgx-spark-cluster-to-nvidia-sync"/>
+    <id>https://aimatome.gamelab.website/#862c40a3b582</id>
+    <updated>2026-12-05T01:47:17.000Z</updated>
+    <summary>Zenn ／ 以前、DGX Spark 2台を接続する で手動の CLI 設定（Netplan と discover-sparks.sh）により 2 台の DGX Spark クラスターを構築し、GLM 5.3 Flash (NVFP4) を DGX Spark 2 台で動かす で分散推論環境を整えました。 しかし、NVIDIA …</summary>
   </entry>
   <entry>
     <title>「“生成AIを使わない”インディーゲームショーケース」の運営が生成AIを多用？実際にはSNSで使ってるとしてツッコミが寄せられる 1枚目の写真・画像</title>
@@ -281,6 +267,13 @@
     <summary>GameBusiness.jp</summary>
   </entry>
   <entry>
+    <title>【沖縄・読谷村】マリン事業者向け予約システム「WAVE ACTIVITY」がデジタル化・AI導入補助金の対象ツールに｜工務店向け「イチニンク」も12月1日提供開始、現場から生まれた業務システム4製品</title>
+    <link href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE16b3ZKTlZXZkxHV2J2ZTBTQzdGcnJZaWNjTHhwRnc5am55UU5WUDNnY3RwVEFFQU91eG9BbnUxaVozUGFsRW5DcFFQMUpLcXlTSzdhWjMwSnozU0drQnc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#9e60ece366fa</id>
+    <updated>2026-12-05T01:43:04.000Z</updated>
+    <summary>沖縄タイムス社</summary>
+  </entry>
+  <entry>
     <title>NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた</title>
     <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aeUtTX2NQSHUxSEF3dVFkblBCN29GV0xzT1Nsam01MkRzMUJkOVBQTEZhalNwUUlJcWEyNlNiSjBveUZMTDJGMVIyQlNSSXNMaS1pUlMzdzRUTXltQWFzYW5HSElIS2JZ?oc=5"/>
     <id>https://aimatome.gamelab.website/#f109cbda730b</id>
@@ -288,32 +281,11 @@
     <summary>株式会社エクサウィザーズ</summary>
   </entry>
   <entry>
-    <title>【Gemini × AWS】JSONキーを置かずにセキュアに呼び出す構成をまとめてみた</title>
-    <link href="https://zenn.dev/solvio/articles/83a70ae7569365"/>
-    <id>https://aimatome.gamelab.website/#01702d6b9c1b</id>
-    <updated>2026-12-05T01:40:11.000Z</updated>
-    <summary>Zenn ／ 前回、OpenAIをAPIキーなしで呼び出す記事を書いたのですが、今回はそのGemini版です！ AWSで動かしているアプリからGeminiを呼ぶとき、みなさんはキーをどこに置いていますでしょうか？？ APIキーかサービスアカウントのJSONキーをSecrets Managerに入れている、という方が多いのではないか…</summary>
-  </entry>
-  <entry>
     <title>「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン）</title>
     <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5"/>
     <id>https://aimatome.gamelab.website/#fb5a6e2a6716</id>
     <updated>2026-12-05T01:30:37.000Z</updated>
     <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>AIコーディング時代にフレームワークは不要か？PHP・Go・Rust × Laravel/Pure 6者対決をCodexで完全統制検証</title>
-    <link href="https://zenn.dev/qalainau/articles/85248f10857fe5"/>
-    <id>https://aimatome.gamelab.website/#5deb172531ed</id>
-    <updated>2026-12-05T01:12:40.000Z</updated>
-    <summary>Zenn ／ 先日、Laravel Rust 0.2.0・Laravel Go v0.2.0・Laravel PHP の実務ベンチマークを X や YouTube に出したところ、一番多く返ってきたコメントの 1 つがこれでした。 「AI がコードを書く時代に、Go や Rust にフレームワークなんて要らないのでは？ Pure …</summary>
-  </entry>
-  <entry>
-    <title>CLAUDE.md の規則は具体的に書くと守られた。悪い例と良い例を各3回比べた</title>
-    <link href="https://zenn.dev/oaoage/articles/claude-md-rules-that-worked"/>
-    <id>https://aimatome.gamelab.website/#c6db6d10987b</id>
-    <updated>2026-12-05T01:05:42.000Z</updated>
-    <summary>Zenn ／ CLAUDE.md に規則を書いたのに、守られていない。そんな経験から、同じ意図の規則を「抽象的に書いた版」と「具体的に書いた版」で比べました。 同じ依頼を、CLAUDE.md なし・悪い例・良い例の3条件で、各3回ずつ（計9回）claude -p に出しました。結果は、書き出しの形式のような具体的な規則は守られ、「…</summary>
   </entry>
   <entry>
     <title>レビュー返信から付加価値税申告準備まで、Lemong 、外食店主向けAIエージェント「マモン」をリリース</title>
@@ -337,24 +309,52 @@
     <summary>ASCII.jp ／ 秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。</summary>
   </entry>
   <entry>
-    <title>AIの精度が上がらないときは、スコープを狭める</title>
-    <link href="https://zenn.dev/futoka/articles/ai-scope-narrowing"/>
-    <id>https://aimatome.gamelab.website/#afe3ab15a8e8</id>
-    <updated>2026-12-05T00:49:57.000Z</updated>
-    <summary>Zenn ／ AIの答えが、どこかズレている。プロンプトを書き直してみても、あまり変わらない。そんなとき、私はプロンプトを疑う前に、スコープを疑います。 スコープとは、AIに任せる仕事の範囲のことです。範囲が広すぎると、AIは迷います。狭めるほど、答えは鋭くなります。 AIには、情報をたくさん渡した方がいいと思われがちです。確かに…</summary>
-  </entry>
-  <entry>
-    <title>画面はXMLに書くものだと思っていた。コードで画面を組み立てるSwiftにベテランが戸惑った話</title>
-    <link href="https://zenn.dev/shinchi007/articles/9e077cb57a56b1"/>
-    <id>https://aimatome.gamelab.website/#afcfd28f7185</id>
-    <updated>2026-12-05T00:43:27.000Z</updated>
-    <summary>Zenn ／ 連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第6回 第1回で書いたとおり、私のSwiftの入口は画面構成のコードでした。結論を先に書くと、こういうことです。 Androidでは画面のレイアウトはXMLに書き、処理はKotlinに書く。「見た目と処理は別の場所」という分業が当たり前でし…</summary>
-  </entry>
-  <entry>
     <title>1つの質問を13のAIに聞く実験【最終回】13の答えから自分の環境へ持ち帰るもの</title>
     <link href="https://zenn.dev/mt_yutto/articles/afc95f2525438d"/>
     <id>https://aimatome.gamelab.website/#cb4b21d96145</id>
     <updated>2026-12-05T00:42:34.000Z</updated>
     <summary>Zenn ／ 第1回で実験のやり方を、第2回で13件の回答比較を書いた。最終回は考察と、元の質問への答えの総和である。一番の成果である最終集計表は、この記事の最後に置く。 13者の回答は、骨格がほぼ一致した。検証の主役は機械判定、検証を省ける境界は不可逆性と下流への波及、未確認は失敗と区別してラベルで残す、コスト削減は安い判定から…</summary>
+  </entry>
+  <entry>
+    <title>生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ）</title>
+    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5"/>
+    <id>https://aimatome.gamelab.website/#a86f92f4e646</id>
+    <updated>2026-12-05T00:32:34.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
+  </entry>
+  <entry>
+    <title>YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/05/2000003748/"/>
+    <id>https://aimatome.gamelab.website/#3b25a874cf56</id>
+    <updated>2026-12-05T00:29:59.000Z</updated>
+    <summary>ITmedia NEWS ／ Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。</summary>
+  </entry>
+  <entry>
+    <title>SubQ Savant 対 Gemini 4 Carbon：40倍安価なコンテキスト</title>
+    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTFBJckFEc0dic3ZTWHotWDY1RnFJZHNTZzdZWEVsT0UzWWdDY1BPc2FrVF9UWWxKOF9MZEhCMERBNjNEVHhveFU3ZExmeEd0V1VIeVpsMHlOT0VlR3lmUzdiM09tbnQ5bUktQTVWNWg1Q09JUQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#970772020889</id>
+    <updated>2026-12-05T00:15:56.000Z</updated>
+    <summary>OrcaRouter</summary>
+  </entry>
+  <entry>
+    <title>Fivetran CEOジョージ・フレイザー氏、データチームの新たな仕事はAIへのコンテキスト供給だと語る―その答えはすでにウェアハウスにある</title>
+    <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE01bkdYY3d6RUw1VFpRYTdGeWVPcnlTLXhtcmZtZE5EdDV1SVlkeEtJaXZ6VE5rZ01aM2ZudWVhRWhvb0U0UmhzZTg5S2RXTlRmcTgzQ2hrYjBBZw?oc=5"/>
+    <id>https://aimatome.gamelab.website/#66c808f6a07d</id>
+    <updated>2026-12-05T00:08:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>西武HD、株主総会の質問にAIが「5秒」で回答生成 精度約9割を実現した裏側とは（ITmedia ビジネスオンライン）</title>
+    <link href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFdWZS04OGRTZ01uRl9MRUJGNFI5eDkyank2akpneXJzY3ZuTkRhb04tQU9rQXhlZ3BOd2dpOHpLSEZyeGd0Q0xHcjlEMWFZYTZHQlRjQ1dkZTJCN1o3azZOb2VtZzlKUWpQR196b29DVmZaRFNhb1p6TzMwRzFvWnAwU2RuS2tz?oc=5"/>
+    <id>https://aimatome.gamelab.website/#38ed8463248c</id>
+    <updated>2026-12-05T00:05:08.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
+  </entry>
+  <entry>
+    <title>西武HD、株主総会の質問にAIが「5秒」で回答生成 精度約9割を実現した裏側とは</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRjFBZmU4bE1pdEh0cHdTaWtHckNYMmZmanpmVUprVFAtd0FnNzNQcGtJU1E4ZVJpUEI4elJuRjVsaHVQbUFsOVFJUVFOeFFSRXp0Y3NhNVVaOTBLNTV6aktkbTFBMVNXRHZOdzBTenZad1Zj?oc=5"/>
+    <id>https://aimatome.gamelab.website/#1c767f7172f8</id>
+    <updated>2026-12-05T00:05:08.000Z</updated>
+    <summary>Infoseek</summary>
   </entry>
 </feed>
