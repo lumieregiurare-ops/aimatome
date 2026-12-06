@@ -1,11 +1,103 @@
 [
  {
+  "id": "ed135707978b",
+  "title": "複数のLLM回答を統合するとき、全文を渡すな — 「主張台帳」方式で統合モデルの入力を約1/10にする",
+  "url": "https://qiita.com/Mt-yutto/items/c6da9e55c2c8488fc15d",
+  "source": "Qiita",
+  "summary": "TL;DR 複数のLLM（あるいは同じLLMの複数サンプル）から得た回答群を1つの最終回答に統合するとき、やってはいけないのは「全文を連結して上位モデルに要約させる」ことです。 代わりにやるべきは、回答を文章として要約するのではなく、原子的な主張（claim）の集合に分解...",
+  "publishedAt": "2026-12-06T05:56:54.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e1701ca7e8bd",
+  "title": "AI駆動開発で見直すコードベース設計とDB設計、ファイル管理の分け方",
+  "url": "https://qiita.com/bgkim/items/48483ebbc426604401e8",
+  "source": "Qiita",
+  "summary": "韓国語のYouTube動画の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 機能は動いていたのに、原稿フォルダを初めて開いた サイトの機能は問題なく動いていました。目次も表示され、記事を開けて、多言語の翻訳も見られました。そのため、原稿の内容だけ...",
+  "publishedAt": "2026-12-06T05:51:47.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6e0f4cd249ed",
+  "title": "バイブコーディング第5回：Claude Codeのスキル・プラグイン・フックを開いて確認する方法",
+  "url": "https://qiita.com/bgkim/items/46ea58d3fdde670b49df",
+  "source": "Qiita",
+  "summary": "韓国語のYouTube講座「해줘코딩」第5回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 AIが作ったスキルを開いてみたら、予想と違いました 第4回では「スキルにして」と頼んで、五目並べの確認スキルを作りました。スキルは、Claude Cod...",
+  "publishedAt": "2026-12-06T05:51:30.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "347311fafbb0",
+  "title": "バイブコーディング第4回：Claude CodeのCLAUDE.mdの書き方とスキル・MCPの使い方",
+  "url": "https://qiita.com/bgkim/items/9c2948f8107b49cafcdb",
+  "source": "Qiita",
+  "summary": "韓国語のYouTube講座「해줘코딩」第4回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 言わなかったことはAIが決めます 第3回では「Webページで五目並べを作って」という一言で、五目並べを作りました。ただ、できあがったものには、頼んでいな...",
+  "publishedAt": "2026-12-06T05:51:09.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8aedb80bc176",
+  "title": "来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5",
+  "source": "ダイヤモンド・オンライン",
+  "summary": "",
+  "publishedAt": "2026-12-06T05:45:28.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f74b86af1cff",
+  "title": "ビッグテック、2027年はAI投資向け米社債発行を縮小へ－資金調達先は多様化",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MZjE4TmQ4dEhNYnQ2R25zZTl2VFBRb2VMQlcwM29KeU82TDAzZHdjRHVzWjlJUXZzWTNZOFN4aXBEWmd4bF9WTVNTeEkyRmtocU81ZU9XOGI4cHJqVldRYWRQTExUTFVTd0Y4UnNEV1ZkT0NwZmNN?oc=5",
+  "source": "Bloomberg.com",
+  "summary": "",
+  "publishedAt": "2026-12-06T05:41:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bf11350e938a",
+  "title": "AI導入企業の44％「若手・新卒採用を縮小へ」 : 企業·産業 : 財経日報",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kelkwZUVER2VxZW1iT2E0cV8yTEY0Z244NFUxc1ozLTdMWlBSNVFXanpzUVFfTEt5S1pXMVpDU3ctVXAtNnhsVjZ3VWtzS1cydnR3V0p0NE0tRTF3SlNxT2F3QQ?oc=5",
+  "source": "재경일보",
+  "summary": "",
+  "publishedAt": "2026-12-06T05:30:06.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "3360d2aeb46b",
   "title": "VS Code の Copilot - Browser Use 追加、v1.145〜v1.148 の変更点と条件",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLbi1tMDNJWVNpZ1hsNXF0TlNycTFDQ1VjN1FWWmVjZW5VQThGZHBIWUEzWXZNMlRsbXdTRGhXZ01BdENnbzJiT0NFMWQzNjZSaFdpclg2aDByZ0dYRzRPSDJxMWdJN1B0TmVqeENTR25Rbk5mdUdZ?oc=5",
   "source": "TECH NOISY",
   "summary": "",
-  "publishedAt": "2026-12-06T05:28:34.000Z",
+  "publishedAt": "2026-12-06T05:28:03.000Z",
   "image": "",
   "categories": [
    "other"
@@ -92,20 +184,6 @@
   "isPR": false
  },
  {
-  "id": "8aedb80bc176",
-  "title": "来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5",
-  "source": "ダイヤモンド・オンライン",
-  "summary": "",
-  "publishedAt": "2026-12-06T04:44:54.000Z",
-  "image": "",
-  "categories": [
-   "business",
-   "infra"
-  ],
-  "isPR": false
- },
- {
   "id": "61254ce60ccf",
   "title": "YouTubeは、AIが完全に生成した音楽からの収益を削減する。",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmJMSmgtN19Zb3dmTGdLRElxQUkzTF9va1NTcTZaeTRfMkRYd2t1S1pLRDU3VVJxM1N1WjRuLXh0SDNwVzZPR1kzOW1iTkI0RDZJQWJwOEF4N01HQ2xYcEJ0c0RqOHI2dHhMVVhhTHZVbGtJMmZEX1ZGSkdZUkhCSU5CVkRzbHVUaTdaWQ?oc=5",
@@ -153,6 +231,19 @@
   "source": "BigGo ファイナンス",
   "summary": "",
   "publishedAt": "2026-12-06T04:35:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "feb33a25a4ae",
+  "title": "OpenAIがChatGPTの制限を統合、ヘビーユーザーは損失を被る。",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVV2d29yX3NpUFpTTG1HWlVzMERMYnlVanhSWnJmN2UxRlJIejVGdFNSaXljUGNZeXFzSXFFR3l3MjlrMm96RDdORWoyZlhXZTN5YXRmM0FFX2pvR2pmUnRYNHpMUmtFdGhCWWNkNjZpS3M2cnR2MmoxdzBWMTZPdWVqMExvUQ?oc=5",
+  "source": "Vietnam.vn",
+  "summary": "",
+  "publishedAt": "2026-12-06T04:31:48.000Z",
   "image": "",
   "categories": [
    "other"
@@ -1944,6 +2035,20 @@
   "isPR": false
  },
  {
+  "id": "304302466e0b",
+  "title": "アマゾンでもAI導入で「一度は失速」したリアル。それでもリリース頻度を4倍に伸ばせた理由",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONGFWaEFqc0JocHBOWVF0TDNaWUV0SmJmSDRPYVUtU0lERWZvaERkaWVibFpFSHJKbkZremlhSDRxZXVuNEFVVTFmR3BfNTZpaWNhaXpxRF9iQTczZVFkU1ozNkp2T2dBUk41aHlobGpremNtazJDajcya0RjaHNkNVVGd3J6MjhRMlJhWS1R?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-05T22:36:24.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "be0aa76a8c6b",
   "title": "Qwen4-35B-A3B を GB10 で実測 — 所要時間は半分、それでも既定モデルを替えなかった理由",
   "url": "https://zenn.dev/wisteriacorp/articles/wisteria-a3194746c399",
@@ -2020,19 +2125,6 @@
   "image": "",
   "categories": [
    "product",
-   "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "33bfafb9d0a0",
-  "title": "東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fa2NidlNCQTkyNW5Gbi1CS2Z3eFNfRm9EVE52T2JocDBwWVB2bG90d05VMnFQcnFsZXdVV2tsQVdVd3YzOEdES3BwSnVVWkwzaUk1VkFxZjVmM0Noel9SamNkU1o?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-05T22:22:28.000Z",
-  "image": "",
-  "categories": [
    "infra"
   ],
   "isPR": false
@@ -2270,6 +2362,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "33bfafb9d0a0",
+  "title": "東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOb0NYUEtXd1ZSZDNva0JwV2paRjljTDh2S3hDZW9hZmtaWkdJS05Fb2lfWFBUWUFialFESE1VcWVXUFZTOFR4WnlDOTBoc1R2MkFfdjJhWW5XeUlQSzBxZkNWdUxZRkFsXzFuU1g0SDVSdVk?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T21:59:06.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },

@@ -5,28 +5,63 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-06T05:30:24.202Z</updated>
+  <updated>2026-12-06T06:00:25.343Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>複数のLLM回答を統合するとき、全文を渡すな — 「主張台帳」方式で統合モデルの入力を約1/10にする</title>
+    <link href="https://qiita.com/Mt-yutto/items/c6da9e55c2c8488fc15d"/>
+    <id>https://aimatome.gamelab.website/#ed135707978b</id>
+    <updated>2026-12-06T05:56:54.000Z</updated>
+    <summary>Qiita ／ TL;DR 複数のLLM（あるいは同じLLMの複数サンプル）から得た回答群を1つの最終回答に統合するとき、やってはいけないのは「全文を連結して上位モデルに要約させる」ことです。 代わりにやるべきは、回答を文章として要約するのではなく、原子的な主張（claim）の集合に分解...</summary>
+  </entry>
+  <entry>
+    <title>AI駆動開発で見直すコードベース設計とDB設計、ファイル管理の分け方</title>
+    <link href="https://qiita.com/bgkim/items/48483ebbc426604401e8"/>
+    <id>https://aimatome.gamelab.website/#e1701ca7e8bd</id>
+    <updated>2026-12-06T05:51:47.000Z</updated>
+    <summary>Qiita ／ 韓国語のYouTube動画の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 機能は動いていたのに、原稿フォルダを初めて開いた サイトの機能は問題なく動いていました。目次も表示され、記事を開けて、多言語の翻訳も見られました。そのため、原稿の内容だけ...</summary>
+  </entry>
+  <entry>
+    <title>バイブコーディング第5回：Claude Codeのスキル・プラグイン・フックを開いて確認する方法</title>
+    <link href="https://qiita.com/bgkim/items/46ea58d3fdde670b49df"/>
+    <id>https://aimatome.gamelab.website/#6e0f4cd249ed</id>
+    <updated>2026-12-06T05:51:30.000Z</updated>
+    <summary>Qiita ／ 韓国語のYouTube講座「해줘코딩」第5回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 AIが作ったスキルを開いてみたら、予想と違いました 第4回では「スキルにして」と頼んで、五目並べの確認スキルを作りました。スキルは、Claude Cod...</summary>
+  </entry>
+  <entry>
+    <title>バイブコーディング第4回：Claude CodeのCLAUDE.mdの書き方とスキル・MCPの使い方</title>
+    <link href="https://qiita.com/bgkim/items/9c2948f8107b49cafcdb"/>
+    <id>https://aimatome.gamelab.website/#347311fafbb0</id>
+    <updated>2026-12-06T05:51:09.000Z</updated>
+    <summary>Qiita ／ 韓国語のYouTube講座「해줘코딩」第4回の内容を、AI翻訳でまとめた記事です（動画には日本語字幕があります）。 言わなかったことはAIが決めます 第3回では「Webページで五目並べを作って」という一言で、五目並べを作りました。ただ、できあがったものには、頼んでいな...</summary>
+  </entry>
+  <entry>
+    <title>来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！</title>
+    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5"/>
+    <id>https://aimatome.gamelab.website/#8aedb80bc176</id>
+    <updated>2026-12-06T05:45:28.000Z</updated>
+    <summary>ダイヤモンド・オンライン</summary>
+  </entry>
+  <entry>
+    <title>ビッグテック、2027年はAI投資向け米社債発行を縮小へ－資金調達先は多様化</title>
+    <link href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9MZjE4TmQ4dEhNYnQ2R25zZTl2VFBRb2VMQlcwM29KeU82TDAzZHdjRHVzWjlJUXZzWTNZOFN4aXBEWmd4bF9WTVNTeEkyRmtocU81ZU9XOGI4cHJqVldRYWRQTExUTFVTd0Y4UnNEV1ZkT0NwZmNN?oc=5"/>
+    <id>https://aimatome.gamelab.website/#f74b86af1cff</id>
+    <updated>2026-12-06T05:41:00.000Z</updated>
+    <summary>Bloomberg.com</summary>
+  </entry>
+  <entry>
+    <title>AI導入企業の44％「若手・新卒採用を縮小へ」 : 企業·産業 : 財経日報</title>
+    <link href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kelkwZUVER2VxZW1iT2E0cV8yTEY0Z244NFUxc1ozLTdMWlBSNVFXanpzUVFfTEt5S1pXMVpDU3ctVXAtNnhsVjZ3VWtzS1cydnR3V0p0NE0tRTF3SlNxT2F3QQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#bf11350e938a</id>
+    <updated>2026-12-06T05:30:06.000Z</updated>
+    <summary>재경일보</summary>
+  </entry>
   <entry>
     <title>VS Code の Copilot - Browser Use 追加、v1.145〜v1.148 の変更点と条件</title>
     <link href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBLbi1tMDNJWVNpZ1hsNXF0TlNycTFDQ1VjN1FWWmVjZW5VQThGZHBIWUEzWXZNMlRsbXdTRGhXZ01BdENnbzJiT0NFMWQzNjZSaFdpclg2aDByZ0dYRzRPSDJxMWdJN1B0TmVqeENTR25Rbk5mdUdZ?oc=5"/>
     <id>https://aimatome.gamelab.website/#3360d2aeb46b</id>
-    <updated>2026-12-06T05:28:34.000Z</updated>
+    <updated>2026-12-06T05:28:03.000Z</updated>
     <summary>TECH NOISY</summary>
-  </entry>
-  <entry>
-    <title>2026年 新しく触れた技術の振り返り</title>
-    <link href="https://qiita.com/piyos56/items/04c4a230833e69314400"/>
-    <id>https://aimatome.gamelab.website/#b3d8bb51eafe</id>
-    <updated>2026-12-06T05:27:26.000Z</updated>
-    <summary>Qiita ／ はじめに 2026年に、私が新しく触れた技術たちを振り返ります。 今年はAIの年でしたね。数ならぬ身のエンジニアである私の参画した案件でも、AIが作った成果物を使うことがありました。1年前まではまだ上流のツールといった印象でしたが、ついに、といった感じです。 ちなみに、C...</summary>
-  </entry>
-  <entry>
-    <title>「AIプラス、ニンゲンのひと手間」——AIと走るプロジェクトの設計原則</title>
-    <link href="https://qiita.com/starwingmaxx/items/cec2eee140bb2db02efb"/>
-    <id>https://aimatome.gamelab.website/#d340cf6604bd</id>
-    <updated>2026-12-06T05:23:24.000Z</updated>
-    <summary>Qiita ／ 1. 「全部AIに任せたい」わけではなかった 最近、開発から記事執筆、日々の情報収集やタスク運用まで、自分のプロジェクトのあらゆる場面に生成AIを組み込んでいる。よく「全部AIに自動化させたいの？」と聞かれることがあるが、実はそうではない。 僕がいま大切にしているプロジェ...</summary>
   </entry>
   <entry>
     <title>AI向け半導体で世界シェア8割 なぜエヌビディアは他を圧倒?トランプ政権もフアンCEO復帰後押し “AI業界の中央銀行” が抱える対中輸出めぐるジレンマ【サンデーモーニング】（TBS NEWS DIG Powered by JNN）</title>
@@ -43,25 +78,11 @@
     <summary>Ledge.ai</summary>
   </entry>
   <entry>
-    <title>ARはどういう仕組みでできていたのか</title>
-    <link href="https://qiita.com/ruih8gta/items/aed9c52ae172d2f6e3ef"/>
-    <id>https://aimatome.gamelab.website/#9737beb78dd1</id>
-    <updated>2026-12-06T05:06:13.000Z</updated>
-    <summary>Qiita ／ はじめに AIを使って、カメラに映った床や机の上に恐竜やキツネの3Dモデルを置けるAndroidのARアプリを作りました。 今回、アプリの中でも特にARがどう実現されているかを、まとめました。 アプリの概要 全体アーキテクチャ AR はどうやって実現されているか 今...</summary>
-  </entry>
-  <entry>
     <title>韓国でAIエージェントのアクセス制限相次ぐ…政府仲介で通信・IT各社が初協議（KOREA WAVE）</title>
     <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9TQ2NkVEdBa2dVN3o4dkJscmZkWTRkdDlVdmI2bDRuZ0c1M0dabGdrTy1WcEh2NHJXU3RNUDk2WFMtNkoyejFmbDQ2Mm5ub0tSZXRjbFgzT01CRDQ4dVFJdm1PVURfemhzV3dFOWFob2JnM212TTU1Wnk3dXNqZEk?oc=5"/>
     <id>https://aimatome.gamelab.website/#96b5a32c3124</id>
     <updated>2026-12-06T04:51:17.000Z</updated>
     <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！</title>
-    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5"/>
-    <id>https://aimatome.gamelab.website/#8aedb80bc176</id>
-    <updated>2026-12-06T04:44:54.000Z</updated>
-    <summary>ダイヤモンド・オンライン</summary>
   </entry>
   <entry>
     <title>YouTubeは、AIが完全に生成した音楽からの収益を削減する。</title>
@@ -92,11 +113,11 @@
     <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
-    <title>GAS から Claude API を呼んで、スプレッドシートの問い合わせを自動分類する（6 分制限への対策つき）</title>
-    <link href="https://qiita.com/Nobalto/items/55d945b61a0d918a901e"/>
-    <id>https://aimatome.gamelab.website/#64bf237c9bb2</id>
-    <updated>2026-12-06T04:21:18.000Z</updated>
-    <summary>Qiita ／ スプレッドシートに貼った問い合わせやアンケートの自由回答を、Google Apps Script（GAS）から Claude API に送り、カテゴリと 1 行要約を横の列に書き戻す方法をまとめます。 「とりあえず UrlFetchApp.fetch で API を呼んで書...</summary>
+    <title>OpenAIがChatGPTの制限を統合、ヘビーユーザーは損失を被る。</title>
+    <link href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVV2d29yX3NpUFpTTG1HWlVzMERMYnlVanhSWnJmN2UxRlJIejVGdFNSaXljUGNZeXFzSXFFR3l3MjlrMm96RDdORWoyZlhXZTN5YXRmM0FFX2pvR2pmUnRYNHpMUmtFdGhCWWNkNjZpS3M2cnR2MmoxdzBWMTZPdWVqMExvUQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#feb33a25a4ae</id>
+    <updated>2026-12-06T04:31:48.000Z</updated>
+    <summary>Vietnam.vn</summary>
   </entry>
   <entry>
     <title>Mistralが車両衝突シミュレーションAI「Crashtral」を発表</title>
@@ -162,6 +183,13 @@
     <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
+    <title>半導体・AI株は「無名の成長株」を探さなくていい……エヌビディアやASMLに学ぶ「本当に強い企業」の見抜き方</title>
+    <link href="https://news.google.com/rss/articles/CBMibkFVX3lxTFA3UnJrQTdzVDdVRzBvdGt0ZHpPZzhuaGNCRUt2dFZKcnBqY0FaTmd4SGd0MEhPU0s2ano1aHVDOWlfSFE4c0pjMkc4eDR0MmdWUmk2UkRqcDVBS3c1NmtvblpFT1MwMjBEVjBSZE9B?oc=5"/>
+    <id>https://aimatome.gamelab.website/#876581d87bc2</id>
+    <updated>2026-12-06T03:05:37.000Z</updated>
+    <summary>au Webポータル</summary>
+  </entry>
+  <entry>
     <title>コード量90%削減！iOS版「Gemini」チャット改善</title>
     <link href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWNiMU41bXhSRW04UjJfaGd4OU1PVXNnMU5mbFBkMXY3SDRxOUc0Zml3Y2hJU1Y0djJlbzVxWEVLcDNoQl8temNqdjNlalpjNUQ2aTdXNnphOEp6a2pIMS1CbFgycV9zcU1JYWt6YW5WOXpKN3BuVmlfWjE3dXpEd1A5Z0x6ZG9vN2Q0?oc=5"/>
     <id>https://aimatome.gamelab.website/#9d2393074d97</id>
@@ -183,18 +211,18 @@
     <summary>TECH NOISY</summary>
   </entry>
   <entry>
+    <title>【販促企画課】展示会後のお礼メールの内容チェックにAIエージェントを活用｜Ｓｋｙ Style Blog（スカイ スタイル ブログ）</title>
+    <link href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU1ZZQWk1cDAyamNweVhZSXZhWUVMUldoMFlfWVo1Nkdxbmd1MHV5XzZuTV9KeWNfVVR4ZDBjenFCUzh4YmtIOUJia19PRFctc0VFR21aMGM0RnZqbkpGYXhn?oc=5"/>
+    <id>https://aimatome.gamelab.website/#596b505d5fcf</id>
+    <updated>2026-12-06T03:02:30.000Z</updated>
+    <summary>Ｓｋｙ株式会社</summary>
+  </entry>
+  <entry>
     <title>月20ドルのChatGPTが常駐AIへ 米OpenAIが「Dots」順次拡大、会議準備や予定ズレ検知（いけとも） - エキスパート</title>
     <link href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSzhsam1jWnVwQm82RDgtdm1wRHVvWGhvMUNoYTNCRjdWWVMwOGF2NHFRd0c5SEVCNFNWSk1HLW5RUHd0azByWUVfaG9KbVhoV3BEMHBTYzJaWlJuX1B2eEtNaVRMaVJWZHVuVTVOWEZaZWo4WTZnR2o5OTZlZjVVMmtpYzRLbDNu?oc=5"/>
     <id>https://aimatome.gamelab.website/#b59d901c83ee</id>
     <updated>2026-12-06T03:01:26.000Z</updated>
     <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>生成AIの工務店調査、言及率1位はアイフルホーム</title>
-    <link href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OajlRTDFYcGpKbV9Sd0N0Y1FzUjM5MUk3SUJOcmFYNWpNUXVTWTlqQmYwTEc0OFBJT1doNzV1bF9Yd2ViTXY4?oc=5"/>
-    <id>https://aimatome.gamelab.website/#6b27cc5cb067</id>
-    <updated>2026-12-06T03:00:01.000Z</updated>
-    <summary>Dellows News</summary>
   </entry>
   <entry>
     <title>生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】</title>
@@ -328,33 +356,5 @@
     <id>https://aimatome.gamelab.website/#788a6b4c72a6</id>
     <updated>2026-12-06T01:13:28.000Z</updated>
     <summary>IBM</summary>
-  </entry>
-  <entry>
-    <title>HTC、小型AI端末「VIVEE」を日本などで発売 1万9900円</title>
-    <link href="https://japan.cnet.com/article/35255893/"/>
-    <id>https://aimatome.gamelab.website/#88d0ecca0635</id>
-    <updated>2026-12-06T01:10:00.000Z</updated>
-    <summary>CNET Japan ／ HTC NIPPONは12月3日、話しかけると音声で答え、なでたり逆さにしたりすると画面の表情が変わる小型AI端末「VIVEE（バイビー）」を発売したと発表した。手のひらサイズで、国内価格は1万9900円（税込み）。</summary>
-  </entry>
-  <entry>
-    <title>国民民主党、政策づくりにAIを導入します</title>
-    <link href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqUVVqOVZjUWt4aDU0SFFvc180dm9xeEl5Mm5zVktyZlRFblJaTnBpYXlvWVpOLTlTUU1ncmdQdHk2SkFMOXBGQjBGd3NhUWo1dUIwd2NlY3k3anVZLWc?oc=5"/>
-    <id>https://aimatome.gamelab.website/#6f0e7dd15358</id>
-    <updated>2026-12-06T01:03:29.000Z</updated>
-    <summary>選挙ドットコム</summary>
-  </entry>
-  <entry>
-    <title>米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も</title>
-    <link href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeVYzVWRBbVVYRmpzN3AxZFZpZ3pEMmZCSzN2VDZBWVh6MHZnTW9qNzBHVlFDSVUwb0U3VjNTWlMycDQxek1NS2MybkhJSHlJ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#13ff7dfcc1b9</id>
-    <updated>2026-12-06T01:03:24.000Z</updated>
-    <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>AWS、AIエージェントに専用ID発行 従業員の認証情報を渡さず業務委任へ</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1tdURZV0ZKbWRMQWFmc3BSM0R2TEVuTlp3dkUxTXE5aDJ6TWQ3Q3Y5ZWN5OHhNUFZCOHlYSkU2MENHeVNWbkNnNUJYTDlDM1IxUWVnbzdzQk1fNGZ2ZkNnQWI2QVF1ekR3eEYtYjVYUVpFZThs?oc=5"/>
-    <id>https://aimatome.gamelab.website/#0431008e2513</id>
-    <updated>2026-12-06T00:55:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
   </entry>
 </feed>
