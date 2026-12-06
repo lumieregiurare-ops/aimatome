@@ -1,5 +1,32 @@
 [
  {
+  "id": "3c9c15a5d6cc",
+  "title": "AIが生成したテスト、本当に信頼できますか？ミューテーションテストでテスト品質を検証する",
+  "url": "https://qiita.com/bactay511/items/356fa0ec440eba56af63",
+  "source": "Qiita",
+  "summary": "はじめに AIコーディングエージェントの普及によって、ソフトウェア開発の生産性は大きく向上しました。 Claude CodeやGitHub Copilotなどを利用すれば、実装だけでなくユニットテストの作成までAIに任せられます。 例えば、こんな指示を出したことはないでし...",
+  "publishedAt": "2026-12-06T16:28:48.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1151d748c3e4",
+  "title": "PwC Japan監査法人、長野県佐久穂町の町立小中学校における「生成AIの利活用に関するガイドライン」策定を支援",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3dy1FNDZzNzZIUWkyMTVQNmk0bnpLellqbjU2dC1uQ0IwWWJ4V3lHeXhCT1g5eDVNLUhONG1NbkVfazdDcG9GZUh5eDlxQWpYUlkyS3Y3ZUM4WHMtcmV6S3lVVl90RG1GTldSeDN4TTNFQWFwMksw?oc=5",
+  "source": "PwC",
+  "summary": "",
+  "publishedAt": "2026-12-06T16:18:38.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4122acfb374f",
   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
@@ -10,6 +37,19 @@
   "categories": [
    "product",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3b890cffdccb",
+  "title": "Microsoft Foundry の閉域構成を図解して、エージェントの通信経路や会話履歴の保存先について理解する",
+  "url": "https://zenn.dev/microsoft/articles/f1e3bca0b567fe",
+  "source": "Zenn",
+  "summary": "Microsoft Foundry の Standard Agent Setup を閉域で構築したお客様から、本番利用に向けた検証でエージェントが動作しない、というご相談をいただきます。実際に構成を調べてみると、エージェントの通信経路に問題が見つかることもあれば、データの保存先やアクセス権限の設定が原因になっているこ…",
+  "publishedAt": "2026-12-06T15:52:03.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -40,6 +80,19 @@
   "isPR": false
  },
  {
+  "id": "f2f20938d923",
+  "title": "日本語サイトを AI に読ませる：Context.dev で何もしなくても動く所と、つまずく所の直し方",
+  "url": "https://zenn.dev/st1/articles/4122c549fc172f",
+  "source": "Zenn",
+  "summary": "この記事で使った API クレジットは、Context.dev のアンバサダープログラムから提供されています。 Context.dev で日本語サイトを読むとき、文字コードや PDF の整形はどこまで任せられるのでしょうか。 今回試した範囲では、Shift_JIS の HTML 本文は追加の文字コード処理なしで読めま…",
+  "publishedAt": "2026-12-06T15:31:21.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "228cad8f0557",
   "title": "10月半導体販売高増勢維持、本年予測$1.8 trillion；Nvidia証言関連",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjdKcDVkbW9DUDQ3b3JkT0lKUzlVOVVUVmFfR21Gd003SlVZUW4yTXE2QzNDUktIU3VCbExPMk5tOFFHVjJLSXh4N2Znc3ZRQ2VGZzNVaGNPZDNkWFVWSjNZZ0FTRHR1VnZzTWU2VWdERFBEaHRyV0xjYnhXX1hsZ2dVQjR5WDg?oc=5",
@@ -53,12 +106,51 @@
   "isPR": false
  },
  {
+  "id": "44e859c7ec37",
+  "title": "ADKのエージェントの会話履歴と記憶の挙動について実行して確認する",
+  "url": "https://zenn.dev/handy/articles/gcp-multi-agent-01-base-and-state",
+  "source": "Zenn",
+  "summary": "Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。ADK でエージェントを作って学ぶ中でエージェントが会話の内容をどこに保存し、再起動したあとに何が残るのかを、実際に検証して確認しました。 エージェントを Google Cloud で動かすと利用がな…",
+  "publishedAt": "2026-12-06T15:08:39.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "06a806a7d618",
+  "title": "AIの記憶をリポジトリに残す仕組み：会話が途切れても作業を続けるための記録とコミット",
+  "url": "https://zenn.dev/genda_jp/articles/c216b2e632f38d",
+  "source": "Zenn",
+  "summary": "AIと長い作業をしていると、前の会話で決めたことをAIが覚えていない場面に出会います。AIツールのメモリー機能や過去の会話の検索を使えば、前の会話の内容をある程度は引き継げます。ただ、何を覚えておくかはAIが決めるので、あとで必要になった細部が残っているとは限りません。長い会話の途中で古いやり取りが要約に置き換わると…",
+  "publishedAt": "2026-12-06T15:01:05.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d8da4676781e",
   "title": "Claude Code「ハーネス」構築術 複数のAIでチームを組む最新手法",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFRPQUpFN2ZudU9XempTVENuSzdBSERCLTFqS1pGNkY0SHFrUnRNTGY1SV9DQkJYVXhwTkhtcDA5SXFHd2tHZmxKQjIxTkFDeEFqdWwwTTVlS2ZJUGNSdWxnZ0dzY1JHUU1LaTA1WWZjU1FFeDF4V0VyTkdKYlhLczlfREVhWkQzeWljVlIzZw?oc=5",
   "source": "日経クロストレンド",
   "summary": "",
   "publishedAt": "2026-12-06T15:01:00.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6280c979411b",
+  "title": "新卒1年目。自分より100倍優秀なAIに、毎日イチから仕事を教える — AI向けオンボーディング資料に書くこと、書かないこと",
+  "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+  "source": "Zenn",
+  "summary": "この記事はセーフィー Advent Calendar 7日目の記事です。 私には、自分より 100 倍優秀な同僚がいます。 コードは一瞬で読みます。知らないライブラリはほとんどありません。限界まで働きます。それだけ働けるのに、どうやら月給はたったの 100 ドルぐらいらしいです。 ただ困ったことに、毎朝、記憶をすべて…",
+  "publishedAt": "2026-12-06T15:00:05.000Z",
   "image": "",
   "categories": [
    "dev"
