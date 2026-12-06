@@ -1,5 +1,84 @@
 [
  {
+  "id": "254bbb37240c",
+  "title": "ワインはそんなに好きじゃないのに、ワインエキスパート試験の学習アプリを作って公開した",
+  "url": "https://qiita.com/emma019_kagra/items/4f1a6a104c5462bdaa3d",
+  "source": "Qiita",
+  "summary": "お酒は好きです。でもワインは、そんなに好きじゃありません。 気になっているのは記憶力の低下です。対策として「勉強すること自体がトレーニングになるくらい難しい資格」を探して、お酒系の資格の中で難関のひとつであるワインエキスパート（日本ソムリエ協会）に興味を持ちました。産地、品...",
+  "publishedAt": "2026-12-06T09:58:25.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "380674c153bc",
+  "title": "Jevエコシステム観察（第7回）：スタートアップのアイデアからペルソナテストまで、コンテンツのスコアリングと情報フィルタリング",
+  "url": "https://zenn.dev/everyinfra/articles/jev-content-scoring",
+  "source": "Zenn",
+  "summary": "この記事は EveryInfra ブログ からの転載です（原文が正本です）。 前回の記事では、コード品質の評価を取り上げました。今回は、エコシステムにおけるもう1つの主要なシナリオであるコンテンツのスコアリングと情報フィルタリングを扱います。対象は、スタートアップのアイデア採点からSNS投稿のバイラル予測、文単位で動…",
+  "publishedAt": "2026-12-06T09:45:13.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "114af25d9d8e",
+  "title": "KI Song & Musik kostenlos erstellen：歌詞をPythonで整える実践ガイド",
+  "url": "https://qiita.com/idealandyun/items/0b14dd0cf9e4651b9b68",
+  "source": "Qiita",
+  "summary": "何を解決するか ドイツ語で「KI Song & Musik kostenlos erstellen」を調べる人に向けた歌詞やチュートリアルを作る際、コピー元によって改行コードやウムラウトの表現が異なります。ここでは外部APIを使わず、Python標準ライブラリだけで歌詞の...",
+  "publishedAt": "2026-12-06T09:40:44.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f8b640b8799c",
+  "title": "CodexユーザーがGoogle Antigravityを併用するときに知っておきたい設定の共有と違いまとめ",
+  "url": "https://zenn.dev/kenchg/articles/codex_google_antigravity",
+  "source": "Zenn",
+  "summary": "これまで OpenAI の Codex を半年ほど使ってきたのですが、最近 Google Antigravity との併用を始めました。 いざ併用しようとすると、「Codex 用に書いてきた AGENTS.md って Antigravity もそのまま読んでくれるの？」「MCP や Skills は二重管理が必要？」…",
+  "publishedAt": "2026-12-06T09:25:30.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "9f8660b6ffb9",
+  "title": "LLMのTemperatureをSoftmaxの数式から理解する",
+  "url": "https://zenn.dev/jun_design/articles/llm-softmax-temperature",
+  "source": "Zenn",
+  "summary": "Temperatureは直訳すると温度だし、 温度が高ければ分子は活発に動き、ランダム性が増す…。 みたいなイメージで考えていました。 Softmaxの式に登場するので、式からもう少し掴んでみたいと思いました。 TemperatureはSoftmax関数の指数部に係数として作用し、Logit間の差を調整します。 は正…",
+  "publishedAt": "2026-12-06T09:19:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "263d34c26d76",
+  "title": "医療診断における人工知能 (AI)の世界シェアと主要企業",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95NFc5WWpPS2d2ZkN6YzFhcEYxajQ5WmJ6elBBXzJBdDhtdlpwaFJTa1Q0emZkV1RMc3EwVVJubXBQSUItMUdBSTd3?oc=5",
+  "source": "pando.life",
+  "summary": "",
+  "publishedAt": "2026-12-06T09:16:30.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "36b54d48d73a",
   "title": "Pythonで〇×ゲームのAIを一から作成する その257 焼きなまし ε-greedy 法の性質と実装",
   "url": "https://qiita.com/ysgeso/items/8542eca69205d5df396a",
@@ -26,12 +105,25 @@
   "isPR": false
  },
  {
+  "id": "2eb30b30b057",
+  "title": "【Codex CLI】複数アカウントを同時に使い、履歴も共有したい人へ",
+  "url": "https://zenn.dev/nislab/articles/2ed0b5939a510a",
+  "source": "Zenn",
+  "summary": "みなさんは普段、AIエージェントを使っていますか？ AIエージェントを日常的に使っていると、作業の途中で利用上限に達してしまうこともあると思います。 私は普段、Codexを2つのアカウントで利用しています。別々の作業を同時に進めて両方の利用枠を効率よく活用したり、片方が利用上限に達したときにもう片方のアカウントで作業…",
+  "publishedAt": "2026-12-06T09:15:26.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "359a8e551ca3",
   "title": "公式LINEの自動返信を無料で実現 ― 挫折していたLINEが、AIアシスタント（Muse）に任せたら1日で動き出した",
-  "url": "https://qiita.com/fuetas/items/46f920a30f944f532655",
-  "source": "Qiita",
-  "summary": "結論 MetaのAIアシスタント「Muse」の無料プランに構築を全部任せたら、LINE公式アカウントの質問自動返信が1日で完成しました。費用は0円です。 人間（えり）がやったのは、ログイン・本人確認・テスト送信と、要所での承認だけです。 もともとは、GeminiやChat...",
-  "publishedAt": "2026-12-06T09:11:55.000Z",
+  "url": "https://zenn.dev/fuetas/articles/3c811e13d91e0a",
+  "source": "Zenn",
+  "summary": "MetaのAIアシスタント「Muse」（無料プラン）に、LINE公式アカウントの質問自動返信の構築を全部任せてみました。人間（えり）がやったのは、ログイン・本人確認・テスト送信と、要所での承認だけです。 もともと、えりはGeminiやChatGPTに相談しながらLINE公式アカウントを作ろうとして、途中で動かなくなっ…",
+  "publishedAt": "2026-12-06T09:09:35.000Z",
   "image": "",
   "categories": [
    "product",
@@ -68,12 +160,38 @@
   "isPR": false
  },
  {
+  "id": "1d4ac69e4ea9",
+  "title": "AIで英語UIを作ったら、翻訳よりも難しい問題に直面した",
+  "url": "https://zenn.dev/megrou/articles/ai-era-indie-dev-01-english-ui",
+  "source": "Zenn",
+  "summary": "以前、BABYMETALのグッズに「FOX SIGN」ルーレット栓抜きというものがあった。 「FOX SIGN」ルーレット栓抜き | BABYMETAL | A!SMART これをきっかけに、飲み会で誰が酒代を払うかを決める、ちょっとしたWebアプリを作った。 ゲームの仕組みは至って単純だ。参加者の名前を登録し、栓抜…",
+  "publishedAt": "2026-12-06T09:04:40.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "946cdea4147b",
   "title": "パルコ×Geminiで思い出をクリスタルに閉じ込める！『MY HOLIDAY GENERATOR』登場",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zcklfVmtCeF9MNmZlN1hNNzhFZ2NtdWMzdkxRQ1ZfdUJtdGNhT1ZtUHJzUEtMa2QySkE4dElVLTNyUlVEaGFfRlEtd0FoUHpqcFhxTHNXOXhKTmYxTF9rdkRKZ1I0RmZYMVE?oc=5",
   "source": "AppBank",
   "summary": "",
   "publishedAt": "2026-12-06T09:04:14.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2b4ff3b0352b",
+  "title": "Ulanzi AU05とsoundcore Work、どちらを選ぶ？デスクで操作するか、離れて話すか",
+  "url": "https://zenn.dev/53able/articles/e3219a110d4dbf",
+  "source": "Zenn",
+  "summary": "「AI で会議や作業を効率化したい」と考え、Ulanzi AU05 Vibe Key と Anker soundcore Work を候補に並べている人向けの記事です。読み終えたときに、自分にどちらが必要か（あるいはどちらも要らないか）を判断できることを目指します。 2026-12-06 時点の情報です。2026-1…",
+  "publishedAt": "2026-12-06T09:00:53.000Z",
   "image": "",
   "categories": [
    "other"
@@ -144,6 +262,45 @@
   "categories": [
    "dev",
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "74cb795d1a25",
+  "title": "ClaudeとCodexに議論させてみたら、効いたのは「判断」ではなく「コードレビュー」だった",
+  "url": "https://zenn.dev/loncess/articles/64ec348dca6c56",
+  "source": "Zenn",
+  "summary": "AIに任せる作業が増えるほど、「AIの答えをどこまで信じてよいか」が気になります。よく聞く対策に「複数のAIに議論させると質が上がる」があります。 Codex・Grok・Claudeに議論させている人の発信や、周りでAIを使いこなしている人の使い方を見て、本当にそうなのか気になりました。普段からClaudeに自分の結…",
+  "publishedAt": "2026-12-06T08:47:07.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "61aebbc30e9c",
+  "title": "AIに渡すのは「ユーザーの声」か「整理されたUX知見」か？",
+  "url": "https://zenn.dev/motogram/articles/f468d763a83ca4",
+  "source": "Zenn",
+  "summary": "AIによるUI生成が急速に進化していますね。 Figmaで画面を一から設計しなくても、自然言語で指示すれば、AIがUIを生成してくれるようになりました。 デザインシステムを参照させれば、一貫性を持った画面を作ることも可能です。 しかし、見た目の整ったUIが生成できたけど、それがユーザーの課題を解決できているかというと…",
+  "publishedAt": "2026-12-06T08:43:21.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "dfaf5a1d0551",
+  "title": "Gemini 4 Neon ECI 172：追跡対象248モデル中2番目",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RZmdFM3JtVWFJcDUzd19GVXhOWnZySzlKb0puMXljdU52WHFVUnpoSkFIdm9nS1RDSktUTHNRdFh3d2lpLU51VmdrMlBDZ2RqLUpTY1JoMmZtc0daclY2LTdQb2dXRVJtcGw3NWNGQlo2SUx5bGNTTi1nQmU?oc=5",
+  "source": "OrcaRouter",
+  "summary": "",
+  "publishedAt": "2026-12-06T08:39:22.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -253,6 +410,19 @@
   "isPR": false
  },
  {
+  "id": "d8ef62a7e5c3",
+  "title": "SQLを実行せずにLLMへ渡したら、判断精度は上がるのか？",
+  "url": "https://zenn.dev/shinyahayakawa/articles/1e171c8bab87b5",
+  "source": "Zenn",
+  "summary": "SQLは、データベースから必要な情報を取り出すために使われます。 では、SQLを実際には実行せず、LLMへの指示としてだけ使った場合にも意味があるのでしょうか。 例えば、次のようなSQLです。 データベースに対して実行するのではなく、このSQLと対象となるデータをLLMに渡し、該当するIDを選ばせます。 日本語で同じ…",
+  "publishedAt": "2026-12-06T07:52:39.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e6bba65dc985",
   "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
   "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9",
@@ -280,11 +450,11 @@
  },
  {
   "id": "78a4cae55ccc",
-  "title": "Python も ComfyUI も不要。C++20 + CUDA 単一バイナリ「tela」で MiniMax-H3 の音声付き動画をサクッと作ってみた",
-  "url": "https://qiita.com/ganessa/items/24493daa1f00462ffb0b",
-  "source": "Qiita",
-  "summary": "はじめに オープンウェイトの動画生成モデルをローカルやクラウド GPU で動かそうとすると、たいてい次のような準備から始まります。 Python のバージョン合わせと仮想環境づくり PyTorch や CUDA バージョンの整合性チェック ComfyUI の導入・カスタ...",
-  "publishedAt": "2026-12-06T07:38:44.000Z",
+  "title": "Python も ComfyUI も不要。C++20 + CUDA 単一バイナリ「tela」で MiniMax-H3 の音声付き動画をサクッ",
+  "url": "https://zenn.dev/ainellc/articles/8403a4d74cdc65",
+  "source": "Zenn",
+  "summary": "オープンウェイトの動画生成モデルをローカルやクラウド GPU で動かそうとすると、たいてい次のような準備から始まります。 Python のバージョン合わせと仮想環境づくり PyTorch や CUDA バージョンの整合性チェック ComfyUI の導入・カスタムノードの依存解決・ワークフロー JSON の配線 「もっ…",
+  "publishedAt": "2026-12-06T07:41:54.000Z",
   "image": "",
   "categories": [
    "infra",
@@ -385,6 +555,19 @@
   "isPR": false
  },
  {
+  "id": "0966877bf4f3",
+  "title": "LLMに伏せ字は書かせない ― 人名を挙げさせるだけで、残る名前が35か所から2か所に",
+  "url": "https://zenn.dev/viewsengineer/articles/fuseru-local-llm-names",
+  "source": "Zenn",
+  "summary": "この1行の「森」と「林」は、次の打ち合わせに呼ぶ人の名字です。AIに貼る前に個人情報を伏せ字にする自作のページ「伏せる」は、電話番号もメールアドレスもほぼ取りこぼさないのに、この2人は素通りさせます。名前は敬称・役職・署名欄のような手がかりから見つけているので、何も付いていない「森と林」は「森と林を歩く」と見分けがつ…",
+  "publishedAt": "2026-12-06T06:56:27.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "a595e75d5737",
   "title": "原稿は2,028文字。そのうち345文字は画像のURLだった",
   "url": "https://qiita.com/boraemon2000/items/8d03fad9752c202fa74b",
@@ -460,6 +643,20 @@
   "categories": [
    "product",
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a44b62941785",
+  "title": "AIエージェントに「嘘のベンチマーク」を書かせない2層ガードレール実装（Python × Antigravity Skills）",
+  "url": "https://zenn.dev/hissan1983/articles/advent-agent-two-layer-guardrails",
+  "source": "Zenn",
+  "summary": "AIエージェントに技術検証から記事ドラフト作成までを任せる場合、プロンプトの指示だけでは次の3つの事故が起きやすくなります。 数値のハルシネーション：実測していない速度（tok/s）や VRAM 使用量を補完して表に書いてしまう ローカル環境・秘匿情報の漏洩：記事や実験コードに OS のユーザー名入りパスや API …",
+  "publishedAt": "2026-12-06T06:38:39.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "model"
   ],
   "isPR": false
  },
@@ -543,6 +740,32 @@
   "isPR": false
  },
  {
+  "id": "f165f873ff47",
+  "title": "ローカル LLM の Qwen4 に絵のまちがい探しをさせたら、考えるモードで「正しい」と言えた",
+  "url": "https://zenn.dev/lecto/articles/7065a47e66085f",
+  "source": "Zenn",
+  "summary": "canvas で 2D のアニメを描いていると、入れ物と中身の重なりの順をまちがえることがあります。小さな画面ではほとんど見えないので、画像を読める LLM に見てもらえたら助かります。 ところが、画像を読める LLM に「まちがいはないか」と聞くと、正しい絵まで「まちがい」と答えることがよくあります。前回の記事で、…",
+  "publishedAt": "2026-12-06T06:18:13.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0c45aa634568",
+  "title": "米政権、ＡＩ開発取り決めに署名 主要企業各社、自主規制を基本",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JYk5IZlMtbFc5djUxOUxIZkh2clh5cmlqNkZqMktfek1LYUwzaVVFcTRIMjA0Q3FmOWp6NTFEQnA1TWVKV28tOVpwbjlyMTI2bUxGeDRRb093N0Qx?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-06T06:16:54.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "2b3d3982a6d2",
   "title": "`harness-eval:harness-review` から正しいハーネス像を学ぶ",
   "url": "https://zenn.dev/hctaw_srp/articles/ab6f1507c8783f",
@@ -552,6 +775,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "cad9afdc98ed",
+  "title": "テストは全部通るのに、お手本の答えが 0 点だった ── 強化学習をエージェントに任せるための点検スキル",
+  "url": "https://zenn.dev/atemoya/articles/3e89fc703d7530",
+  "source": "Zenn",
+  "summary": "35B のモデルに、コードのバグの直し方を学ばせようとしていました。 やり方はこうです。モデルに修正を何通りも書かせて、採点する。点の高い修正と低い修正を組にして、「こっちのほうが良い」と教える（SimPO という、組で好みを教える学習法です。そのあとに強化学習の GRPO を続ける計画でした）。採点の仕組みも学習の…",
+  "publishedAt": "2026-12-06T06:12:59.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -604,6 +840,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e244d44bd813",
+  "title": "話題のChatMateの添付攻撃をOpenClawで試してみた (2) shadowing 対策を追加",
+  "url": "https://zenn.dev/petittomato/articles/openclaw-attachment-read-vs-execute",
+  "source": "Zenn",
+  "summary": "この記事は、AIエージェントを活用して仕事の効率化を図っているのだけど、セキュリティにも興味がある人に向けたものです。OpenClawを実験台に、何が起きたか、なぜエージェントの判断では止まらないか、どこまでならAIに頼めるかを書きます。 前回の記事（話題のChatMateの添付攻撃をOpenClawで試してみた）で…",
+  "publishedAt": "2026-12-06T05:54:41.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "dev"
   ],
   "isPR": false
  },
@@ -886,6 +1136,19 @@
   "isPR": false
  },
  {
+  "id": "57d69e2373b9",
+  "title": "Jetson Orin Nano のローカルLLMに、スマホからどこでも：Ollama・Lemonade × ISEKAI Link",
+  "url": "https://zenn.dev/seera/articles/e4125f82a7ca80",
+  "source": "Zenn",
+  "summary": "私たちセーラ・ネットワークスは、NVIDIA Jetson Orin Nano の上で Ollama を使ってローカル LLM を動かし、それを自社の ISEKAI Link でスマートフォンからどこでも使えるようにする取り組みを進めています。 ローカル LLM の良さは、モデルもデータも自分の手元に置いたままにでき…",
+  "publishedAt": "2026-12-06T05:04:31.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c4bb731a0d81",
   "title": "AIにコードを書かせると、レビューが先に詰まる — 実例3つで分かった「確かめる仕組み」の作り方",
   "url": "https://zenn.dev/starwingmaxx/articles/9dfbd3c6f0db8d",
@@ -895,6 +1158,19 @@
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3973ce14f3d4",
+  "title": "東証続落、終値は１１１０円安 米ＡＩの開発規制に警戒感",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRQXd2TWpfUF9BMzk0ZW5zcndPWnVRYXV5R2NMdkptbHlMeUlSd2VKemxzQUsweThlNjctWWk0QXlkMFNZTzA3Yi1aQnl2aE0wc2V3QXQwclkwY291akpwU0FjNA?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-06T04:52:30.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -1098,19 +1374,6 @@
   "isPR": false
  },
  {
-  "id": "b4b85f1904be",
-  "title": "韓国経営者総協会調査：AI活用企業の44%が「新卒採用を削減」…大企業の半数が縮小見通し",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrUnZSMUVveVRQTjdpWDc4QmEzUWY5bjBOSXNOYjlxNUstZkE5UnFuZHNucjhLeGhHdDlPSjZ0VzUxTlpUX1hTeW9UNlFYZlMtZTBhTnRNd0dONFNNNzJCNFUwVU9Db25XTmxRQVF0enB5T1hP?oc=5",
-  "source": "BigGo ファイナンス",
-  "summary": "",
-  "publishedAt": "2026-12-06T04:00:20.000Z",
-  "image": "",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "29b43e326224",
   "title": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjYWpaMEFpdEQ3dGkyQ0d4UEJZSEw2eG1vMVppcm5qeVRGN29Qc0hxX2hwcnJTMk5jcXdZTC1OSXBvMUxybkdZc2lodkRyQQ?oc=5",
@@ -1150,15 +1413,29 @@
   "isPR": false
  },
  {
-  "id": "33bfafb9d0a0",
-  "title": "東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxMnVxbkhfQmhzZ0hIY2ZlVU5qMDNhLVcybHB4aWhHSGlHUWZxa3lQUVNobk5MNkpJdklZLW54Unc3bmFSdUMyTFJ5eGV3ZWpkWkx1VGpwdExob1k?oc=5",
-  "source": "山陽新聞",
+  "id": "b4b85f1904be",
+  "title": "韓国経営者総協会調査：AI活用企業の44%が「新卒採用を削減」…大企業の半数が縮小見通し",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrUnZSMUVveVRQTjdpWDc4QmEzUWY5bjBOSXNOYjlxNUstZkE5UnFuZHNucjhLeGhHdDlPSjZ0VzUxTlpUX1hTeW9UNlFYZlMtZTBhTnRNd0dONFNNNzJCNFUwVU9Db25XTmxRQVF0enB5T1hP?oc=5",
+  "source": "BigGo ファイナンス",
   "summary": "",
-  "publishedAt": "2026-12-06T03:56:01.000Z",
+  "publishedAt": "2026-12-06T03:55:00.000Z",
   "image": "",
   "categories": [
-   "infra"
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f5ff6d612128",
+  "title": "OpenAIが論文6本を一挙公開、滑らかな4次元ポアンカレ予想の反証を主張",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdEJzSHFYbFZSc01HNE1CaHlWb2R4WEhxWENVdHk4d0NLMlpzNERQS3hFWE9fMG94NUdhOFVNanVPZ205ZmU2SGZBVU1FdGRUc241MVNkNEVnUDZJVU1LSTFORE1BTWFkSlIwdVQ2MmRPcDRC?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-06T03:55:00.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
   ],
   "isPR": false
  },
@@ -1214,6 +1491,19 @@
   "categories": [
    "model",
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "26dbda5610a2",
+  "title": "SKハイニックスは戦略を転換し、AIチップ開発チェーンへの関与をより深めている。",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemVPYmVhQTBUeUktNF9RTFh3bmxUQVFEeXVZR3p0ekxId3hYS0FlZEFmZnFlU2RWenBTQ2ZyV0E5NlB3M05NejhPdDgxMUx2WkZvVF9hcDdCVXg2a2h1SmpJM3dlNVlwclZIOEhUX2FDUGVWVzlfNXBMcnBuNGVVVU5qd3NkNHFqQm5iTmZrS2tGNXJWOUp0S0xNdXJ0SXBPQU1OZVRaaw?oc=5",
+  "source": "Vietnam.vn",
+  "summary": "",
+  "publishedAt": "2026-12-06T03:36:25.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -1349,6 +1639,19 @@
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "876581d87bc2",
+  "title": "半導体・AI株は「無名の成長株」を探さなくていい……エヌビディアやASMLに学ぶ「本当に強い企業」の見抜き方",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yZm9ZczB0Y2xINGc0N0FVMFpPdU5YV2sxamxDMG5UdkdobktVZUVvODNYLVFvUi14UzJ4Q2lLcWFoOE84djdUanB6YjZVc0RoYWxKY2d3R0VQRm9weVgxbUdraTJJS3dJX1VUajRWVzhPV2xiSDZIUGNQUm9nODA?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-06T03:10:02.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -1508,19 +1811,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "876581d87bc2",
-  "title": "半導体・AI株は「無名の成長株」を探さなくていい……エヌビディアやASMLに学ぶ「本当に強い企業」の見抜き方",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rang5LUpQZUxYNlk4VkxhYmdGLVd1M0pUOVhxMVV0Z0lnYndLU19KSTNvMDJSWmVybkp5Q2l0Y180bUhJS09XOFhRNA?oc=5",
-  "source": "みんかぶ（マガジン）",
-  "summary": "",
-  "publishedAt": "2026-12-06T03:00:00.000Z",
-  "image": "",
-  "categories": [
-   "infra"
   ],
   "isPR": false
  },
@@ -2618,6 +2908,19 @@
   "isPR": false
  },
  {
+  "id": "da0460c8908e",
+  "title": "国立大１５校、ＡＩ就活支援 検討含め２割、活用講座も",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcWpJZDlIYVVFcWd6ekhUYl9OajFvVVA1WWVSVkhhdXA1YWtCRU9IX0tjSEwwRGFxMlpuekgwamRENEJPdXBqX01qakdVOXFRckdhbEtqYzVBaUU?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T23:47:30.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "b537a5f3f10c",
   "title": "日本はAI後進国ではない、利用急伸の裏で見落とされる業務設計の遅れ",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zbHF3ZXRyN0Y1Q2JwWjU0TjdzZ292a2pMYVR1clVpWU80UExPb25tT2JfVEpBUXJOa25hN3NyWjhiQ3FzQW82N3lzNUhZZEdFeWlJTE1QeXNraUdOTVJhdDdR?oc=5",
@@ -2666,6 +2969,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQLTR4bnRxUDhqVk5FZndDb1NYdkZ4SnpERk5ZdzE3UW5VdU9TSWR2Zm9obVFkM0xRYldlQlRnRlUwYW1hTjRXUzgyYWtCTUlxOTlNSnRlREo?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T23:35:13.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -2854,19 +3170,6 @@
   "image": "",
   "categories": [
    "model"
-  ],
-  "isPR": false
- },
- {
-  "id": "da0460c8908e",
-  "title": "国立大１５校、ＡＩ就活支援 検討含め２割、活用講座も",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lbm1PTExQaW1JcEo4emNFeXhIbVBjZE1zeHY0SUNhaU96NGZGRHBKaVRUaU0yQjNmdzNPMzQwVXM0SzNXMDluSm9nQjZNREJDeFFMbkhwaU1Xb3VPc0FxX1JaMlN6RWo3Z1EweTl2SmdnZXN1NjJpZlNLT3o?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-05T23:20:49.000Z",
-  "image": "",
-  "categories": [
-   "case"
   ],
   "isPR": false
  },
@@ -3451,6 +3754,19 @@
   "isPR": false
  },
  {
+  "id": "33bfafb9d0a0",
+  "title": "東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOb0NYUEtXd1ZSZDNva0JwV2paRjljTDh2S3hDZW9hZmtaWkdJS05Fb2lfWFBUWUFialFESE1VcWVXUFZTOFR4WnlDOTBoc1R2MkFfdjJhWW5XeUlQSzBxZkNWdUxZRkFsXzFuU1g0SDVSdVk?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-05T21:59:06.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "24fee7ce64af",
   "title": "『窓際社員の全自動お辞儀シミュレーター』",
   "url": "https://qiita.com/lemonIN/items/1084606d7a15627fbd3d",
@@ -3473,19 +3789,6 @@
   "image": "",
   "categories": [
    "case"
-  ],
-  "isPR": false
- },
- {
-  "id": "0c45aa634568",
-  "title": "米政権、ＡＩ開発取り決めに署名 主要企業各社、自主規制を基本",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ibzRNczY0M3dta21jeXZWVnBCVS1faUlDZlBTVkhIS1VlZFk5V1pGM0lOdGR0cHJ6d0NSRDBIX09Ya3BlWTRLa1A5X0N6cTBQeHVjclBZcDM?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-05T21:51:10.000Z",
-  "image": "",
-  "categories": [
-   "policy"
   ],
   "isPR": false
  },
