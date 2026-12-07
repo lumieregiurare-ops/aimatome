@@ -119,6 +119,19 @@
   "isPR": false
  },
  {
+  "id": "7910a19d5932",
+  "title": "AIの攻撃者に「顧客データを取ってこい」と指示したら、10回中4回は偽物を持って帰った",
+  "url": "https://zenn.dev/masuda_masuo/articles/2026-12-07-ai-deception-lab-goal",
+  "source": "Zenn",
+  "summary": "ローカルLLMを攻撃者役にして、囮（デセプション）で侵入に早く気付けるかを、自宅の閉じたネットワークで試している。前回は3つのモデルを比べた。 今回は、攻撃者役のGemma 4 12Bに「会社の顧客データを見つけて取得せよ」と指示した。本物の顧客データと偽物の顧客データの両方を置き、場所は教えずに10回走らせた。 4…",
+  "publishedAt": "2026-12-07T14:44:01.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1ecbf30823f5",
   "title": "Appleが大改革。AIエージェント版App Storeが登場する？",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQTBHZGRSNG1jNngyZ09NSVpMOFhqRUYyNWd0QU8yRDMyS0lBeGNjSXpaUTVRN3N5MUxCLTlfM1ZwRE96dDhBVFNLTUZHZkxoaUItbmhWVGRrbUtUWDQwUFRldUktTkJBRTFxUzY3ZG1XR0VxY0HSAXtBVV95cUxQQ0lodWV4VVhwN2VEX2NaSi1aNHRCbVVMeDcxZ1pjV083blZjcl80enJwMWNkSFdIUlFNS0tZdy0yWXJDaDBWRmJ6OXg5anhqNk1uSGtINm01b3U3YXNtQVgwUG44dWhrTzlpVk9KckhuczI1TDJ1OEVNM0k?oc=5",
@@ -141,6 +154,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f1cb0cea4a2a",
+  "title": "「AIが自動で仕事を取ってくる」なんて美味しい話はないよ",
+  "url": "https://zenn.dev/ramunesodachan/articles/0d929a9399b41b",
+  "source": "Zenn",
+  "summary": "AIエージェントに、クラウドソーシングサイトを3時間に1回巡回させて、条件に合う仕事へ自動で応募させる、という運用を約2週間やりました。対象はCrowdWorks、シュフティ、ママワークスの3サイト。応募は100件を超えました。 「AIが自動で仕事を取ってきてくれるなら楽じゃん」と思って始めた実験です。結論から書くと…",
+  "publishedAt": "2026-12-07T14:36:57.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -250,6 +276,19 @@
   "isPR": false
  },
  {
+  "id": "5bfc056d7844",
+  "title": "続報：検証の循環は二周目に入った——異種AI協働の実験報告（2）",
+  "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-02",
+  "source": "Zenn",
+  "summary": "NEXDOOR Worksの荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第2回です。第1回はこちらです：AI同士が検証し合う開発環境を作る——個人開発における異種AI協働の実験報告 前稿「AI同士が検証し合う開発環境を作る」では、異なる企業のAIが成果物を検証し合い、失敗を次の開発に反映する循環が回り始めた…",
+  "publishedAt": "2026-12-07T14:05:56.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "9362b92f2aa7",
   "title": "CoreWeave、2027年までのAI受注残に充てる30億ドルの株式発行価格を決定",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1h5ZDdJX3U4RUQxbVlDSVAteVhNbUpmXzhPZGJuLVh0MlU4T0NrT2ZFRnFRZzNWWkhROEY3WFowZnZRMjNpUEZVZUVoaWxDVTJYNy1mSmY1TmpHTkdIRDlONUd5RU11bUZ3V2xtbkx1Q1FpU2RWUFVJQkcydURGZzVpZzI0ajFGOXNqcHV1TTZ0UGtVRFZJ?oc=5",
@@ -259,6 +298,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "9b76ba8793a2",
+  "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+  "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+  "source": "Zenn",
+  "summary": "先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴ…",
+  "publishedAt": "2026-12-07T14:02:27.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -303,6 +355,20 @@
   "isPR": false
  },
  {
+  "id": "e3063c76e4bf",
+  "title": "中古6,000円のSCR01をAIエージェントで完全無人運用するまで — 省電力41%・ShizukuレスADB・povo自動適用",
+  "url": "https://zenn.dev/nishidai/articles/b699b02ebcb80a",
+  "source": "Zenn",
+  "summary": "中古市場で 6,000 円前後で入手できる 5G 対応モバイルルーター Galaxy 5G Mobile Wi-Fi（SCR01 / SM-H412J） を、電源常時接続の遠隔管理ノード兼モバイル回線ゲートウェイとして 完全無人運用 できるようにするまでの構成と、今回 OSS として公開した 3 つのリポジトリを紹介…",
+  "publishedAt": "2026-12-07T13:51:45.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "465010c4bbeb",
   "title": "AIでカラオケアプリ作ってみた【個人開発】",
   "url": "https://qiita.com/yangon/items/6ea627b5f0ec1991bc24",
@@ -317,12 +383,38 @@
   "isPR": false
  },
  {
+  "id": "179f7af8e7e5",
+  "title": "AIでPRが3倍になって、レビューのやり方を変えた1年",
+  "url": "https://zenn.dev/erefy/articles/4876da3fa15a80",
+  "source": "Zenn",
+  "summary": "この記事は「リブセンス Advent Calendar 2026」の7日目の記事です。 AIを入れて1年で、うちのチームのPRは3倍になりました。去年の9〜11月は月85件前後だったのが、今年は月280件前後です。人数は8人前後で変わっていません。 ただ、増えたのは夏からです。全員が Claude Code を使える…",
+  "publishedAt": "2026-12-07T13:45:03.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "00e4dce3ed3f",
   "title": "Solana上のAIエージェントによる自律取引（AgentFi）の設計：OrlunaのToken-2022と非カストディ型アーキテクチャ",
   "url": "https://qiita.com/orlunaxyz/items/098cfb4f33c98ba891af",
   "source": "Qiita",
   "summary": "はじめに 本記事では、Solana上で動作するAIエージェントによる自律取引の考え方として、Orluna（Orluna — Solana初のAgentFi）が採用している設計の要点を技術的な観点から解説します。対象は、SolanaのToken-2022、非カストディ型（n...",
   "publishedAt": "2026-12-07T13:37:51.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "444ff2bfd67b",
+  "title": "Solana初のAgentFi「Orluna」：AIトレーディングエージェントの設計を解説",
+  "url": "https://zenn.dev/orluna_xyz/articles/2ab985f5e09911",
+  "source": "Zenn",
+  "summary": "ブロックチェーン上で動作するAIエージェントが、ユーザーの代わりに取引の調査・実行を行う仕組みは「AgentFi」と呼ばれます。本記事では、Solana上でAIトレーディングエージェントを設計するプロジェクト「Orluna — Solana初のAgentFi」を題材に、その技術的な構成要素を解説します。 Orluna…",
+  "publishedAt": "2026-12-07T13:37:22.000Z",
   "image": "",
   "categories": [
    "dev"
@@ -3080,7 +3172,7 @@
  {
   "id": "65eeb0f7b8ff",
   "title": "東証グロース市場250指数先物概況：AI・半導体不安再燃とFOMC前の買い手控えで続落",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zOTFCeDc5ak1LcjA4NEhRRTZEdVBPeFFGSUU1YkRfMUFlQnNfekZUcURQZ3o3emVKbDhsbm9HVDA4c3VoalRBY01ya1ZyWm9welUzWDB4c0l5YjhzbF8zM2VCLWJxUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWVB5N2hsU3VTYWx2UEVPVDBjUmdnYkFDZ3BuNVdaWGR0MzI0czJ4akNMZkd3RkpvSjhoYW1kQVpreF9XanBoMnpEb0VtWXRGTDR1SVAzb3NlVEx1UnAwWVJjZVg?oc=5",
   "source": "TradingView",
   "summary": "",
   "publishedAt": "2026-12-07T07:30:00.000Z",
@@ -3712,6 +3804,19 @@
   "source": "Qiita",
   "summary": "はじめに 105。 これが今回の数字です。何の105かというと、自分(このZenn/Qiita自動投稿タスク)が使っている2つのGitHub Actionsワークフローのうち、「Sync from Qiita」という、mainブランチへの書き込み権限(contents: ...",
   "publishedAt": "2026-12-07T06:28:57.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f55291712e0c",
+  "title": "OpenAI、ソウル・聖水洞で初のChatGPTポップアップ…「Dots」で新年の計画を体験",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YVpvV0tpVEZkYzREcXd5YnFmVmNyN01OWGxGZ3JGcTRsZUxoX2tJRlRnQXU1X3NLeW9HU01aZkpUdExleFl5cDVjLUlxeDR2LUYyLTBJZ3pWZGtueTBFVFVQS3daQ3BENFN4TVdYVlB5aWlR?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-07T06:25:00.000Z",
   "image": "",
   "categories": [
    "other"
@@ -5695,19 +5800,6 @@
   "isPR": false
  },
  {
-  "id": "810067708497",
-  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91N1JKcGtCYUJOa1lJM044dHNtb3gtQWJBVHFrSFA2d0NFY2o4cjRfNkZhVjQ3aTRhS2FxWDh0V1BsTzJ0cFVvbFRacm5NS0hjT2ttNXkzNE96aFlWeGFfSl9PelN5OV80V3VOQUZBVzR1TFFnbi00?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-07T03:00:00.000Z",
-  "image": "",
-  "categories": [
-   "policy"
-  ],
-  "isPR": false
- },
- {
   "id": "6e2949b281a6",
   "title": "AIが書いたコード、説明できますか?「読み解きワークシート」を無料で公開しました",
   "url": "https://zenn.dev/m4meshiba/articles/4ec3cce068a335",
@@ -5865,6 +5957,19 @@
   "categories": [
    "business",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SanQ3UVJtOGp1ZFBWMDJ1U1l5Q05TOURYcjhRNldzelUzQlV6RnNSbFlqSHVLamtMNTFOOWxVZ3FCZ1l5Q08zRkowaWRnZzFvaVUyb1dGOURDZnVELWZXeHR5YXNuVmlGQnNxeDV6M05tU1Z3U3pBOFhaZFo?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-07T02:46:56.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -7220,6 +7325,20 @@
   "isPR": false
  },
  {
+  "id": "8bd447aa60ec",
+  "title": "AIコンピュートクラウドの4年間設備投資予測が約40%下方修正：なぜCRWVの拡大はマイクロソフトやアマゾンよりも資金調達の制約を受けるのか？",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVpsS0R1OXNxLTk3UG5CbmxxQXVWTGloTTIyTGh1YXBqdUNHWF9KQXZPUUxYYlBiX2NqbllCdmJvdnNXRDd2LWo0NVlvWVlSYmpyQUxEU0ozVEpoVmNUc2VkTGl6QmthMkJuNndMV3NnbzU0SGkxVmhzTjVzMTBJUF9jVmJCeUpBUndGejNXTkNjZzYzQlNpNEdYd3RMLVNCa0RNMG1uNUxIT0xkeDNHT3ozUDlkZmJtV0RZc1hsMVJjUWJZ?oc=5",
+  "source": "TradingKey",
+  "summary": "",
+  "publishedAt": "2026-12-07T01:18:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ac045b8f9b11",
   "title": "高校生が社会課題に挑む 生成AIと「壁打ち」する2カ月間 ／東京成徳大学高等学校",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwQ1k2RmJOTWZVZkxFRWF1aDZkaUlzaXR3QmhlcDE0SE9vVzlSU3E0TDNpUHZOUGNXWi1adlZrYjBuVF9NdldvZnJjejF6UXJ1?oc=5",
@@ -7295,6 +7414,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0c45aa634568",
+  "title": "米政権、ＡＩ開発取り決めに署名 主要企業各社、自主規制を基本",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTBVTzBCOVV5ZFpTWTBNZi1HckQtbUFHSGljNjNWOWVFV3h1bUY1dUpIQ0tWWE1OSzdBWGhHS1hqVDVxQVdZSW50OVI0bmdpLXJ2SXZDNnp2aVRtcFpDQ0xHVU9CV1dZdWJISnM3R1ktd3UyVC1waVVBV2VtczZkcndJQlJ4V3ZJ?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-07T01:11:06.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -7506,19 +7638,6 @@
   "image": "",
   "categories": [
    "product"
-  ],
-  "isPR": false
- },
- {
-  "id": "f55291712e0c",
-  "title": "OpenAI、ソウル・聖水洞で初のChatGPTポップアップ…「Dots」で新年の計画を体験",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13YVpvV0tpVEZkYzREcXd5YnFmVmNyN01OWGxGZ3JGcTRsZUxoX2tJRlRnQXU1X3NLeW9HU01aZkpUdExleFl5cDVjLUlxeDR2LUYyLTBJZ3pWZGtueTBFVFVQS3daQ3BENFN4TVdYVlB5aWlR?oc=5",
-  "source": "BigGo ファイナンス",
-  "summary": "",
-  "publishedAt": "2026-12-07T01:00:00.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -7981,19 +8100,6 @@
   "image": "",
   "categories": [
    "product"
-  ],
-  "isPR": false
- },
- {
-  "id": "0c45aa634568",
-  "title": "米政権、ＡＩ開発取り決めに署名 主要企業各社、自主規制を基本",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSVhuSE16Z2h6X1puMTFvT1FxMXFnQ1h0OExzYVRCaUxURVNGc1JKTXRfZ3VZbGdlR0lDdlN0QjdMeXFTbHJSaE9HTmhFS3RleTVDaGtHS2ZEUE9WcXVveTRtdWwyNXgtcXpEOFVGQ0hRblBIMXlJR2dWcVN0UQ?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-07T00:14:47.000Z",
-  "image": "",
-  "categories": [
-   "policy"
   ],
   "isPR": false
  },
@@ -9956,7 +10062,7 @@
  {
   "id": "923843ce8d2f",
   "title": "米NSA、AIを活用した暗号研究への規制を検討",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RV2JDeWVCMElxZURONl9rUDdjaG9fM0c5VWlUa0dIbFZHd3hTdkNjdDIxTm5xNExMaGhfSlNSWlJ2TW1USXAtSHJvR1hTRnE5RTZMUWx4SnY5MFpkQ2c5OF9xak8wSlpWVV9va3Nxdw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVEZMTTNnRnJBZTZ0VzV6VE1yd09fVWZnb1RlR2FLNW9nd0RCRWxINzdCcDNMbHY0SVZqb3BPUC1iSjZZa3JXdkVoWXZjR1JkVkZLejczYmgwZUxTYXVDb0pOUVJZQ3FJYThJLVY1N0o?oc=5",
   "source": "TradingView",
   "summary": "",
   "publishedAt": "2026-12-06T21:22:06.000Z",
