@@ -1,5 +1,44 @@
 [
  {
+  "id": "2d4c61b5f3b4",
+  "title": "AIは考える機会を与えられたのか",
+  "url": "https://zenn.dev/hidekimori/articles/7d4cb5b0805615",
+  "source": "Zenn",
+  "summary": "『まとめは自分のためのものだった』に書いた障害の翌朝、同じ外部のサービスの持ち主が、設定を2つ同時に変えました。どちらも丁寧な変更でした。片方は、長く続けてきた特別扱いをやめるもので、作り直した前後の処理が、その特別扱いの理由だった不具合をすでに直していることを確かめたうえでのことでした。細部は正しかったのです。 2…",
+  "publishedAt": "2026-12-07T18:34:40.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "214820520535",
+  "title": "Midjourney・Flux の文字崩れを「他の画素を一切変えず」直す：Crop→編集→Paste-Back と OCR 置換との違い",
+  "url": "https://zenn.dev/edittextimage/articles/445a790fad9348",
+  "source": "Zenn",
+  "summary": "Midjourney、Flux、ChatGPT（GPT Image）、Stable Diffusion などで「構図も光も完璧なのに、看板やロゴの 1 単語だけスペルミスしている」画像はよく出ます。 ここで多くの人がやりがちなのが、画像全体をチャット型 AI に渡して「この文字だけ直して」と指示することです。ところが…",
+  "publishedAt": "2026-12-07T18:32:32.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "41b4b907599a",
+  "title": "Node.js の fs.renameSync が Windows で EPERM になる。宛先を開いている間は置き換えられなかった",
+  "url": "https://zenn.dev/ai_shihan/articles/b6da34ea1743c2",
+  "source": "Zenn",
+  "summary": "手元の Windows では、置き換え先のファイルを誰かが開いている間、fs.renameSync が EPERM で失敗しました。 開いているのが同じ Node のプロセス（fs.openSync）でも同じでした。 対策は、EPERM・EBUSY・EACCES の時だけ、待ち時間を伸ばしながら何回かやり直すことです…",
+  "publishedAt": "2026-12-07T18:21:13.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4debfcf34b0d",
   "title": "マイクロソフト、自然言語でアプリ生成「Copilot Code」プレビュー開始 米加のInsider向け",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZ1FsVUVOR1lLcGY5RXZiUkp5cFp5eWhfRjltTmx2R21nd1pXdHRvX05zZDk3dlMzQ3dfNGhlbG9YWm5iTS1YeW9GN3NrV3gzTmhpd3I3Ujk0NkFJN1JiWXBPN1JMX051VkZlSjlmVTF5Y1dT?oc=5",
@@ -7,6 +46,33 @@
   "summary": "",
   "publishedAt": "2026-12-07T18:16:00.000Z",
   "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d539142b0095",
+  "title": "ブラウザゲームで学ぶClaude Codeと模擬試験の使い分け：CCDV-F・CCAR-F合格への最短ルート",
+  "url": "https://zenn.dev/gavenyang/articles/907f241162de91",
+  "source": "Zenn",
+  "summary": "Claude Code の実践操作と資格試験対策は、ツールを明確に使い分けるのが最短ルートです。ブラウザゲームで設定の感覚を掴み、仕上げにタイマー付き模擬試験で判断スピードを鍛えます。普段の開発で使い慣れていても、CCDV-F や CCAR-F の選択問題で迷うエンジニアは少なくありません。 実務やハンズオンでは、エ…",
+  "publishedAt": "2026-12-07T18:08:33.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "27346f8d1f55",
+  "title": "AIスカウトとは？おすすめツール20選と料金相場・失敗しない選び方",
+  "url": "https://ainow.ai/2026/12/08/278647/",
+  "source": "AINOW",
+  "summary": "AIスカウトとは、ダイレクトリクルーティングで候補者を探し、一人ひとりに合わせたスカウト文を作って送るまでの作業をAIに任せる仕組みです。 「毎日数十通のスカウトを手書きしても返信が来ない」「AIスカウトのサービスが多す... The post AIスカウトとは？おすすめツール20選と料金相場・失敗しない選び方 fi…",
+  "publishedAt": "2026-12-07T18:07:32.000Z",
+  "image": "https://ainow.ai/wp-content/uploads/2026/12/thumbnail-3.jpg",
   "categories": [
    "product"
   ],
@@ -37,6 +103,47 @@
   "categories": [
    "infra",
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a250bfca9158",
+  "title": "Google ColabでComfyUI + MiniMax H3 Flashを起動し、自動シャットダウンでCU節約",
+  "url": "https://zenn.dev/colabtools/articles/7d634cdeb2b68f",
+  "source": "Zenn",
+  "summary": "Google Colab で ComfyUI や動画生成モデル（MiniMax H3 / H3 Flash など）を動かすとき、最もコストがかさむ原因は「生成処理」そのものではなく、キュー終了後にランタイムを切り忘れてGPUを放置してしまうことです。 実際の制作（短編『Swordfall over Qinglan』の…",
+  "publishedAt": "2026-12-07T17:42:29.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3e2d868609a5",
+  "title": "HappyWan 徹底解説＆実践ガイド：単発45秒生成・70点オムニモーダル参照・0.1秒編集とリアルな長所短所",
+  "url": "https://zenn.dev/nathanli200011/articles/7df3c0c10067d8",
+  "source": "Zenn",
+  "summary": "AI動画生成の領域でコードネーム「Black Falcon」として話題になっていた最新モデルが、正式名称 HappyWan として公開されました。Alibaba ATH が従来の HappyHorse 系列と Wan 系列を一本化して投入した次世代の統合型動画生成モデルです。 先に結論を整理すると、HappyWan …",
+  "publishedAt": "2026-12-07T17:42:24.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "818ef08903e6",
+  "title": "単一バイナリの AI カスタマーサポートを VPS にデプロイした話（依存は PostgreSQL / Redis / Qdrant）",
+  "url": "https://zenn.dev/lni_wang/articles/5c1c34dd44a052",
+  "source": "Zenn",
+  "summary": "個人開発で AI カスタマーサポートシステム Supervaxe を作っています。配布形態は単一のバイナリで、自分のサーバーに置いて運用するタイプのソフトウェアです。この記事では、一台の VPS にデプロイして H5 のチャットウィジェットが応答を返すところまでの手順を、実際の構成に沿って解説します。 Docker …",
+  "publishedAt": "2026-12-07T17:38:51.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "infra"
   ],
   "isPR": false
  },
@@ -100,6 +207,19 @@
   "source": "Unite.AI",
   "summary": "",
   "publishedAt": "2026-12-07T16:50:01.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "40aa8fbc5c2d",
+  "title": "なぜ、AI時代こそ歴史を学ぶべきという当たり前のことが頭の悪い人には理解されないのか？",
+  "url": "https://zenn.dev/pdfractal/articles/a265d898d67f52",
+  "source": "Zenn",
+  "summary": "理系の人の中には、歴史は暗記科目にすぎず、必要な知識は調べればよいので、わざわざ覚える意味がないと主張する人がいます。AIの登場によって、このような主張はますます説得力を持つように見えるかもしれません。しかし、AI時代における人間とAIの役割分担を考えれば、むしろ歴史こそ、人間が覚えるべき価値が最も高い学問の一つです…",
+  "publishedAt": "2026-12-07T16:47:00.000Z",
   "image": "",
   "categories": [
    "other"
@@ -223,6 +343,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b15132d04f06",
+  "title": "LoRA 学習がしたかっただけなのに、気づいたらツールを作っていた話",
+  "url": "https://zenn.dev/ml/articles/b50fdf1440b563",
+  "source": "Zenn",
+  "summary": "画像生成で遊んでいると、「このキャラの LoRA があればなあ」とか「この絵柄、自分でも出せたらなあ」と思うことがよくあります。LoRA 学習自体にはずっと興味があって、何度か手を出してはみたんですが、正直なところ毎回どこかで挫折していました。 まず、始めるまでが大変なんですよね。環境を作って、スクリプトを用意して、…",
+  "publishedAt": "2026-12-07T16:15:52.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -639,6 +772,19 @@
   "isPR": false
  },
  {
+  "id": "66ad62c1632f",
+  "title": "RTX 4090のローカルLLMはクラウドAIエージェントの代わりになるか？ Qwen4 × Hermes Agentで実用タスクを検証",
+  "url": "https://zenn.dev/handy_inc/articles/775a3903065ae1",
+  "source": "Zenn",
+  "summary": "この記事は Handy Developers Advent Calendar 2026 の8日目の記事です。 RTX 4090でQwen4-35B-A3Bを動かすHermes Agentに、私が私生活の調べものに使っているクラウドAIエージェントのMuseと同じ調査タスクを渡しました。結果は次のとおりです。 両者とも…",
+  "publishedAt": "2026-12-07T15:00:07.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "068cfe408416",
   "title": "PKBにおけるセキュリティの論点",
   "url": "https://zenn.dev/mkj/articles/pkb-security-issues_20261128",
@@ -680,7 +826,7 @@
  {
   "id": "98574af53171",
   "title": "AIエージェントの実行権限が狙われる、新たなリスクに企業はどう対応すべきか",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGZQdV94Vi1QQlZGUDYtT1dOVjlYblJIdndwZVVBVmJjczVTMjFpWVhmV0dGc21MbGIxTEE4ZkQ0YVVQa3ZLUnBPMmZFa1dEU0FoUUtiWnhUb1hhQV8wT0plcmh1TG9oYjFXZUZ2bHA5Sm9VMFNpeVZfWmxqcnF4S29UTHQ4VFhUU1dCWjdhNA?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBubU5aZGk0NnVVMEVCdzVMaEJfR2w1ODZTZFNndkdNdGpET3kyTGVXOUNOUndrSDBsVFNuMkNDVjRwUnFFZ0RrdE82WlR4RnhnR3lJUVNvSG51ekhQSk9teTE1aThwZw?oc=5",
   "source": "日経クロステック Active",
   "summary": "",
   "publishedAt": "2026-12-07T15:00:00.000Z",

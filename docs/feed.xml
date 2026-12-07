@@ -5,14 +5,49 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-07T18:30:29.716Z</updated>
+  <updated>2026-12-07T19:00:27.263Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>AIは考える機会を与えられたのか</title>
+    <link href="https://zenn.dev/hidekimori/articles/7d4cb5b0805615"/>
+    <id>https://aimatome.gamelab.website/#2d4c61b5f3b4</id>
+    <updated>2026-12-07T18:34:40.000Z</updated>
+    <summary>Zenn ／ 『まとめは自分のためのものだった』に書いた障害の翌朝、同じ外部のサービスの持ち主が、設定を2つ同時に変えました。どちらも丁寧な変更でした。片方は、長く続けてきた特別扱いをやめるもので、作り直した前後の処理が、その特別扱いの理由だった不具合をすでに直していることを確かめたうえでのことでした。細部は正しかったのです。 2…</summary>
+  </entry>
+  <entry>
+    <title>Midjourney・Flux の文字崩れを「他の画素を一切変えず」直す：Crop→編集→Paste-Back と OCR 置換との違い</title>
+    <link href="https://zenn.dev/edittextimage/articles/445a790fad9348"/>
+    <id>https://aimatome.gamelab.website/#214820520535</id>
+    <updated>2026-12-07T18:32:32.000Z</updated>
+    <summary>Zenn ／ Midjourney、Flux、ChatGPT（GPT Image）、Stable Diffusion などで「構図も光も完璧なのに、看板やロゴの 1 単語だけスペルミスしている」画像はよく出ます。 ここで多くの人がやりがちなのが、画像全体をチャット型 AI に渡して「この文字だけ直して」と指示することです。ところが…</summary>
+  </entry>
+  <entry>
+    <title>Node.js の fs.renameSync が Windows で EPERM になる。宛先を開いている間は置き換えられなかった</title>
+    <link href="https://zenn.dev/ai_shihan/articles/b6da34ea1743c2"/>
+    <id>https://aimatome.gamelab.website/#41b4b907599a</id>
+    <updated>2026-12-07T18:21:13.000Z</updated>
+    <summary>Zenn ／ 手元の Windows では、置き換え先のファイルを誰かが開いている間、fs.renameSync が EPERM で失敗しました。 開いているのが同じ Node のプロセス（fs.openSync）でも同じでした。 対策は、EPERM・EBUSY・EACCES の時だけ、待ち時間を伸ばしながら何回かやり直すことです…</summary>
+  </entry>
   <entry>
     <title>マイクロソフト、自然言語でアプリ生成「Copilot Code」プレビュー開始 米加のInsider向け</title>
     <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZ1FsVUVOR1lLcGY5RXZiUkp5cFp5eWhfRjltTmx2R21nd1pXdHRvX05zZDk3dlMzQ3dfNGhlbG9YWm5iTS1YeW9GN3NrV3gzTmhpd3I3Ujk0NkFJN1JiWXBPN1JMX051VkZlSjlmVTF5Y1dT?oc=5"/>
     <id>https://aimatome.gamelab.website/#4debfcf34b0d</id>
     <updated>2026-12-07T18:16:00.000Z</updated>
     <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
+    <title>ブラウザゲームで学ぶClaude Codeと模擬試験の使い分け：CCDV-F・CCAR-F合格への最短ルート</title>
+    <link href="https://zenn.dev/gavenyang/articles/907f241162de91"/>
+    <id>https://aimatome.gamelab.website/#d539142b0095</id>
+    <updated>2026-12-07T18:08:33.000Z</updated>
+    <summary>Zenn ／ Claude Code の実践操作と資格試験対策は、ツールを明確に使い分けるのが最短ルートです。ブラウザゲームで設定の感覚を掴み、仕上げにタイマー付き模擬試験で判断スピードを鍛えます。普段の開発で使い慣れていても、CCDV-F や CCAR-F の選択問題で迷うエンジニアは少なくありません。 実務やハンズオンでは、エ…</summary>
+  </entry>
+  <entry>
+    <title>AIスカウトとは？おすすめツール20選と料金相場・失敗しない選び方</title>
+    <link href="https://ainow.ai/2026/12/08/278647/"/>
+    <id>https://aimatome.gamelab.website/#27346f8d1f55</id>
+    <updated>2026-12-07T18:07:32.000Z</updated>
+    <summary>AINOW ／ AIスカウトとは、ダイレクトリクルーティングで候補者を探し、一人ひとりに合わせたスカウト文を作って送るまでの作業をAIに任せる仕組みです。 「毎日数十通のスカウトを手書きしても返信が来ない」「AIスカウトのサービスが多す... The post AIスカウトとは？おすすめツール20選と料金相場・失敗しない選び方 fi…</summary>
   </entry>
   <entry>
     <title>適性検査AIおすすめ7選！導入メリットと選び方・生成AI不正への対策も解説</title>
@@ -27,6 +62,27 @@
     <id>https://aimatome.gamelab.website/#72942d56f4ac</id>
     <updated>2026-12-07T17:47:16.000Z</updated>
     <summary>Qiita ／ はじめに 少し前に、GASターボ・エンジンを一日で形にした記録を書きました。 その直後、自作の MCP サーバー（shu-gas-manager）自身の改修速度も一気に引き上げようと、手元の道具を徹底的に磨き上げました。GitHub への検査＋push（gas(&#39;publ...</summary>
+  </entry>
+  <entry>
+    <title>Google ColabでComfyUI + MiniMax H3 Flashを起動し、自動シャットダウンでCU節約</title>
+    <link href="https://zenn.dev/colabtools/articles/7d634cdeb2b68f"/>
+    <id>https://aimatome.gamelab.website/#a250bfca9158</id>
+    <updated>2026-12-07T17:42:29.000Z</updated>
+    <summary>Zenn ／ Google Colab で ComfyUI や動画生成モデル（MiniMax H3 / H3 Flash など）を動かすとき、最もコストがかさむ原因は「生成処理」そのものではなく、キュー終了後にランタイムを切り忘れてGPUを放置してしまうことです。 実際の制作（短編『Swordfall over Qinglan』の…</summary>
+  </entry>
+  <entry>
+    <title>HappyWan 徹底解説＆実践ガイド：単発45秒生成・70点オムニモーダル参照・0.1秒編集とリアルな長所短所</title>
+    <link href="https://zenn.dev/nathanli200011/articles/7df3c0c10067d8"/>
+    <id>https://aimatome.gamelab.website/#3e2d868609a5</id>
+    <updated>2026-12-07T17:42:24.000Z</updated>
+    <summary>Zenn ／ AI動画生成の領域でコードネーム「Black Falcon」として話題になっていた最新モデルが、正式名称 HappyWan として公開されました。Alibaba ATH が従来の HappyHorse 系列と Wan 系列を一本化して投入した次世代の統合型動画生成モデルです。 先に結論を整理すると、HappyWan …</summary>
+  </entry>
+  <entry>
+    <title>単一バイナリの AI カスタマーサポートを VPS にデプロイした話（依存は PostgreSQL / Redis / Qdrant）</title>
+    <link href="https://zenn.dev/lni_wang/articles/5c1c34dd44a052"/>
+    <id>https://aimatome.gamelab.website/#818ef08903e6</id>
+    <updated>2026-12-07T17:38:51.000Z</updated>
+    <summary>Zenn ／ 個人開発で AI カスタマーサポートシステム Supervaxe を作っています。配布形態は単一のバイナリで、自分のサーバーに置いて運用するタイプのソフトウェアです。この記事では、一台の VPS にデプロイして H5 のチャットウィジェットが応答を返すところまでの手順を、実際の構成に沿って解説します。 Docker …</summary>
   </entry>
   <entry>
     <title>ＪＰモルガン、ＡＩエージェントによるカード決済導入に向け協議＝米国株個別(株探ニュース)</title>
@@ -50,18 +106,18 @@
     <summary>Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</summary>
   </entry>
   <entry>
-    <title>ロームが超小型蓄電部品、AIサーバーの光通信向け 高温でも性能安定</title>
-    <link href="https://news.google.com/rss/articles/CBMibEFVX3lxTE84QnpjTGxyTURDT3RrUlE4TjlNWnl3Q1lGU3JYeU5KSWtTTjI4YXJpWVh3WWdhb3B4ZEYxcnVEUU9qNFMxRUV4VEhkX2F2blNUN3FGazFPbFBXTVI5cU5MbGk2aTZJSFZqeEI5aA?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c7f53257a973</id>
-    <updated>2026-12-07T17:00:00.000Z</updated>
-    <summary>日本経済新聞</summary>
-  </entry>
-  <entry>
     <title>LexisNexis Risk Solutions、保険会社向けにAIエージェント検知機能を追加</title>
     <link href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1ZOVk9qaXJGV0d2cXpRU3FVY2ZyR1VCTjZhWDJjWmJpLUZGbkc3dGIyQkNrSmtmd2FCUTNfeUZscUVUeTA4dTJoSzJEcmhOYWRuXzdIY3lPT3pMNzZ5cm94ejNaUUZDMklQTGx1aWhJZTJkb0JGY3ZaSURZaF9ldzhfSG80RkdBdkhLRGZmVTM?oc=5"/>
     <id>https://aimatome.gamelab.website/#1b6962777d9a</id>
     <updated>2026-12-07T16:50:01.000Z</updated>
     <summary>Unite.AI</summary>
+  </entry>
+  <entry>
+    <title>なぜ、AI時代こそ歴史を学ぶべきという当たり前のことが頭の悪い人には理解されないのか？</title>
+    <link href="https://zenn.dev/pdfractal/articles/a265d898d67f52"/>
+    <id>https://aimatome.gamelab.website/#40aa8fbc5c2d</id>
+    <updated>2026-12-07T16:47:00.000Z</updated>
+    <summary>Zenn ／ 理系の人の中には、歴史は暗記科目にすぎず、必要な知識は調べればよいので、わざわざ覚える意味がないと主張する人がいます。AIの登場によって、このような主張はますます説得力を持つように見えるかもしれません。しかし、AI時代における人間とAIの役割分担を考えれば、むしろ歴史こそ、人間が覚えるべき価値が最も高い学問の一つです…</summary>
   </entry>
   <entry>
     <title>VAI-1.3 AIモデル「メイク・イン・ベトナム」は、デジタル技術製品の生産性と品質を向上させます。</title>
@@ -125,6 +181,13 @@
     <id>https://aimatome.gamelab.website/#371c5be286c5</id>
     <updated>2026-12-07T16:16:24.000Z</updated>
     <summary>AERA DIGITAL</summary>
+  </entry>
+  <entry>
+    <title>LoRA 学習がしたかっただけなのに、気づいたらツールを作っていた話</title>
+    <link href="https://zenn.dev/ml/articles/b50fdf1440b563"/>
+    <id>https://aimatome.gamelab.website/#b15132d04f06</id>
+    <updated>2026-12-07T16:15:52.000Z</updated>
+    <summary>Zenn ／ 画像生成で遊んでいると、「このキャラの LoRA があればなあ」とか「この絵柄、自分でも出せたらなあ」と思うことがよくあります。LoRA 学習自体にはずっと興味があって、何度か手を出してはみたんですが、正直なところ毎回どこかで挫折していました。 まず、始めるまでが大変なんですよね。環境を作って、スクリプトを用意して、…</summary>
   </entry>
   <entry>
     <title>Inanimateのダニエル・フォッグ氏、AIエージェントは顔ではなく棚に置くべきだと主張</title>
@@ -293,68 +356,5 @@
     <id>https://aimatome.gamelab.website/#ee544c4f4806</id>
     <updated>2026-12-07T15:05:36.000Z</updated>
     <summary>Zenn ／ こんにちは、葉っぱの葉(Yoh)です。 Salesforce Advent Calendar 2026 8日目です。初アドベンドカレンダーへの投稿です。 突然ですが、Agentforce Coworkerの立ち位置って、結構微妙じゃないですか？ SalesforceはHeadless化を進め、Salesforceの画…</summary>
-  </entry>
-  <entry>
-    <title>「トークン配布」から「OpenAI配布」へ：Ondo Perps Season 1、暗号資産報酬の慣例を破る</title>
-    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9sbDg3eGJMSGc4WUFlbmxjbWF3SWlRRHdTTjVvMzNwTGQ0dWZwdzd1TWd2bnRjQ0l0bF9LUDI2TkJHV2M5NDNWQjVhWFptcEVURFF3bjZYXzRxS29Jd3hzT0NEM3lJSHdFQXRXNVNNR3V6cnpiaGRZYy1KOHozT00?oc=5"/>
-    <id>https://aimatome.gamelab.website/#37945d7227aa</id>
-    <updated>2026-12-07T15:05:17.000Z</updated>
-    <summary>PANews</summary>
-  </entry>
-  <entry>
-    <title>AIのモデルに頼らない手順書の設計：機械判定できる確認項目と作業の停止条件</title>
-    <link href="https://zenn.dev/genda_jp/articles/1bb15ae90b32aa"/>
-    <id>https://aimatome.gamelab.website/#8a8182487427</id>
-    <updated>2026-12-07T15:01:05.000Z</updated>
-    <summary>Zenn ／ AIに渡す手順書に「適切に調べる」「必要に応じて確認する」と書いていないでしょうか。賢いモデルなら意図をくみ取って動いてくれますが、モデルを替えたり同じモデルでも会話が変わったりすると、「適切に」の受け取り方が変わります。昨日はうまくいった手順が、今日は違う動きをすることもあります。 私はAIに渡す手順を、モデルの賢…</summary>
-  </entry>
-  <entry>
-    <title>PKBにおけるセキュリティの論点</title>
-    <link href="https://zenn.dev/mkj/articles/pkb-security-issues_20261128"/>
-    <id>https://aimatome.gamelab.website/#068cfe408416</id>
-    <updated>2026-12-07T15:00:05.000Z</updated>
-    <summary>Zenn ／ こんにちは，松尾研究所の尾崎です．25卒でデータサイエンティストをやっています． 以前，Claudian Orchestraという記事で，ObsidianのVaultを人間とAIの共有メモリにして，複数のエージェントで運用するPKB（Personal Knowledge Base）を紹介しました． PKBを使い始める…</summary>
-  </entry>
-  <entry>
-    <title>失敗もムダじゃない！ 「やらないほうがいいこと」まで学ぶ接客ロボット</title>
-    <link href="https://zenn.dev/yamasy1549/articles/1c4444400cd75f"/>
-    <id>https://aimatome.gamelab.website/#a51f8462b2d2</id>
-    <updated>2026-12-07T15:00:05.000Z</updated>
-    <summary>Zenn ／ この記事は CyberAgent AI Lab Advent Calendar 2026 の8日目の記事です。 こんにちは！ 今年の4月にサイバーエージェント AI Lab に入った山下です。ロボットや対話AIが、人間とどんなコミュニケーションをとるかを研究しています。 6日目の記事では岡藤さんが、接客データ (Es…</summary>
-  </entry>
-  <entry>
-    <title>DESIGN.mdを渡すだけでAIコーディングエージェントのUI生成はどう変わるか試した</title>
-    <link href="https://zenn.dev/matsushima_a/articles/day-069-design-md-login-before-after"/>
-    <id>https://aimatome.gamelab.website/#42c6e06f0c8b</id>
-    <updated>2026-12-07T15:00:02.000Z</updated>
-    <summary>Zenn ／ VoltAgent/awesome-design-md(MITライセンス)は、134のブランドのWebサイトを解析し、配色・タイポグラフィ・コンポーネントの骨格を1ファイルのDESIGN.mdにまとめたコレクションである。 READMEにはこう書かれている。 DESIGN.md is a plain-text des…</summary>
-  </entry>
-  <entry>
-    <title>AIエージェントの実行権限が狙われる、新たなリスクに企業はどう対応すべきか</title>
-    <link href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGZQdV94Vi1QQlZGUDYtT1dOVjlYblJIdndwZVVBVmJjczVTMjFpWVhmV0dGc21MbGIxTEE4ZkQ0YVVQa3ZLUnBPMmZFa1dEU0FoUUtiWnhUb1hhQV8wT0plcmh1TG9oYjFXZUZ2bHA5Sm9VMFNpeVZfWmxqcnF4S29UTHQ4VFhUU1dCWjdhNA?oc=5"/>
-    <id>https://aimatome.gamelab.website/#98574af53171</id>
-    <updated>2026-12-07T15:00:00.000Z</updated>
-    <summary>日経クロステック Active</summary>
-  </entry>
-  <entry>
-    <title>グーグルのスンダー・ピチャイCEO、Gemini 4以降「AI Ultra」の有料会員が2倍超と発表 利用者からは上限縮小の声</title>
-    <link href="https://news.google.com/rss/articles/CBMiuAJBVV95cUxNSldVWUVkZ0MzQklIMEhCUjB6Vno2SVFOWUstek5kcTJCLU5HUDJ0SUpjb0N6NWJBaGt3M2Vpb01NMDZobW5GTE4xSi00XzBXRVpVV2FYNzZjVkdBVE5XY3FJdDIxcFZsTi1nakJGNmVFeHNfUVdUUVJBTEV2aWhDNDM4VFgtTmFMZ3JPbHRqNzByekg0QXFyOFFsNjdyS3VCLVdXSnJHYzRRRTFRblVlYlBVeXFFMWMxMnlmWW9VMk9ndmNGSFA4NzJmNUpoMFBwdlJjSEwwV2JqUU5QS2h4Sklkb0owTzQzVnd0ZVVmbUU4MFFtaHNZZG9GU0dPYUh1NXdoMlpKVDdyS3R5SkpUcTFFSS16V29BdWhpbzVCRzE2MUhnNjFZMi1JZ25ScE5QYkcxcERFNFM?oc=5"/>
-    <id>https://aimatome.gamelab.website/#e849975f9853</id>
-    <updated>2026-12-07T15:00:00.000Z</updated>
-    <summary>Martin Cid Magazine</summary>
-  </entry>
-  <entry>
-    <title>Kora Security、企業向け防御AIの導入に向けて2,000万ドルを調達</title>
-    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE03eF9Ha0RlVWFIS1B6NDg5aEhMMnRkQi1fVl9XS0RKbklHSEVrYml3U2VDTkNmZDNmTGVscmNwX0VCUFlrN0FQUzEtWnc4RHRtb3ZjRzR5YUxKLWxsR0R5LVV0ZUtQdnFRd2V6X2NVWVUya21XLUE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c2d0d13a659a</id>
-    <updated>2026-12-07T15:00:00.000Z</updated>
-    <summary>Unite.AI</summary>
-  </entry>
-  <entry>
-    <title>OpenAIアルトマン氏、AI暗号研究の米政府監督を支持、大手3社は研究一部中断</title>
-    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4VHVxNzZldEpNdVdvQk5rejJCSUM0ZmdtcExpWDg2MllRQzZDaDd3WUdNQXpZQjVyaG5hZkNTdzJGQ013cWQzbW5waHM1OTZJWHRJ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#529110057225</id>
-    <updated>2026-12-07T14:55:00.000Z</updated>
-    <summary>ビジネス+IT</summary>
   </entry>
 </feed>

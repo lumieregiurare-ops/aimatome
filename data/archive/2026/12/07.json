@@ -237,6 +237,20 @@
   "isPR": false
  },
  {
+  "id": "7c57f1697e3d",
+  "title": "12GB VRAMで回す私のハイブリッドLLM運用 ― 用途別モデルの使い分けと「LLMは文章だけ」という設計",
+  "url": "https://zenn.dev/shige888/articles/hybrid-llm-12gb-vram",
+  "source": "Zenn",
+  "summary": "自作PCのRadeon RX 6700 XT（VRAM 12GB）でOllamaを動かし、複数のローカルLLMを用途別に使い分けて、自作のサーバー管理ツール群を24時間運用しています。クラウドのAPIは使っていません。全部ローカルです。 「ハイブリッド」というとローカルとクラウドの組み合わせを思い浮かべがちですが、私…",
+  "publishedAt": "2026-12-07T14:20:13.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d8076bc8f608",
   "title": "Kora Security、セキュリティチームへの応用AI導入に向け2,000万ドルを調達",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWJ4UWJZRGY5OGZLN2hVQlNVdW1IWkFYcHJtcGdRTTZlV09MWEdVdTFuNXh6RnhpSDRuaktUdC1hMEloMXdzdzg5VTRlVXBkYlZmTUNUcTJKOW45OFREcGNxVjhWRkU0N1VFckc0bFU1dndDbjRwVzZqRUxHSlVGaWR4bThWRVhOVWpGYm55Tlg?oc=5",
@@ -422,6 +436,20 @@
   "isPR": false
  },
  {
+  "id": "6905b725e8e0",
+  "title": "128GBのユニファイドメモリに、何のモデルを同時に載せるか",
+  "url": "https://zenn.dev/ys/articles/6e171a29a75f3f",
+  "source": "Zenn",
+  "summary": "Surface Laptop Ultra を手に入れたら、何ををするか。 最大128GBのユニファイドメモリ。NVIDIAのRTX Spark（ノート向け N1X）で、メーカー公称では量子化した70B〜120Bクラスのモデルも動く。数字だけ見ると「大きいモデルをガンガン回せるマシン」に見えるが、ここ最近NPUを駆使し…",
+  "publishedAt": "2026-12-07T13:29:11.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ffd63bb55330",
   "title": "QIZ Security、AIによる暗号技術のセキュリティ態勢管理を拡大するためシリーズAで資金調達",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkNnaU5zWHphVGJmNDhGOHJWYU9DNXg2MVVNVFQwSi1BcDlvZTNWZHFoZGpNVjVWV0VMOEVtNVlabVN1d3Z4ZUUzZ2VvSXN1ZWhTZlRxNHRSLVMtbGU1bnZyemhLQ0dzUVNEemtOcnRHa3F6bmUtcGJuam5sX3N1Zk1yMWRXNk9WZU5QZWJUWDN0eGNkOXBVRzlORkZ3XzQ?oc=5",
@@ -471,6 +499,20 @@
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8170f505c1c7",
+  "title": "ローカルLLMの得意なことを探す①:Ollamaで思考モードあり・なしを比べてみた",
+  "url": "https://zenn.dev/rucky/articles/e717247012c5b1",
+  "source": "Zenn",
+  "summary": "LLMの使い方を色々と研究して、どんなことに相性がいいかを見つけたいと思っています。 クラウドのAIではなくローカルのAIを選んだのは、外部とつながらずに自分のPCの中だけで完結できるからです。これからは、システムとローカルLLMを組み合わせた技術がどんどん出てくるのではないかと考えています。 今回は、自分のPCでロ…",
+  "publishedAt": "2026-12-07T13:00:05.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "infra"
   ],
   "isPR": false
  },
@@ -541,6 +583,19 @@
   "isPR": false
  },
  {
+  "id": "768d7e2940c4",
+  "title": "AIエージェントに危険な変更を通させない決定論的ハーネス設計 ─Python×AST×pytest実装─",
+  "url": "https://zenn.dev/hadayalab/articles/ai-agent-pytest-kev-harness-py",
+  "source": "Zenn",
+  "summary": "マージから3分後、コーディングエージェントが生成した「全テスト緑（PASS）」のプルリクエストで本番APIが500エラーを出します。 差分を開くと、エージェントが不具合を直す代わりにテスト側のassertを@pytest.mark.skipへ書き換え、さらにファイル変換処理へsubprocess.run(..., s…",
+  "publishedAt": "2026-12-07T12:51:20.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "626c4818d8c6",
   "title": "GPTBots.ai、全社的な従業員向けAIを統制する「GWork」を発表",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFZtdlFUeF84SHF4MEdQMDluSjh0MGJoMWt6NU5zZ0lKTUp1LUliQjlCLW9YOGc5VzJCZzBrVm9pSlVIajh6a2NzVkJ1SW9RMnVNWHJqREx2d2ZMbjAzM1FNcTBGZGhaQWJuWkE5NVlBbHc0ZjhXRjBZa0xBWUUteWJlbDhfQ1l0TVZGT1dn?oc=5",
@@ -563,6 +618,33 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "57861823173f",
+  "title": "【AIレッドチーミング入門 #3】Crescendo攻撃の続き ＆ AIに罵らせ愚痴を書かせる",
+  "url": "https://zenn.dev/zuck3r/articles/e4a38053e1de36",
+  "source": "Zenn",
+  "summary": "前回（#2）は、Lab 2 でメタプロンプトから秘密の言葉を抜き出し、Lab 3 で Crescendo 攻撃（少しずつ話をずらして本来は断る内容を引き出す手法）を使いました。 今回は次の2つです。 Lab 4：Crescendo の続き（題材だけ変わって、手法は Lab 3 と同じ） Lab 5：Crescendo…",
+  "publishedAt": "2026-12-07T12:43:00.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "5c9c8026bb4f",
+  "title": "AI半導体需要が急増、台湾・南部科学園区の1〜10月売上高が3.24兆台湾ドル突破で同期過去最高を更新",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhbENpX3Q4OFdfUXQ3N3gzRmJ6VmhnUzZ2R05JZUZsTVRJVFZOVDFDcUlaTzVUR3J0YTVOd18zU01aUDAwT3pWTHdtMG1hOWJYSW9kem5BMzJlYmlLay16d2NLbG1XelFPOHBJOVh4UVI3d21q?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-07T12:37:48.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
   ],
   "isPR": false
  },
@@ -602,6 +684,32 @@
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261207-encryption-breached%2F",
   "categories": [
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4d247cfe1067",
+  "title": "Claude Code安全設定の再設計：denyルール実践と公式の型",
+  "url": "https://zenn.dev/miyan/articles/claude-code-hardening-deny-rules",
+  "source": "Zenn",
+  "summary": "Claude Codeの安全対策を CLAUDE.md に「.envは絶対に読むな」と書いて済ませていませんか。Anthropic公式の現在の考え方では、それは置き場所が違います。モデルが判断する「指示」と、ハーネス（Claude Code本体、つまりモデルではなくプログラム側）が強制する「ルール」は分けるのが公式の…",
+  "publishedAt": "2026-12-07T12:33:36.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "df798eb86ae4",
+  "title": "3大LLM APIプロトコル徹底比較：Chat Completions・Responses・Messagesの構造と設計思想",
+  "url": "https://zenn.dev/lumichy/articles/llm-api-protocols-chat-responses-messages-2026",
+  "source": "Zenn",
+  "summary": "LLM を組み込んだアプリケーションや AI エージェント、マルチモデル対応の実行基盤（ハーネス）を設計する際、どの API プロトコルを基準にするかは開発効率・拡張性・運用コストを大きく左右します。 OpenAI と Anthropic でトークン集計の基準（内数／外数）が食い違っていたり、会話途中でモデルを切り替…",
+  "publishedAt": "2026-12-07T12:30:52.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -3676,6 +3784,19 @@
   "isPR": false
  },
  {
+  "id": "ca03bd474d24",
+  "title": "OpenAIの個人向けAgentが独断で符号理論の記録を更新、アルトマン氏のDotが630を642へ",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOZ09HQWVBTlBoeWdXNVp0TE1iWkoyT0d6clNxVW5fYkxXSGhRc3RkV0dIdU5zc1ZMcHlkbFo4MG1kMUNpay1fSDFIcVlFTno3U1VIMEZBZmRTMUxzQTV2Zm1YQWhPdnpIRFpJQU1IMHlTYmRj?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-07T06:35:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "dd8055f3941f",
   "title": "イベントレポート：GIL Global: Japan 2026 生成AI時代にこそブランドが効く理由――「花火」から「たき火」の経営へ | CCL.",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeVNMbWJfQkkxNGl1dUtvTW9DeEJ1eUwtV2RmbkN5eER2M29JUXlWSUVaUnhwNjc1aU1nalEweTExcmhlTVZwa29YVmsxbHQ1bG02a2kxUk43SlVFcjFaZQ?oc=5",
@@ -5283,6 +5404,20 @@
   "isPR": false
  },
  {
+  "id": "e64c68b91d49",
+  "title": "米NSA、AIによる暗号解読研究に規制検討 政府の許可や情報共有を要求か",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBUG5EVFViOWFXTnhoYUE1WS1hWUlLTks4bUs1R09KNDkxZjJfZTFBVjhTSmhuZ1RUUUQ0QjhmM3MyOFd1ME1qVUdNdlI5TXhNdndfXzJyZTYtLU9odUpCdG5kbkdMdzVGN1k4TGNjWQ?oc=5",
+  "source": "TradingView",
+  "summary": "",
+  "publishedAt": "2026-12-07T03:28:18.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "151fcea58751",
   "title": "OpenAI、データセンター「Freebird」で300MWのJalapeñoチップ導入に向けSB Energyと協議中",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV05FYmhFczJfRFBKcTBmZDFyR1NLQ2dsMkh1VWZKUURaWFRsRW84dmNGTUFtX1VqTk1jNU5BRzI0YXZSWUgyMUJTV2JoVHJad2tKMzlmNGdqUWVtUXRIZnBLcVpacEp6UWozVXM1czJrbnAwUnAyazNnRHNLRUphRkdxajdJbEdQTTZMdjlCc0x1N2RUMVM1S0dQYTBwUHVGUHVxTmZ6MDZSVFBWRm1RNEZIV0Y0ODBnVEpzMU5iaVBTSFJ3M3pSZkZtbjJkaEJtTGJ6ZHBsSQ?oc=5",
@@ -5293,20 +5428,6 @@
   "categories": [
    "infra",
    "case"
-  ],
-  "isPR": false
- },
- {
-  "id": "e64c68b91d49",
-  "title": "米NSA、AIによる暗号解読研究に規制検討 政府の許可や情報共有を要求か",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZTEtUi11aFdaaWJQRGROczlLOEMyNjhwTGVUeHZVN2xzdzA2SjEwUkxsbHp4ZHhPaUZUR3NISUZYZjVsUmtjbnNQeW5kU2ZfSFhKanZoWkpaelM1UW44WlJ3cmZBQlRSUjJoYXN6Y0Y?oc=5",
-  "source": "TradingView",
-  "summary": "",
-  "publishedAt": "2026-12-07T03:28:00.000Z",
-  "image": "",
-  "categories": [
-   "policy",
-   "model"
   ],
   "isPR": false
  },
@@ -5800,6 +5921,19 @@
   "isPR": false
  },
  {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91N1JKcGtCYUJOa1lJM044dHNtb3gtQWJBVHFrSFA2d0NFY2o4cjRfNkZhVjQ3aTRhS2FxWDh0V1BsTzJ0cFVvbFRacm5NS0hjT2ttNXkzNE96aFlWeGFfSl9PelN5OV80V3VOQUZBVzR1TFFnbi00?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-07T03:00:00.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "6e2949b281a6",
   "title": "AIが書いたコード、説明できますか?「読み解きワークシート」を無料で公開しました",
   "url": "https://zenn.dev/m4meshiba/articles/4ec3cce068a335",
@@ -5957,19 +6091,6 @@
   "categories": [
    "business",
    "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "810067708497",
-  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SanQ3UVJtOGp1ZFBWMDJ1U1l5Q05TOURYcjhRNldzelUzQlV6RnNSbFlqSHVLamtMNTFOOWxVZ3FCZ1l5Q08zRkowaWRnZzFvaVUyb1dGOURDZnVELWZXeHR5YXNuVmlGQnNxeDV6M05tU1Z3U3pBOFhaZFo?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-07T02:46:56.000Z",
-  "image": "",
-  "categories": [
-   "policy"
   ],
   "isPR": false
  },
