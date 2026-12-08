@@ -26,6 +26,19 @@
   "isPR": false
  },
  {
+  "id": "c0e5e7f87c4f",
+  "title": "ＡＩエージェントで、共通規格の対応拡大 米４社協力｜四国新聞WEB朝刊",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvTVFPZklCZ3VUNmN4UWlNN1VqWGxiT0FNZzhvbEdZQTZvME85emotb0lucEM2QXRRVm1EdWtrVFBWTnJTVjRvNThhT3pKTU1PSHMtS0E3NEoyMk05dHVQT2t6SG5nOFl6am10N0Z5amVMSFRLY0Q1Ymo0UW7SAXxBVV95cUxQb01RT2ZJQmd1VDZjeFFpTTdValhsYk9BTWc4b2xHWUE2bzBPOXpqLW9JbnBDNkF0UVZtRHVra1RQVk5yU1Y0bzU4YU96Sk1NT0hzLUtBNzRKMjJNOXR1UE9rekhuZzhZemptdDdGeWplTEhUS2NENWJqNFFu?oc=5",
+  "source": "四国新聞",
+  "summary": "",
+  "publishedAt": "2026-12-08T14:56:25.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "f333fc3173c8",
   "title": "AI に面白い動画を作らせてみよう",
   "url": "https://qiita.com/shogo0x2e/items/846e0a7909be8b7819ff",
@@ -80,6 +93,20 @@
   "isPR": false
  },
  {
+  "id": "82112a642483",
+  "title": "【後編】プログラミング素人がAIと口喧嘩をやめてアプリを作れた話 〜破綻を防ぐ「2回ルール」と自動環境構築〜",
+  "url": "https://zenn.dev/kom14150/articles/329733bd5296b0",
+  "source": "Zenn",
+  "summary": "前編では、プログラミング素人の私が「AIと口喧嘩する開発」を卒業するためにたどり着いた、最初は1行もコードを書かせず、対話しながら仕様書を作るアプローチと7つの呪文をご紹介しました。 ただ、前編の最後でも正直にお伝えしたとおり、立派な仕様書を作るだけでは、まだアプリは完成しませんでした。 実際にAIコーディングエージ…",
+  "publishedAt": "2026-12-08T14:48:05.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "18cf8a0c0881",
   "title": "シノプシス、AI半導体設計契約が焦点の決算発表に臨む - Investing.com",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RWU4VjU2UjNsRXJwd3FVN0VMMmZiUVc0RE0waVFRckpNbHhsTWZoSk5Rb0NPN3RoTU5MNEZuaG5DdDJRY0l4QzMwY2x4cktVUXJ3RGgwY29pNHAxeWQ3TXhua1RMMlRmSjJF?oc=5",
@@ -90,6 +117,19 @@
   "categories": [
    "business",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "971265c8b472",
+  "title": "Claude Code に OpenAI の鍵を渡さずに GPT を呼んだら、最初の返事が空だった",
+  "url": "https://zenn.dev/rickorphen/articles/a4f8baef73fc90",
+  "source": "Zenn",
+  "summary": "Claude Code から GPT に「『鍵を渡さずに呼べた』と10字以内で返して」と頼みました。 返ってきたのは、空の返事でした。 最初は鍵の設定を疑いました。でも原因は鍵ではなく、GPT が10字の返事のために192トークン考えて、出力の枠を使い切っていたことでした。 この記事では、僕が普段使っている「AI の…",
+  "publishedAt": "2026-12-08T14:39:31.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -116,6 +156,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2e82dc2e6cb3",
+  "title": "AI制作ログ「MIB」#2",
+  "url": "https://zenn.dev/satos_creator/articles/86d822b68d2835",
+  "source": "Zenn",
+  "summary": "こんにちは、Sato's creatorです。 #2では、自作の小さなモデルが「初めて見る文の話題」を24問中12問見分けられるようになったところまで書きました。今回はその続きで、「毎日ちょっと使える」に近づけた版の話です。 今回のテーマ：家のMacから離れても使えること これまでのMIBは、自分のMacの中か、同じ…",
+  "publishedAt": "2026-12-08T14:27:47.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -159,6 +212,46 @@
   "isPR": false
  },
  {
+  "id": "cb788515f542",
+  "title": "【構想 & 一部検証済み】私の考えるハイブリッド（モデル）ローカルLLM [Strataのみで挿絵付きの小説書いてみた]",
+  "url": "https://zenn.dev/uta_kei02/articles/7460441a527e61",
+  "source": "Zenn",
+  "summary": "ここでのハイブリッドの定義とは、クラウド、ローカルLLMをハイブリッドで扱うことでもComfyUiからローカルLLMをコールしてその出力から画像や動画を生成することでもない。 LLMエンジン内でのモデル合成を意味している。 どういうことか？ 例えば最近オープンになったqwen4-35b-a3bというモデルがある。この…",
+  "publishedAt": "2026-12-08T14:19:10.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2b2b3a59cf7e",
+  "title": "プロダクトのAI駆動開発 スタートから現在地までの変革",
+  "url": "https://zenn.dev/urumo_tech/articles/fdb933f9b1b73c",
+  "source": "Zenn",
+  "summary": "本記事は URUMO Inc. アドベントカレンダー 9日目の記事となります。 URUMO株式会社 プラットフォーム開発部の増田です。主に小売り向けのプロダクト開発を担当しています。 今年、弊社で初めてAI駆動開発(人は1行もコードを書かない)によるプロダクトをローンチしました。大きな一歩だと思います。 自分はその中…",
+  "publishedAt": "2026-12-08T14:18:29.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a32913fd5f42",
+  "title": "AI時代にWordPressは必要なのか？ Web共同制作システムを自作してみた",
+  "url": "https://zenn.dev/narasuzume/articles/b9ab529b3f3fd5",
+  "source": "Zenn",
+  "summary": "AIがこれだけ進化した時代に、従来のWebサイト制作の手順をそのまま続ける必要があるのだろうか？ そんな素朴な疑問から、AIを活用したWeb共同制作システム「Bee Admin」の開発を始めました。 現在、以下の3サイトに実装し、試験運用を進めています。 奈良すずめ ミツバチサミット COMPT まだ開発途上のシステ…",
+  "publishedAt": "2026-12-08T14:15:47.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "66d3263c5628",
   "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
   "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
@@ -168,6 +261,20 @@
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2Fyuyanz%2Fitems%2Fc6b957ed738457b2057e",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d09f817807cf",
+  "title": "AI で開発を始める前の「土台」8 つ — 『AIを使用したシステム開発の技法：基礎編』を、5 分で",
+  "url": "https://zenn.dev/yoshi_katakura/articles/ai-dev-kiso-overview",
+  "source": "Zenn",
+  "summary": "12 月 8 日に、Zenn Book「AIを使用したシステム開発の技法：基礎編」を公開しました。12 月 22 日（火）までは、全章 無料で読めます（12 月 23 日（水）から有料。価格は確定後にお知らせします。第 1 章は、有料化の後も、無料です）。 この記事は、その中身を、5 分で、つかむための、解説です。 …",
+  "publishedAt": "2026-12-08T14:12:03.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
   ],
   "isPR": false
  },
@@ -222,6 +329,20 @@
   "image": "",
   "categories": [
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8f537752b208",
+  "title": "Nvidiaチップ密輸調査50件超が商務省で消滅しFBIへ。IaaSの抜け穴とGPU位置追跡を解説",
+  "url": "https://zenn.dev/mcp/articles/hn-item-50787332",
+  "source": "Zenn",
+  "summary": "米商務省の調査官が、Nvidia製AIチップの対中不正輸出をめぐる内部調査を巡り「商務省内で案件が握りつぶされた」として、異例にも連邦捜査局（FBI）へ直接情報を流していたことが明らかになりました。 133億ドル規模の巨額取引や規制の「抜け穴」、そしてGPUの位置追跡技術をめぐり、海外の開発者コミュニティでは200件…",
+  "publishedAt": "2026-12-08T14:01:09.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
   ],
   "isPR": false
  },
@@ -1367,6 +1488,19 @@
   "isPR": false
  },
  {
+  "id": "13eb32029284",
+  "title": "AI 駆動開発における継続的品質保証と QA 民主化 - Qiita",
+  "url": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+  "source": "はてなブックマーク",
+  "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 株式会社 Autest の後藤（@ren510de…",
+  "publishedAt": "2026-12-08T11:17:07.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2FAutest%2Fitems%2Fbcc0fcc0c3f3791021a3",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1c94b1e81be8",
   "title": "Qwen4はClaudeに何点届かない？ GPU別早見表と日本語に混ざる簡体字の止め方",
   "url": "https://qiita.com/GeneLab_999/items/3bb8412fc3522e09e4c7",
@@ -1733,19 +1867,6 @@
   "image": "",
   "categories": [
    "case"
-  ],
-  "isPR": false
- },
- {
-  "id": "6b2f106b745c",
-  "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く“AI時代の創作論”【インタビュー】",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3FBNVFFQ0xVVVo0djJnQXRPM3ZGYlhsY3ZQLVBwb29wWngzXzNIMjNQZnUxczA1VVNxdEQ4czZfeXZpNmI2c0xfaGJEeFdoZVFrNldwR3JpakhkcmJxLXpRb3BkWTdqTWs3Q1Q5Vnd2VzBsdi03V3lhck04M1hnamYzcEk4bDVpaE1rLU5n?oc=5",
-  "source": "Yahoo!ニュース",
-  "summary": "",
-  "publishedAt": "2026-12-08T10:16:23.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -2308,6 +2429,19 @@
   "isPR": false
  },
  {
+  "id": "6b2f106b745c",
+  "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く“AI時代の創作論”【インタビュー】",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41UURPNm1CSFhMNXE0ZlhKcm5FcUFHVXNKT3Q5ekFoOXI2UDV0UGxqbXVrUVU4RmVvSDZUZFc5N0tuSkFScUszT3BuUi1pcm9UUGp1ZUVuSmNPbGtvdUZwWWFRWjBaZw?oc=5",
+  "source": "Game*Spark",
+  "summary": "",
+  "publishedAt": "2026-12-08T09:30:03.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "05916f0364bc",
   "title": "AIエージェントで共通規格＝MSなど米ハイテク大手(時事通信)",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPemp4UEsxYXdvTGZObGdtRmNYZ2xMdmlfRHJTaTZRZ1BQTnU2a05PcW9kOGJhVDVmdUJxTVNjZEh1NHdUdmI4ZkVhT3RqVVpjTk5HR2NKUzJNVGtvX001QkltdVpDWGlnak03UUJSN3BMNzU4VjFjSTcwYTl3RjBFSWd6Mm9uRWc?oc=5",
@@ -2733,8 +2867,8 @@
  },
  {
   "id": "ebecb54b5df7",
-  "title": "グーグル画像生成AI「Nano Banana 3」登場間近か (アスキー)",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVNlZ0ZSbUlMdkc0TVVmRGtpclRvZ0ozMzdwX0xjMW4xOWY0UEkyX2JRcGVtTEUwWG9yZDRNaDJXY20tNWRlX1gtckVUVHdZM2lKNGtTd0lLUERUZFpoTUptSjl0VXU5bDhndXhZWnFVYjRHVzNCQXNkelBqbnotV3pMTTRyNWo2emVISHJB?oc=5",
+  "title": "グーグル画像生成AI「Nano Banana 3」登場間近か（アスキー）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZT0tfU285NWNSWkg3c1Qtejk5cUlVN1MxOU5nMEhFYkZtSjZ1Y1lTQ2UwdXJtamR6Q0ZXaW1KYS13bVk3eXcyVmViZHhSa3FiQ3R0a29lbUdyUTh0cnJMeFdFcEY4Njl1SFBqSmF6UDFLX2hjRno2TndQS29YMjA?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "画像生成AI「Nano Banana」、次世代モデルの登場はまもなくかもしれない。",
   "publishedAt": "2026-12-08T08:40:00.000Z",
@@ -3157,7 +3291,7 @@
  {
   "id": "c04e87fbe1e4",
   "title": "デロイト トーマツ、リスク・規制対応のAIエージェント群を独自開発し支援サービスを拡充",
-  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IM1UwcVJRdjFXZDdTd19aaGY4d0h4ZlFjR3R3UjhBMlFYMzVFNlZtMV8tb0EzYVVwbTREb2dnYVhoUUdmOVdLdm1yT005Q1FV?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lLXRoNEhZSDViNjRXMV9TczBsa01sS2dDXy11bE1reXZiemxVOUdsam5NYXp2bnZzNm9fX0FOeWdrZGpiYzVQSlE3d1c?oc=5",
   "source": "Biz/Zine",
   "summary": "",
   "publishedAt": "2026-12-08T08:00:00.000Z",
@@ -6618,6 +6752,19 @@
   "isPR": false
  },
  {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSngydWVQaUNXV0VnUHc5ai12NmNZNG42RE5NdWgyYnotaUY3bnJicHFHWVNOLWVQNDNBRGlud3FlT21GamJuM1RFWHBHMXBqNXBoWEdJaEg0VWVoMF9EbFI5NGNqbFgzX0d1MUVESTJJYVEyNGc?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-08T02:16:15.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c518edc8dfb5",
   "title": "HappyWan（Wan 4.0）API実装ガイド：45秒音声同期動画とHTTP 400回避SDK",
   "url": "https://qiita.com/wqtfdmscd/items/67a89ef99a0b78cd9d60",
@@ -6697,19 +6844,6 @@
   "isPR": false
  },
  {
-  "id": "810067708497",
-  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkRLUGhVU0dFV0FmdGNKaE4wRDFYWnh5M3hfZFdFc1RMT05LRnNCZVdTd0pyNHQtM3FtMEVCMHUwUGZkZkhtZm91YmlqZy1sMDkzRUYzcWdFN0lNN1pKNmZTV1BIT1ZfaEZGODZpaFczX2M0RXdmZHpkcVlERmtMeEk3NGJkSDBJ?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-08T02:11:53.000Z",
-  "image": "",
-  "categories": [
-   "policy"
-  ],
-  "isPR": false
- },
- {
   "id": "1b64612e8ed6",
   "title": "RTX 4000 SFF Ada(20GB)で Qwen4-35B-A3B を 64k〜1M コンテキストで動かす llama.cpp 設定",
   "url": "https://zenn.dev/nooop/articles/9b5725913217b9",
@@ -6732,6 +6866,20 @@
   "image": "https://ascii.jp/img/2026/12/08/4562256/s/0e86c928015498a1.png",
   "categories": [
    "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d8ddfc933b09",
+  "title": "AI半導体の大型化に備えるIntel 新パッケージング技術とマレーシア新工場の進捗を披露（ITmedia PC USER）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NbC1hODdnd0RSemhzV08tU05DaTdNRXF6dTVzaHBKR1pKSmZfVWxhUmNWT18tZXNJSllRLXhoNDlPZUE3S3FYWVNYNEVORFdTRThjQjM3R090VXlSTHBXM3FPZ3FPRlc4Rklfb3dPLUlVRGVCeXotWkhQWFVVQms?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-08T02:05:09.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "infra"
   ],
   "isPR": false
  },
@@ -6772,20 +6920,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "d8ddfc933b09",
-  "title": "AI半導体の大型化に備えるIntel 新パッケージング技術とマレーシア新工場の進捗を披露 - ITmedia PC USER",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUG93OVlFYWFqandlZU1oS0ZrU3RjQ1R5UEt6YTVveVE2RzRQYU0wQV9KVGZnQkZ3aEQ5eHl0bWxfaTBnbzFMdUljT2ppV0tNNWVlaTFaMG5GOGxKS0RuWEFpZkk0RkZP0gFoQVVfeXFMUFdQb3c5WUVhYWpqd2VlTWhLRmtTdGNDVHlQS3phNW95UTZHNFBhTTBBX0pUZmdCRndoRDl4eXRtbF9pMGdvMUx1SWNPamlXS001ZWVpMVowbkY4bEpLRG5YQWlmSTRGRk8?oc=5",
-  "source": "ITmedia",
-  "summary": "",
-  "publishedAt": "2026-12-08T02:00:00.000Z",
-  "image": "",
-  "categories": [
-   "case",
-   "infra"
   ],
   "isPR": false
  },
@@ -7756,7 +7890,7 @@
  {
   "id": "a7372a1fa9a3",
   "title": "全国12自治体がClaudeの業務活用を検証し、活用成果を報告",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XbDhiaFJBT21lb0o1bm1MYzd2cnozYTkzODNzS2R0X1ByN3BEU2JUZktfMTlKSmNqQnBrVTFTSkpLSjJXQjA1R3YwYmM3YlluajVobjl0d2c3Sm00RDFRUkNNZnQ4SGZmck9qLVhBRVpuOWVMTUE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kNzY2T1R0VGxiaEZnNURRamZOWFF5UDF0MWE5U25wWGVVcm5sV1YwUEcxRWN1eWZnRzIwMVpBNTkyWTUyVUgzLTRHTTctVDBydHVRYw?oc=5",
   "source": "ニコニコニュース",
   "summary": "",
   "publishedAt": "2026-12-08T01:00:37.000Z",
