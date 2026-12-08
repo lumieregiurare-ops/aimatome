@@ -185,6 +185,19 @@
   "isPR": false
  },
  {
+  "id": "5a8efd2ebfe3",
+  "title": "さくらAI Engineの4モデルに50問出して、形式失敗・内容失敗・未測定を分けて数えた",
+  "url": "https://zenn.dev/keisksw/articles/sakura-ai-engine-50q-benchmark",
+  "source": "Zenn",
+  "summary": "50問のベンチマークを回した直後、画面には奇妙な数字が並んでいた。 preview/DeepSeek-V4.1-Flash-1017 が 39/50、llm-jp-3.1-8x13b-instruct4 が 33/50 である。 合計点だけを眺めれば、どちらも同じように力不足に見える。 ところが、失敗の中身を開けてみ…",
+  "publishedAt": "2026-12-08T14:00:38.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "658835c789a7",
   "title": "Salesloft、ChatGPTの分析と並べてリアルタイムの商談記録を表示",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51WGw4dW1icXl2VVNMQVM3V3BZQlh3UWFZODZodkxwc25NYkxRa2VfM1hMN1NXeGIwdFVxc3V2Z0dWZk9uZlFHTjZGQkMxMWMxSXBreWlYMEVkR25PZEtuSFBaLXZqQUlFSEhMc3RkZV84eXQwRTRz?oc=5",
@@ -371,6 +384,20 @@
   "isPR": false
  },
  {
+  "id": "66ba15b61246",
+  "title": "バグを「どの例外か」ではなく「どう体験が壊れたか」で分類する 13 コードと 4 社モデルの κ 検証",
+  "url": "https://zenn.dev/kensaurus/articles/97f8932ce7c950",
+  "source": "Zenn",
+  "summary": "AI で作ったアプリ向けのバグ報告ボタン「Mushi Mushi」（OSS）に、バグの新しい分類軸を入れました。2026 年 12 月 8 日に、二つのリリース（PR #1435 と #1438）で本番に出しています。分類そのものはリリースフラグの裏にあり、まず私自身のアプリで、12 月 8 日以降の新しい報告から有…",
+  "publishedAt": "2026-12-08T13:19:05.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "5fe67111acc0",
   "title": "インチュイトとAnthropicがClaudeにQuickBooksプラグインを導入 - Investing.com",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIWUNZbGE3Y0txaWE3SzZVMWdBb1l3OHB5bzB6dE5zRndCR05jQ3ZVX011NzQyOTg5R2FQVGF4akxoUDhlckF2d2MwbjdidU92M1JfUlNxOEw4LUZ3RnlfSGl5MTZSV3NNU3hvcWp2dHc?oc=5",
@@ -530,6 +557,19 @@
   "isPR": false
  },
  {
+  "id": "3f44ea8c335a",
+  "title": "米系データセンター向け注文を優先 NVIDIA製AI半導体、販売業者が自主的に出荷制限を強化か",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWjRXV0lyOHU2NlNxLWNIQmJaendGZW5PdHVacmgyNjE2UFY3ZEZSdDJNakZfc3pxSzFHdTZZeXBlM2ZDMXZhRGVYejU2dm5YYk0xWUJxUS1femNkbzJSZkhuNWVOSHkzWkkzQ3Zocm1mNnRD?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-08T12:55:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "f04984cad7ed",
   "title": "Kling v3.0を秒単価$0.0143（Fal.ai比-83%）で叩く：i2v.ai動画API中継のレート比較・署名付きWebhook・Next.jsスターター導入ガイド",
   "url": "https://qiita.com/mryangsd/items/59cd3fb6ed44fb7ceec8",
@@ -565,6 +605,20 @@
   "publishedAt": "2026-12-08T12:44:18.000Z",
   "image": "",
   "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "077ec346aefa",
+  "title": "エージェント記憶の4層設計：Dreamingで学びを蒸留する",
+  "url": "https://zenn.dev/miyan/articles/agent-memory-dreaming",
+  "source": "Zenn",
+  "summary": "エージェントの記憶は、4つの層と、それらを夜間に整理する「Dreaming（ドリーミング）」で設計できます。Anthropic が2026年11月6日に公開したエンジニアリング記事「The components of agent memory」と、同月に公開された公式 cookbook が、その設計と実測をまとめて示…",
+  "publishedAt": "2026-12-08T12:43:27.000Z",
+  "image": "",
+  "categories": [
+   "model",
    "product"
   ],
   "isPR": false
@@ -607,6 +661,20 @@
   "categories": [
    "product",
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2410346ca98e",
+  "title": "米マイクロソフトのブラッド・スミス氏、AIは「制御不能に陥りつつある」と警告 米議会に規制導入を要請",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neW0teXJNQVB1LUc5M1p3WEY3RFhEOUUzT0xUUnJhU2ZYLVVLcU1NTGUxWG1pbk94T0k0NHFISERIWTBObzRHSGN0M1hPYmRkNGVMUzlSanhoSUh2WlVYTk0wdWl0ODZPQ0RVVlpMdWdJU0U0?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-08T12:35:00.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "case"
   ],
   "isPR": false
  },
@@ -1376,6 +1444,19 @@
   "isPR": false
  },
  {
+  "id": "0579ff42b3ef",
+  "title": "フィジカルＡＩ、３５万台導入 (時事通信)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWJTSkpLY3BHSlN0dGc0TDRvZ1BMSWdRU0c2MHZpUVZnSndvNWM0MTZuY2dKU25pSmd4bU1ncVJSYTB2NWU3NkloVS1aNGZMWU4wLU5wbURaREIwbXBqY0FXSlNqZFZESnVDOV9fbjJtUV9pTWo4amxoSHVDbUM5QWIxR0wydjB0VXh2THJB?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-08T10:20:59.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "6b2f106b745c",
   "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く“AI時代の創作論”【インタビュー】",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3FBNVFFQ0xVVVo0djJnQXRPM3ZGYlhsY3ZQLVBwb29wWngzXzNIMjNQZnUxczA1VVNxdEQ4czZfeXZpNmI2c0xfaGJEeFdoZVFrNldwR3JpakhkcmJxLXpRb3BkWTdqTWs3Q1Q5Vnd2VzBsdi03V3lhck04M1hnamYzcEk4bDVpaE1rLU5n?oc=5",
@@ -2109,7 +2190,7 @@
  {
   "id": "ea1318bdb022",
   "title": "AIロボ、世界シェア3割目指す 政府、半導体や防衛も重点支援（共同通信）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PRy1RV0xFR2V0dkJWY2JmSnM1ckJIOWhsb0tIVU5LN0k1ODAwMzFQMHRzUkVfYWZOUFU0WTVFUHd1MFh3d3o3eHNidFFGcGJhZDd5RzdXRXNMUkZNaFMydUFQbndGUUJ1TmpIZDJfNXh5OGM1TFNpNk1EOUpmQlk?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNm9EVkpPbFplbEoyZjl4UnFpalFfbE1xZnFRMl94VXlWZ1QwZEljTFlQUjY0alZNbEg1bU1XbVFhNUlGcnRpTVE5ZDFBQ2hXM0xUQXdlelo4VkJ4NFhxZWJsN3JsUFZhYTA0V3RSa0llcjA5bjh3NGZ1Z1dMQnFxTENsbXhpZm5ncTV6R0dR?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-08T09:03:08.000Z",
@@ -2825,6 +2906,19 @@
   "title": "フィジカルAI 世界に存在感を示せる日本のロボット開発の強み",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ocmZKRUl4YW1FbGVUSVRjRHE3Tmd4TU8tclpSVVBzcjFQb2NLcFpET2FsTTVWR2pqRmRJTm5HVzVOWGRiTVNzRWM1MnFza2RpdkRRQl9Jd3IzVWFZSkUycDdzeE1XYmc?oc=5",
   "source": "日経ビジネス電子版",
+  "summary": "",
+  "publishedAt": "2026-12-08T08:00:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c77b7aa96d3d",
+  "title": "【速報】Anthropic、Claudeユーザーの暗号解読関連業務を禁止へ 👀",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWJiZW1qd1BhbDlRWm9sMkx5S2p4LUUyYkQ4bWxXNWNGRG0wd0dabWU3STFaM05GTE8zZnhodTVrZF96dUJUWGFuNmd1ZHdzWWZPR0tXbWh2MDFxaHB1SFdCRHVjTWtGOUZyQWkwQXpiSFJmcG4ybkppbjhUbUxodmJLdXBPTnF5amRKS2RIWG9GWEJIbFlHcDVnTlpqS3VYSXRrQm5EZ2w0LTcyYzZyVW1SVEU1RGdzVGdmNFpCQQ?oc=5",
+  "source": "Moomoo",
   "summary": "",
   "publishedAt": "2026-12-08T08:00:00.000Z",
   "image": "",
@@ -3572,7 +3666,7 @@
  {
   "id": "f69719df9412",
   "title": "高齢者の見守りにAIは使えるか？ 導入前に家族が知っておくべき現実",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NaXJIYjVCVHBSbTBpWVlCR0VsYnBIamFXcnV3Tmp1MEh3a1o0VWtmY0NfR0xjQi03a19obWV4MlJkTEpoa0ZkckFRcHBIRFUxSU5qSHFPVm1PZ0h3NlBBeGk5azNia0RFOV85VWpSQnYtaFVESXJLeDRZMDZzYzg?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2dyTXl0TkdHeDJPN1dsbkdpRDdNREd6TG1JYklZQXNaU3M3VGdLVlZTek5TMVJ5SFB3dUdKcHBHX3BtUzlnZUgwdXRyWXk5S2g4SUNrSnhZLTdQemVnR2tVcURHWkx3bHdBX1JUYUw2N0VmT2FvckttU3RGcVllRDQ1YVV1aENfUTJsai1n?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-08T06:30:00.000Z",
@@ -4131,7 +4225,7 @@
  {
   "id": "358daaa6ab6f",
   "title": "病院ＡＩ導入「５０％以上」／政府、分野別に目標値",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoYlRPQWlnbU5oUVFXZlVXVmxZZFN1cGdnMEJ2LWg1ZmNlb3pDYUk3OUZ2eFFrTVpoR01tU3p5TnRzRWIxaXh2RkhrVzFBbm8?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ob2M4YnhhdWdBUmVZVGNCdWpmWm5FUko2NDFXRURVVTFmSFFvMUZIcHdRMnUzR0ZaR0pWakJDUVBzWkNtRFlsR0VfMUtEVzRvZ0w3TmprVlZ2S3lKVGgwc21KQQ?oc=5",
   "source": "AGARA 紀伊民報",
   "summary": "",
   "publishedAt": "2026-12-08T05:30:00.000Z",
