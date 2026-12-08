@@ -5,63 +5,63 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-08T12:30:30.084Z</updated>
+  <updated>2026-12-08T13:00:32.890Z</updated>
   <author><name>AI matomechatter</name></author>
   <entry>
-    <title>認識までローカルに —— Cohere Transcribe × LLMルーターで作るモノリシック音声ルーター</title>
-    <link href="https://zenn.dev/7thcode/articles/b7e3bc2a7b22c5"/>
-    <id>https://aimatome.gamelab.website/#253bbb513b04</id>
-    <updated>2026-12-08T12:22:21.000Z</updated>
-    <summary>Zenn ／ 前回、「声でモデルを選ばせる —— AmiVoice × ローカルLLMルーターを、話者2人で測った」では、仕事の依頼を声で入力し、LLMルーターに振り分けさせる実験をしました。構成は、音声認識がクラウド（AmiVoice API）、判定役がローカル（gpt-oss:20b）という分業でした。結果は、音声経由でも一致…</summary>
+    <title>便利なのか何なのか。Android「Gemini」スクリーンショット撮影→共有をオススメしてくるように</title>
+    <link href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOa1d2aDBXdE4yQjdlTmc1WTh1OHhWRFJiZ21LYlRRTThwQjU5TGlHZFd3YWk3NHp0MWc2b0FGeXF1UHV1RGwxVEk0d2VCdmtUNnptcGd4Y2Qzd0JoNVZvVm5xa1lkN3drMklMYjlXc1VRNWY3bVo2dktVLVRNQUk3QUliN3RDaUU?oc=5"/>
+    <id>https://aimatome.gamelab.website/#029961d749a0</id>
+    <updated>2026-12-08T12:59:29.000Z</updated>
+    <summary>jetstream.blog</summary>
   </entry>
   <entry>
-    <title>HappyWan API 480p vs 720p コスト実測＆2段階バッチ生成設計：Idempotency-KeyとmaxCostUsdで広告動画を$0.175から量産する</title>
-    <link href="https://qiita.com/mryangsd/items/91cede932636e01d0b7d"/>
-    <id>https://aimatome.gamelab.website/#6f5dcf0169cc</id>
-    <updated>2026-12-08T12:20:41.000Z</updated>
-    <summary>Qiita ／ 結論：2段階パイプラインで開発コスト半減 $10予算の場合、全量720p生成では5秒動画が28本（$0.350/本）しか作れない。一方、480pでフック検証→勝ちパターンのみ720p/1080p本生成する2段階パイプラインなら、480p 5秒を36本（$6.30）検証し、...</summary>
+    <title>AIでアプリを量産しているそこのあなた！ユーザーマニュアル、作りきれるかい？</title>
+    <link href="https://qiita.com/opticshunta1215/items/00141807a3959a9a307e"/>
+    <id>https://aimatome.gamelab.website/#e19e2168bf39</id>
+    <updated>2026-12-08T12:56:02.000Z</updated>
+    <summary>Qiita ／ この記事は、DENSO Advent Calendar 2026 の9日目の記事です。 はじめに: AIでアプリは量産できる。でもマニュアルは？ 生成AIの進化、すごいですよね！ Claude CodeなどのコーディングAIエージェントの登場によって、アプリ開発のスピード...</summary>
   </entry>
   <entry>
-    <title>「長期エージェント最適化」モデルを汎用ハーネスで走らせていませんか？ ── 制御工学で考える業務専用ハーネス</title>
-    <link href="https://zenn.dev/infra_ojisan/articles/agent-loop-control-harness"/>
-    <id>https://aimatome.gamelab.website/#2188b9cf246b</id>
-    <updated>2026-12-08T12:20:06.000Z</updated>
-    <summary>Zenn ／ 前回の記事「AIエージェント開発・活用の現在地：モデルの「賢さ」の定義が変わった」では、モデルに求められる能力が「一発の回答の鋭さ」から「長く走り切る協調性と自律性」へ移った、という話を書きました。 今回はその続きです。テーマは「では、その長く走り切るモデルを、何に載せて走らせるのか」です。 最近の新しいモデルは、こ…</summary>
+    <title>Kling v3.0を秒単価$0.0143（Fal.ai比-83%）で叩く：i2v.ai動画API中継のレート比較・署名付きWebhook・Next.jsスターター導入ガイド</title>
+    <link href="https://qiita.com/mryangsd/items/59cd3fb6ed44fb7ceec8"/>
+    <id>https://aimatome.gamelab.website/#f04984cad7ed</id>
+    <updated>2026-12-08T12:52:30.000Z</updated>
+    <summary>Qiita ／ レート比較（全30モデル・145階層監査済み） Kling v3.0 720p: $0.0143/s（Fal $0.084比-83%、Kie $0.0755比-81%、Replicate $0.168比-91.5%） Gemini Omni 1.2 Flash 72...</summary>
   </entry>
   <entry>
-    <title>Deevid AIは無料でどこまで使える？ お試しから動画のダウンロードまで</title>
-    <link href="https://zenn.dev/followcloud/articles/3d93d8a80cdd7e"/>
-    <id>https://aimatome.gamelab.website/#e26e7da93fb2</id>
-    <updated>2026-12-08T12:11:58.000Z</updated>
-    <summary>Zenn ／ 静止画を1枚試す人と、動画ファイルを納品したい人とでは、deevidai.comで必要になる費用が違う。動画なら、生成に足りるクレジットがあるか、完成品をダウンロードできるアカウントかを両方確認したい。以下は2026年11月の条件での試算だ。 対象の新規アカウントに一度だけ付与され、有効期間は30日。GPT Imag…</summary>
+    <title>Claude / Cursorから動画・画像を直接生成する：Streamable HTTP MCP（i2v.ai）で30モデルを1キー統合＋事前見積もりガード実装</title>
+    <link href="https://qiita.com/mryangsd/items/3124883e57ccd355d13f"/>
+    <id>https://aimatome.gamelab.website/#dfcd8db9b1c0</id>
+    <updated>2026-12-08T12:52:29.000Z</updated>
+    <summary>Qiita ／ なぜi2v.aiのMCPか 1つのMCPサーバーで30以上の動画・画像モデルを統合（Kling、Gemini、HappyWan、Seedance、GPT-Image 2、Nanobanana 2.1、Seedream 5.5、MiniMax H3 Imageなど） ...</summary>
   </entry>
   <entry>
-    <title>ADKのマルチエージェントの権限分離とトレースについて実行して確認する</title>
-    <link href="https://zenn.dev/ariseanalytics/articles/gcp-multi-agent-04-permissions-tracing"/>
-    <id>https://aimatome.gamelab.website/#c46e6aee09da</id>
-    <updated>2026-12-08T12:11:32.000Z</updated>
-    <summary>Zenn ／ Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。ADK でマルチエージェントを作って学ぶ中で、業務で使うときに欠かせない、権限をエージェントごとに分ける方法と、1つの問い合わせが複数のエージェントを通る様子の追跡を実際に検証して確認しました。 マル…</summary>
+    <title>Vibe Kanbanの代替ツール5選（2026年版）：multi-agent collaborative workspaceを比較</title>
+    <link href="https://qiita.com/hervekom37/items/aec56cfbed20014f2e7f"/>
+    <id>https://aimatome.gamelab.website/#ae5f769078de</id>
+    <updated>2026-12-08T12:44:18.000Z</updated>
+    <summary>Qiita ／ はじめに Vibe KanbanのREADMEに、サービス終了（sunsetting）の案内が掲載されました。この記事では、複数のコーディングエージェントを1か所で管理できる代替ツールを5つ比較します。 比較表 ツール 向いているチーム 主な制限 Shar...</summary>
   </entry>
   <entry>
-    <title>AI時代の基本設計と詳細設計：3種類の設計をAIに3回ずつ実装させて比べた</title>
-    <link href="https://zenn.dev/yamato_snow/articles/ai-era-basic-detailed-design"/>
-    <id>https://aimatome.gamelab.website/#d2096f89e09a</id>
-    <updated>2026-12-08T12:09:43.000Z</updated>
-    <summary>Zenn ／ AI がコードを書いてくれるなら、基本設計書や詳細設計書はもう要らないのでしょうか？🧐 気になって ChatGPT と話しながら整理してみたところ、「設計は無くならない。書く中身が変わる」という答えにたどり着きました。 従来の詳細設計は「どう処理するか」を書き、これからは「何を満たせばよいか」を書く、という考え方で…</summary>
+    <title>日経平均株価が直近安値5万6436円を割らない限りは“押し目買い”がおすすめ！ ただし、エヌビディアやアームなどのAI･半導体株には懸念材料も多いので慎重に</title>
+    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE82UkhuV2VmaEctSU5ORml6a1NKeFJNV1NKdlR0RUJsdkdBZi01cTlsM1p5U2xSLXpRQjRwTmo5dnc1TmplMjF1OWZQZHlLbHF0Y2JB?oc=5"/>
+    <id>https://aimatome.gamelab.website/#c0d02178503e</id>
+    <updated>2026-12-08T12:40:00.000Z</updated>
+    <summary>ダイヤモンド・オンライン</summary>
   </entry>
   <entry>
-    <title>ブラウザーで顔を入れ替えたあと、編集者に動画を渡せる？ 5製品の違い</title>
-    <link href="https://zenn.dev/followcloud/articles/e98ea5159dc968"/>
-    <id>https://aimatome.gamelab.website/#d40d7d8bf687</id>
-    <updated>2026-12-08T12:08:51.000Z</updated>
-    <summary>Zenn ／ Live Face Swap のチームがダウンロードしたテスト動画の一本は、1.83秒、448 × 560ピクセルの H.264 MP4 でした。この縦長のファイルがあれば、編集者は横長のタイムラインに置いて、画面いっぱいに広げると額が切れないか試せます。プレビューを眺めるだけでは分からないことです。一般的なノートパ…</summary>
+    <title>中国六大VCが2026年を総括：AI投資に過熱の兆し、2027年はアプリケーション層に注力</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5QN0JrTUQzekxXbzhPaEcxMmRqV2puSmdqcGs3QmZLa1lkMEVqc0I1OEdtWnpSdUJDd0pfRmxuX2xLUUxGcmtHdmNUNDRJZGJhVWxoZUlMVXJ0Y1U1alpNOHhvRlgyNXpMUzlNNmRtLVNPel9U?oc=5"/>
+    <id>https://aimatome.gamelab.website/#498bcac44e5a</id>
+    <updated>2026-12-08T12:35:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
-    <title>Deevid AIで何が作れる？ カフェのメニューを例にツールとモデルを選ぶ</title>
-    <link href="https://qiita.com/followcloud/items/c5cea17d4a432220a9b0"/>
-    <id>https://aimatome.gamelab.website/#be7670593474</id>
-    <updated>2026-12-08T12:01:21.000Z</updated>
-    <summary>Qiita ／ メニューに載せるコーヒーカップを動画にしたい。商品写真を用意するべきか、それとも文章だけで作れるか。Deevid AIではどちらも選べる。ブラウザーで使うサービスの名前がDeevid AIで、動画を作るMiniMax H3 Maxや画像を作るGPT Image 2は、その中...</summary>
+    <title>Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/08/2000003843/"/>
+    <id>https://aimatome.gamelab.website/#3243a61ddb67</id>
+    <updated>2026-12-08T12:30:06.000Z</updated>
+    <summary>ITmedia AI+ ／ 音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入…</summary>
   </entry>
   <entry>
     <title>新年に向けて高性能PCに買い替えたい！「VAIO SX14-R」Core Ultra 7構成が1万円オフ</title>
@@ -69,13 +69,6 @@
     <id>https://aimatome.gamelab.website/#ce8c2ef3b9de</id>
     <updated>2026-12-08T12:00:00.000Z</updated>
     <summary>ASCII.jp ／ VAIOのモバイルノートPC「SX14-R」が年末年始キャンペーンの対象に。Core Ultra 7を選ぶと1万円オフになるほか、軽量ボディやCopilot+ PC対応などの特徴も紹介します。</summary>
-  </entry>
-  <entry>
-    <title>【海外テック動向】軽量化の極限からセキュリティ・個人出版まで！注目の技術記事3選</title>
-    <link href="https://qiita.com/tanakanekosuke/items/a728219fdfadfc4638fb"/>
-    <id>https://aimatome.gamelab.website/#218a0f19d560</id>
-    <updated>2026-12-08T11:56:39.000Z</updated>
-    <summary>Qiita ／ 海外のエンジニアコミュニティ（Hacker NewsやLobsters）で今話題を集めている最新トピックから、日本のエンジニアにとっても実用的かつ技術的好奇心を刺激する記事を3本厳選しました。 極限まで無駄を削ぎ落とすコード最適化、日常的に使うアプリケーションの深層に潜む脆...</summary>
   </entry>
   <entry>
     <title>Yuga Labs、990万ドル流出エクスプロイト受け火曜日にApeChain再開へ、OpenAIを起用しコードをスキャン</title>
@@ -90,13 +83,6 @@
     <id>https://aimatome.gamelab.website/#d4702695d277</id>
     <updated>2026-12-08T11:54:32.000Z</updated>
     <summary>Zenn ／ Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。ADK でマルチエージェントを作って学ぶ中で、部品に障害が起きたときに、どのユースケースがどう壊れるのかを実際に検証して確認しました。 マルチエージェントは利用者の質問を受けて担当に振り分ける窓口のエ…</summary>
-  </entry>
-  <entry>
-    <title>画像・写真：フィジカルＡＩ、３５万台導入：時事ドットコム</title>
-    <link href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xT3pJbWZqMGNWNm9JNzJSVWFnbXFNRDVib28tWUNyc2RZWnlkZUR5cExHNXNzTVlfeXBUWkFMNC14ZWw0bno2czk1dFBrdkJHWDdLbmZ2eXVEN21fQWxkV3cyb1c?oc=5"/>
-    <id>https://aimatome.gamelab.website/#667298dac44c</id>
-    <updated>2026-12-08T11:52:17.000Z</updated>
-    <summary>時事ドットコム</summary>
   </entry>
   <entry>
     <title>AIの社員に毎日勉強させるしくみ（学生の小さなチームの「勉強会」と「本棚」）</title>
@@ -127,20 +113,6 @@
     <summary>Zenn ／ Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。ADK でマルチエージェントを作って学ぶ中で、専門エージェントを同じプロセスで呼ぶ場合と別のプロセスにして A2A で呼ぶ場合とで何が変わるのかを実際に検証して確認しました。 マルチエージェントでは利…</summary>
   </entry>
   <entry>
-    <title>招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか</title>
-    <link href="https://zenn.dev/onepiece/articles/e4d9405556825a"/>
-    <id>https://aimatome.gamelab.website/#19bfd45a2ee3</id>
-    <updated>2026-12-08T11:37:51.000Z</updated>
-    <summary>Zenn ／ 個人の学習として、マイPCと個人アカウントだけで試しました。業務とは関係ありません。テストに使った氏名や連絡先は、すべて架空です。 マイPCに、AIの会議室「AI-Team」を作りました。メンバーは4人。マイPCの中で動くローカルAIが1人、クラウドのAIが3人です。一度頼むと、4人が役割を分けて話し合い、案を出して…</summary>
-  </entry>
-  <entry>
-    <title>半年お蔵入りの管理アプリを Muse × TimeTree-MCP × Tailscale で1週間で爆速化した話</title>
-    <link href="https://qiita.com/sinzy0925/items/1d2f3d6a8b85f93c5620"/>
-    <id>https://aimatome.gamelab.website/#10f69fefbd42</id>
-    <updated>2026-12-08T11:35:55.000Z</updated>
-    <summary>Qiita ／ はじめに ガラス教室を営む友人のために作った業務管理システムが、半年間お蔵入りしていました。理由は単純で、ITオタク仕様で作りすぎて、ITが苦手な友人が絶対に使えない代物だったからです。 それを2026年12月2日から約1週間で作り直し、登録作業を 4分10秒 → 15秒...</summary>
-  </entry>
-  <entry>
     <title>AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された</title>
     <link href="https://zenn.dev/daimo0120/articles/ea7292045ddd0b"/>
     <id>https://aimatome.gamelab.website/#39c699a6db74</id>
@@ -167,13 +139,6 @@
     <id>https://aimatome.gamelab.website/#3dab12f79981</id>
     <updated>2026-12-08T11:20:07.000Z</updated>
     <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>AIロボ、世界シェア3割 半導体、防衛も重点支援 30年へ成長戦略計画：ニュース</title>
-    <link href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3YklqLUVVN3BoOVNzTlh1RXdyemp4aGVYeEhlTlNuQlNwNGlIenJwTzVMc2xIWGs3cm5KWjE5X0xjMzFBcEpCMVFidWQ2ZzBBbkNOTUtKcU5mZUs0TWU0?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c419169af538</id>
-    <updated>2026-12-08T11:20:00.000Z</updated>
-    <summary>中日BIZナビ</summary>
   </entry>
   <entry>
     <title>展示で使える音声会話AIのお手軽な作り方</title>
@@ -246,6 +211,13 @@
     <summary>ASCII.jp ／ SwitchBotの新型スマートリモコン「ハブ4」がAmazonで予約受付中。価格は22,424円で、2027年1月9日発売予定。AI音声操作に対応し、普段の言葉から意図をくみ取ってくれる。スマートスピーカーも不要なので、本体に直接話しかけて家電を操作できる。</summary>
   </entry>
   <entry>
+    <title>【登録不要・8つの質問】社員の生成AI利用で情報漏えいにつながる弱点を無料で点検できる「AI利用リスク診断」を公開｜株式会社ネクストスケール</title>
+    <link href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tWm9uY1VmOHVWQUVTSC1GdkY3UTZBR29oN0dyTnV5NS1qSXE1YzN3cTM2WVFHY3NCNlVCNXNNbVFnbm8wd1BLaGE4bW9NLVZSUm5WRDNzNA?oc=5"/>
+    <id>https://aimatome.gamelab.website/#de7e71fcb34b</id>
+    <updated>2026-12-08T10:39:48.000Z</updated>
+    <summary>松山経済新聞</summary>
+  </entry>
+  <entry>
     <title>中国ミニマックスなど、国産半導体で高性能AI 脱エヌビディア依存めざす</title>
     <link href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYnhCbFhkM1JaSGZvdmZ0bUhSU3ZGSkZBUVdtQlludWR5VlE3OVNyN0pwU1kzN0RfYUJDY1dWbHVIV0podkhHZnNXTWNjbzlVai14dXJiS1RrY2pTVC0yTVVUa2trZ1dNdkJtNQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#ea6c90f1de57</id>
@@ -274,11 +246,11 @@
     <summary>Yahoo!ニュース</summary>
   </entry>
   <entry>
-    <title>レスコ、ispecと精神科病院向け生成AI搭載クラウド電子カルテ新版 退院サマリー作成時間最大94％削減</title>
-    <link href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5BU2JjTTV0ZVZ2Rndnb09icGtKdTlWbFNBMWFGTnR2VVpEMmpMNEhZTGRjY3pkZGNXSjRzdG1qNkZiMHlISHpJdnEtN0JNdU42TkVxTDhWZjIxR1dhRkNFRE1uZ1BjdjF5cHc1VlFNSQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#fefaf1f3e341</id>
-    <updated>2026-12-08T10:25:27.000Z</updated>
-    <summary>医療テックニュース</summary>
+    <title>OCI Cacheで生成AIアプリケーション向けのセマンティック・キャッシュを構築</title>
+    <link href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUxER3hFTmR4YU0xT3dCM1lRTWp0ME14SVJsOXRlZ2ZJUldSUHpwYVctRFotVk9JVWp2QzVaRU1yYWR6bnlXRU5BZlEtY3ZNOEpUOE9aMEdOUF9hVnZkTXhvRGE4RXhHcENGOXRGUXExeEVXNUE5Zm5aSGdCOVkyM3hINHFIMEltOE9oWk1WS2wyTVdt?oc=5"/>
+    <id>https://aimatome.gamelab.website/#0cf7bcec7864</id>
+    <updated>2026-12-08T10:26:20.000Z</updated>
+    <summary>Oracle Blogs</summary>
   </entry>
   <entry>
     <title>100章超の長編小説でLLMの文脈崩壊を防ぐ設計：状態台帳・マルチエージェント・段落Diff</title>
@@ -316,18 +288,32 @@
     <summary>Vietnam.vn</summary>
   </entry>
   <entry>
+    <title>NVIDIA、OpenAI、Microsoft、Notionが「相互運用可能なコンテキスト」ワーキンググループを設立、4大AIエージェント標準の推進で提携</title>
+    <link href="https://news.google.com/rss/articles/CBMiekFVX3lxTE4ySEVqaUJmaV9XUWl2ZXZWUDQzOVVYd0RtV0VhdzBzRVF4eURUV0MyWDdxRnd2V0RyaU90UzdkclBOdkxxdlAtVG10cnJlNFNPbUtVLV9JWERHUFhsd29wUmhpcVdQOWJlN1lkZ0ZIMDBoc3JxaWhzTUxn?oc=5"/>
+    <id>https://aimatome.gamelab.website/#9429d26f8df9</id>
+    <updated>2026-12-08T10:05:04.000Z</updated>
+    <summary>mashdigi.com</summary>
+  </entry>
+  <entry>
+    <title>レスコ、ispecと精神科病院向け生成AI搭載クラウド電子カルテ新版 退院サマリー作成時間最大94％削減</title>
+    <link href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5BU2JjTTV0ZVZ2Rndnb09icGtKdTlWbFNBMWFGTnR2VVpEMmpMNEhZTGRjY3pkZGNXSjRzdG1qNkZiMHlISHpJdnEtN0JNdU42TkVxTDhWZjIxR1dhRkNFRE1uZ1BjdjF5cHc1VlFNSQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#fefaf1f3e341</id>
+    <updated>2026-12-08T10:02:42.000Z</updated>
+    <summary>医療テックニュース</summary>
+  </entry>
+  <entry>
+    <title>次世代産業基盤の「その先」へ。AI・半導体・エネルギーの難題に迫る革新技術が集結 「nano tech」 来週開催</title>
+    <link href="https://news.google.com/rss/articles/CBMie0FVX3lxTE0wcTFicVFpQ0lGTENOYUo2bFhMWC1tMnY0UVQwTHRCZms2TWwxbGdRdHd0dlM5dnBndDNvYU1tT2swUmlUOXN4NUcyWWpCcUw3U2s5R25XT2xNcUNjbkZiR1M1QkZPYm9RQ2pyUGFQc1pOcy1nLVVoRnNRNA?oc=5"/>
+    <id>https://aimatome.gamelab.website/#d30dd757ca8b</id>
+    <updated>2026-12-08T10:00:26.000Z</updated>
+    <summary>ニコニコニュース</summary>
+  </entry>
+  <entry>
     <title>Jevエコシステム観察（第1回）：4日間の220事例から見える判断プリミティブ</title>
     <link href="https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report"/>
     <id>https://aimatome.gamelab.website/#36dd93823787</id>
     <updated>2026-12-08T10:00:12.000Z</updated>
     <summary>Zenn ／ この記事は EveryInfra ブログ からの転載です（原文が正本です）。 2026-09-15に、TypeSafe AIはSystem Oneシリーズ初のモデルであるJevをリリースしました。09-19の夜までに、jev-radarリポジトリに220件以上の事例を記録しました（プロジェクト、デモ、アイデアを含み、…</summary>
-  </entry>
-  <entry>
-    <title>ウェイトスペースプログラミングでLLMのオントロジー特化チューニングは可能なのか？</title>
-    <link href="https://zenn.dev/algomatic/articles/42903d4bcf6d4b"/>
-    <id>https://aimatome.gamelab.website/#feddb3a97a8c</id>
-    <updated>2026-12-08T10:00:06.000Z</updated>
-    <summary>Zenn ／ こんにちは、株式会社Algomaticの伊藤です。 今回は、Algomaticのアドベントカレンダー6日目の記事として、最近話題となっているウェイトスペースプログラミングの応用可能性について検証する記事を書きました。 近年、企業内の AI エージェントやデータ活用基盤の設計において、業務の概念構造を整理して定義する …</summary>
   </entry>
   <entry>
     <title>運動をサボったのか、できなかったのか。スマートウォッチがその違いを理解する時代が来るかも</title>
@@ -356,5 +342,19 @@
     <id>https://aimatome.gamelab.website/#a48866cfd165</id>
     <updated>2026-12-08T10:00:00.000Z</updated>
     <summary>TBS NEWS DIG</summary>
+  </entry>
+  <entry>
+    <title>「子どもに勝手にAIを使わせるな」、保護者がGoogleを集団提訴</title>
+    <link href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5GVDE0N3lVZDR4T1VHMlNSZnA4VlpfVFNjZUswNmdaTVBRbnFod1ZmMjJUbHZEbmk3SG1GaGplUjVvaXBOalYyZ0s1aDJyTDJhaC16Y2doNjNXcGRvcndQQ0RwdG1Hck13aVE0Q0hyT0c3Y0J3TlJEci1GVU9jdw?oc=5"/>
+    <id>https://aimatome.gamelab.website/#6012b72fe269</id>
+    <updated>2026-12-08T10:00:00.000Z</updated>
+    <summary>Gizmodo</summary>
+  </entry>
+  <entry>
+    <title>AI利用経験者の56％がおすすめの商品を質問、「ChatGPT」が最多</title>
+    <link href="https://k-tai.watch.impress.co.jp/docs/news/2162961.html"/>
+    <id>https://aimatome.gamelab.website/#1fc0a9cc054c</id>
+    <updated>2026-12-08T09:57:09.000Z</updated>
+    <summary>ケータイ Watch ／ MMD研究所は7日、「2026年商品・サービス選びにおけるAI利用実態調査」の結果を発表した。</summary>
   </entry>
 </feed>
