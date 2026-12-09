@@ -5,8 +5,99 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-09T23:00:32.664Z</updated>
+  <updated>2026-12-09T23:30:27.388Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>Claude Codeのpermissions設計 — allow/deny/askの実践的な書き分けと無人実行の守り方</title>
+    <link href="https://qiita.com/joinclass/items/edcea7b37ade74948019"/>
+    <id>https://aimatome.gamelab.website/#4772264d609d</id>
+    <updated>2026-12-09T23:30:08.000Z</updated>
+    <summary>Qiita ／ はじめに：AIが git push --force を実行した日 当社（合同会社ジョインクラス）では、Claude Code を launchd から無人で起動し、記事の作成・集計・開発タスクなどを自動で回しています。 その運用を始めたころ、筆者は大きな失敗をしました。A...</summary>
+  </entry>
+  <entry>
+    <title>WordPress更新前後の差分確認をAIでツール化した話</title>
+    <link href="https://qiita.com/haruyoshi_o/items/56d951d61b6ddc8218eb"/>
+    <id>https://aimatome.gamelab.website/#f12bf682e31b</id>
+    <updated>2026-12-09T23:28:57.000Z</updated>
+    <summary>Qiita ／ 今回は、WordPressの更新作業で行っている確認をもう少し効率化できないかと考え、AIを使って更新確認ツールを作ってみました。 WordPressの更新では、本体やプラグインのバージョンだけでなく、PHPの設定やプラグインの有効・無効なども確認する必要があります。これら...</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT APIで記事構成を自動化する：プロンプト設計とPython実装</title>
+    <link href="https://qiita.com/easyprofitguide/items/cd790320d7c1608420cb"/>
+    <id>https://aimatome.gamelab.website/#7332bf5cf172</id>
+    <updated>2026-12-09T23:25:40.000Z</updated>
+    <summary>Qiita ／ はじめに AIで記事を書くとき、いきなり本文を生成させると「それっぽいが中身が薄い文章」になりがちです。原因の多くは本文の生成品質ではなく、構成（アウトライン）の設計をAIに丸投げしていることにあります。 この記事では、ChatGPT API（OpenAI互換API）を使...</summary>
+  </entry>
+  <entry>
+    <title>AIガバナンスの複雑性は、数学でどこまで減らせるのか？-保証品質と選択の自由を維持するための観測・再検証・費用の数理-</title>
+    <link href="https://qiita.com/AI_Assurance/items/d2919808a09d18d0e102"/>
+    <id>https://aimatome.gamelab.website/#4ea3d5d722a4</id>
+    <updated>2026-12-09T23:24:23.000Z</updated>
+    <summary>Qiita ／ AIアシュアランスを支える数学と技術｜第3回／全7回 著者：株式会社AIアシュアランス AIの運用では、証拠や設定が増えるほど、何を確認し直せばよいかが分かりにくくなります。一方で、確認を省きすぎれば保証が弱まり、選択肢を狭めれば利用者の自由が失われます。私たちが本研究で扱...</summary>
+  </entry>
+  <entry>
+    <title>Google、特化型AIエージェント「Minis」発表 Gemini agentの世界展開も開始</title>
+    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XY2hnYjduNUo4RWg2SjdkTVFFclJkSE5oNldMS2FjMVdIaDJRV3EwQTNJZXQ5cmx3T0Ridi1Ra3AzRVhKemtUdmM1MHFXRUg5bjdrNE5uMXBDYUNlZGFuRG1DbHRaLWNa?oc=5"/>
+    <id>https://aimatome.gamelab.website/#affd7934d7cb</id>
+    <updated>2026-12-09T23:20:30.000Z</updated>
+    <summary>マイナビニュース</summary>
+  </entry>
+  <entry>
+    <title>AIが刷新したセキュリティ専門家に求められる4つのスキル</title>
+    <link href="https://japan.zdnet.com/article/35256102/"/>
+    <id>https://aimatome.gamelab.website/#59a487fa89f9</id>
+    <updated>2026-12-09T23:19:00.000Z</updated>
+    <summary>ZDNET Japan ／ サイバーセキュリティ分野で成功を収めることは、これまで決して容易ではなかったが、AIの台頭により、その難易度はさらに高まっている。</summary>
+  </entry>
+  <entry>
+    <title>大企業と戦う中小企業の武器に――AIエージェント活用術</title>
+    <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Yml2T0RJTFNRTkpsS2RLdVhiM19mcWdDWlhjRi1oMzRpajZJWlFlTmR1d1ZsSGtUMFo1c2tXUTE0c3VlLTRvTFJudDgxWUZzTW5IbEd5eEJoQQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#41f7ab2fd094</id>
+    <updated>2026-12-09T23:19:00.000Z</updated>
+    <summary>Forbes JAPAN</summary>
+  </entry>
+  <entry>
+    <title>【第27回】AI時代に必要な「問いを立てる力」とは？ ― 正解を探す力から、課題を発見する力へ｜佐々木康仁</title>
+    <link href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ta1NVMDNYcDJIYXNsMFRqc01fQXBaRXBEdnN3VmlVLUtJVjVkbXdYam9FZUp1MmoybTh1X1Z0eE9Ic1VnN1pOUkNGX3I3VVNxYW1JR0pMSk5jajFlaWFldVVCS0pTSzhZQl9EdktYQQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#1f85a4836998</id>
+    <updated>2026-12-09T23:02:59.000Z</updated>
+    <summary>JIJICO</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、ChatGPTエージェント「Dots」で発信電話機能をテスト - Investing.com</title>
+    <link href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1IcEQtYm9VRmg5bFl1ckxra2FPWDNhdGY1cFphaEtPc2RPeEVjdmxnbmM5OS1oN0lqRmg4NVNaNnlFLTdHT29hLUpuZFRtbHBXWWdMRjBNeGZjaUwwMmF5NzJVWTdoSlVEUUVRMkVXYlc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#98a42f74b4d9</id>
+    <updated>2026-12-09T23:02:00.000Z</updated>
+    <summary>Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</summary>
+  </entry>
+  <entry>
+    <title>生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職</title>
+    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MSURkckpNRWQwbDBmNUdNcHU0MkRuUDB2a255MlUtTzEwTnkxSllWcE9fV3JLOVN2clllYlI4X1oxSDA2OHF2Z3Q1Rll5a3NybHp2SkkwRzRGajJvQVF1MFQ2ZXV3d1R2?oc=5"/>
+    <id>https://aimatome.gamelab.website/#b7102d2ba50a</id>
+    <updated>2026-12-09T23:00:40.000Z</updated>
+    <summary>福島民友新聞社</summary>
+  </entry>
+  <entry>
+    <title>AIが成功するほど、IT部門の評価が下がる？ IDCが示す新たな評価軸</title>
+    <link href="https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html"/>
+    <id>https://aimatome.gamelab.website/#368c6cc8358a</id>
+    <updated>2026-12-09T23:00:00.000Z</updated>
+    <summary>ITmedia AI+ ／ AIの利用が増えるほど、費用は予算を超える。IDCは、2029年までに大企業のIT部門トップの4割が予算順守ではなく「AIの単位経済性」で評価されるようになると予測する。取締役会から成果1件当たりのコストの説明を求められる前に、IT部門が取るべき4つの行動とは。</summary>
+  </entry>
+  <entry>
+    <title>AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題</title>
+    <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"/>
+    <id>https://aimatome.gamelab.website/#b5b7ffb50c36</id>
+    <updated>2026-12-09T23:00:00.000Z</updated>
+    <summary>ITmedia AI+ ／ Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。</summary>
+  </entry>
+  <entry>
+    <title>AIが生成したUIで事故が起きたら誰の責任か？ 開発スピードを落とさない「5者分担」の設計論 (1/3)|DeveloperZine</title>
+    <link href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE03T2ZnZFhyMzJ3Zlh4UElsLVNlelRuTTljRXlHSzhwTTlMRVp5ZldIMzRRYlk1SnJ6QUJRSDNmZXczNGZ3TGVRbnNTRkw2Nk5rQmc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#99f3288a59ae</id>
+    <updated>2026-12-09T23:00:00.000Z</updated>
+    <summary>CodeZine</summary>
+  </entry>
   <entry>
     <title>AIエージェントによる自動決済「Agentic Payment」の検証開始――三菱UFJ銀行がNE・大塚商会と2027年3月に実証実験</title>
     <link href="https://news.google.com/rss/articles/CBMirwFBVV95cUxORjFNWDNJU3dvbjZZSEwxZmhpMXBlbWpZTG5DazFQcGRqS2kxSC1LLUNtQUtscDZuUE9wU2pqSGphdEs2WlJKVG1peFFuRHp5eVA3c0FzTHhyRE00Ym0tY1FyTEw4UVhSRGJKR3NOclJQeXZoRWt4c09uc2t1NzgtNlZKS3NYejhPTzlxUnZmSlBMaldKOTBhd1NjdEVvdjQ3ektFWUtKdUttN3lxci1n0gG0AUFVX3lxTFBpQmlfMG1BWjFSVkIyR1VnNFVEY19YQ0hXRXA1UEhHTTM3dkFieVZoVG5xbkFDQUxkUVdpenNZZ0NwNHlPV1c5YTB2RDFvaTRPTkVlSnlLcm9yVk9sZ2xzazRWS29pamJ5UlJjRXI0WFpMMjBxWTdxRUJFOHloQnU1czJMY2RwTHphZms0OGxxSEJodGE2VjVTdXNUbks3amNvQ3VVQUdzZmVZVzRRV1hvLWhrdQ?oc=5"/>
@@ -22,25 +113,11 @@
     <summary>ITmedia AI+ ／ Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向け…</summary>
   </entry>
   <entry>
-    <title>【GitHub日報】AI小規模オフィスdontbemichael、セルフホスト型職探しDossierが初登場 — 2026-12-10</title>
-    <link href="https://qiita.com/Git_Dayori/items/bde2b34ba6d5b4f2a6b2"/>
-    <id>https://aimatome.gamelab.website/#aefda8896ce3</id>
-    <updated>2026-12-09T22:31:26.000Z</updated>
-    <summary>Qiita ／ GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。 🆕 初登場（First Timers） 今日初めてトレンド入りしたリポジトリ。 agentvivekkumar/dontbemichael — ⭐ 1,19...</summary>
-  </entry>
-  <entry>
     <title>ブロードコム、売上高見通しが市場予想超え ＡＩ半導体需要堅調</title>
     <link href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPREdxc3gtQzJ5RndURkkyT2xCYnBObHlCM01RQXdXWmRVY05EeHFDd0lxZWgtR3BoZUdnVm5ncnUwNnNlLTJ2UUZodUlaTlM2MUM0MmRjTkRIeTgwZTVqWC1yZ0JoaTdxUzI4TERidWFvSG05WVNCc2tTcm12QnJPNVR2VzJlbENsZ1BhQXRzQ3gtUQ?oc=5"/>
     <id>https://aimatome.gamelab.website/#227466c6ac41</id>
     <updated>2026-12-09T22:27:43.000Z</updated>
     <summary>Reuters</summary>
-  </entry>
-  <entry>
-    <title>生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職</title>
-    <link href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE80MHFoQXJXSkVBVTd6VW8zbnY2b0hQdWNlbTAwUkQ5UThBamljRXVlajFpWEVoWGhjaDhLc0pTQU1BaUtadDJiNG5Ybw?oc=5"/>
-    <id>https://aimatome.gamelab.website/#b7102d2ba50a</id>
-    <updated>2026-12-09T22:26:09.000Z</updated>
-    <summary>47NEWS</summary>
   </entry>
   <entry>
     <title>Google、「Gemini agent」を世界の企業に提供 AIの同僚「minis」追加、Claudeも選択可</title>
@@ -78,25 +155,11 @@
     <summary>CNET Japan ／ OpenAIは12月8日、訓練中の研究用AIモデルが、自分の未完成の回答を学習に使わないよう求めた事例を発表した。モデルは、自分の行動から将来のAIが何を学ぶかまで考えていた。</summary>
   </entry>
   <entry>
-    <title>Azure Portal の作成画面に「それ、消せないよ」と警告を出すツールを作ったよ</title>
-    <link href="https://qiita.com/KoheiKushida/items/aa8e3a2fd6c27c6c7c70"/>
-    <id>https://aimatome.gamelab.website/#804caadb3c86</id>
-    <updated>2026-12-09T22:08:40.000Z</updated>
-    <summary>Qiita ／ 1.はじめに Azure Portal で作ったサービスが、削除できず、しばらく課金が続く。 そんなことが、身近でありました。1 「このサービス、作ったあとに、消せないって知ってた？」 Azure は、サービスが多くて、仕様もよく変わります。 MCP2 や Azure...</summary>
-  </entry>
-  <entry>
-    <title>シンギュラリティ、始めました。― 生成AIを4年使ってきたエンジニアが予見する「大淘汰時代」</title>
-    <link href="https://qiita.com/koutaro_arase/items/3e6d3eea99beae28db44"/>
-    <id>https://aimatome.gamelab.website/#70944942b943</id>
-    <updated>2026-12-09T22:08:32.000Z</updated>
-    <summary>Qiita ／ はじめに 「シンギュラリティ」という言葉は、数年前まで都市伝説のような扱いでした。 再生数を稼ぎたいYouTuberがネタにする、エンタメ寄りのキーワードにすぎなかったのです。 ところが今は、生成AIを開発している企業のトップが自らこの言葉を口にしています。 いわゆる一次...</summary>
-  </entry>
-  <entry>
-    <title>PromptからHarnessへ：AIの性能はPromptだけでは決まらない</title>
-    <link href="https://qiita.com/Ian_C/items/de17c3e31f18b4a9a6ab"/>
-    <id>https://aimatome.gamelab.website/#30837c97c160</id>
-    <updated>2026-12-09T22:08:29.000Z</updated>
-    <summary>Qiita ／ はじめに AIを使って開発していると、こんな経験はないでしょうか。 同じことを何度もAIに指摘している。 新しいセッションを開くたびに、プロジェクトの背景を説明している。 実装はできているのに、既存の設計方針に沿っていない。 テストを実行していないのに、実装が完了したと...</summary>
+    <title>Andon Labsのアクセル・バックルンド氏：AIエージェントは今や実業を運営するが、慎重すぎて儲けられない</title>
+    <link href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSmpmQnhqek5lRnc0YmVSbjduTDNqQ2ViRmRwbHhoNUhEQzlmU2xBczM2SmQyTi01T25CcjhVODh4Zm5YQ29HSVp1cE1RUVdsRXU1SmpHd1RjUQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#d2c85a051e94</id>
+    <updated>2026-12-09T22:08:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
     <title>米ブロードコム、AI半導体売上高245%増で市場予想上回る それでも株価が伸び悩むAI支出への懐疑論</title>
@@ -118,13 +181,6 @@
     <id>https://aimatome.gamelab.website/#7b19e8a309e8</id>
     <updated>2026-12-09T22:02:00.000Z</updated>
     <summary>日経クロステック ／ 衣料品通販サイト「ZOZOTOWN」を手掛けるZOZOが、システム開発への生成AI（人工知能）活用を進めている。米アンソロピックの「Claude Code」をはじめとする開発向けAIエージェントを、ZOZO及びグループ内の対象企業に所属するエンジニア全員が使用できる体制を整備した。</summary>
-  </entry>
-  <entry>
-    <title>CanvaがAIアシスタント「Cora」を発表、十数種類のエージェントを1つに統合しコストを90％以上削減―無料プランにも順次展開</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jcVQ0TWV0OURfQkZidjVNbVRZQ3JXZzlTb3RsOU45TS1KVk9zV3BJbFFRLXRVekFubGZlb0Npa2tkcDZOWWEzOHl1VTRjbHZiMDJ6MDlHT242bng3LVpueTVSOEkzczFB?oc=5"/>
-    <id>https://aimatome.gamelab.website/#998d28af839a</id>
-    <updated>2026-12-09T22:00:03.000Z</updated>
-    <summary>GameBusiness.jp</summary>
   </entry>
   <entry>
     <title>アンドドット、Anthropicの「Mythos（ミュトス）」の利用権を取得し、顧客の脆弱性診断を開始</title>
@@ -211,6 +267,13 @@
     <summary>ASCII.jp ／ 人類絶滅のシナリオまで描いた2025年の報告書『AI 2027』は、「フィクションの作品だ」と批判された。だがMITテクノロジーレビューの分析では、AI研究機関の売上高や電力消費、ハッキング能力などの予測はおおむね正しかった。的確さを欠いたのは、社会への影響の予測だ。</summary>
   </entry>
   <entry>
+    <title>AWS CFO「AI投資資金は3年内に回収」…6,000億ドル受注残高でバブル論に反論</title>
+    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1GQV9wOGR0UUdvQXBERDlKcWVpdEpyQkZfajR2NUZBY09WQ2s5RTFwS0hkdEhiaDVrWnROQWpmaENhcHhydUNwTzduSFdabHdDc2hTNjAyODhYNGhKa2g0Q01sOUNRbzVzVlFfbDl5cDZic2Jv?oc=5"/>
+    <id>https://aimatome.gamelab.website/#d798a05e3c06</id>
+    <updated>2026-12-09T21:55:00.000Z</updated>
+    <summary>BigGo ファイナンス</summary>
+  </entry>
+  <entry>
     <title>DealerCopilot、AIを活用したサービス受付部門向けツールの拡充に向け500万ドルのシード資金を調達</title>
     <link href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOdG9uTFplX2lULV9wZWpjZWFWNTA4NkZBeE1LYUFqTnNXNjhRWXBTbW5tTlhoUWZTR3EtRjl0YU9Wa1FiVHRCMVQyTjRTQXZKaHJSTFBiMTE3NmdaWXdfR0xuMUdEbjZKWWVrOEtvUzdTQ2Jya0w1ekM0cVJSZDlPVXVicDJoMm1zSGRkTG1n?oc=5"/>
     <id>https://aimatome.gamelab.website/#8f211e7ceef0</id>
@@ -293,68 +356,5 @@
     <id>https://aimatome.gamelab.website/#c8b8070bb338</id>
     <updated>2026-12-09T21:08:00.000Z</updated>
     <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>セミAI、半導体の不良原因をAI分析 7社と実証</title>
-    <link href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1ZtMDJka284LWg3d1YwUlBHNDM0UzgwVEtGWDVmZTI5UVFxTmZVMkw1LTRSUkcyTlBhSGJ1dlFXSkxnMkZoQnhRN2FIMVZLYVY0OWY2Wi03ZGFWWHNidDFzNjFkQ2s0ZlV0dkVtcXAzd0VtYl80SzZCM3gzY3R1T01QR2xWeXluRjdaVDh3SGlFYzFSLWfSAZYBQVVfeXFMUENWbTAyZGtvOC1oN3dWMFJQRzQzNFM4MFRLRlg1ZmUyOVFRcU5mVTJMNS00UlJHMk5QYUhidXZRV0pMZzJGaEJ4UTdhSDFWS2FWNDlmNlotN2RhVlhzYnQxczYxZENrNGZVdHZFbXFwM3dFbWJfNEs2QjN4M2N0dU9NUEdsVnl5bkY3WlQ4d0hpRWMxUi1n?oc=5"/>
-    <id>https://aimatome.gamelab.website/#ef3cb0ef4e19</id>
-    <updated>2026-12-09T21:01:00.000Z</updated>
-    <summary>Chosunbiz</summary>
-  </entry>
-  <entry>
-    <title>アンソロピックの「技術革新」がAIインフラ投資家のシナリオを狂わせる…半導体メモリー価格も下落</title>
-    <link href="https://www.businessinsider.jp/article/2612-anthropic-efficiency-gains-doubt-ai-spending-boom-compute-multiplier/"/>
-    <id>https://aimatome.gamelab.website/#4dcd929077c3</id>
-    <updated>2026-12-09T21:00:00.000Z</updated>
-    <summary>Business Insider Japan ／ アンソロピックがIPO提出書類で言及した「コンピュート・マルチプライヤー」。これが、AIブームに打撃を与えるのではないかという懸念が金融市場に広がっています。</summary>
-  </entry>
-  <entry>
-    <title>荷待ち・荷役時間の削減に向けたAIエージェントを考える【第3回】</title>
-    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1lRzBTTWczdXJOTUg3VUQ4bTZaSHJrdnBrV0Ixb1hzZzhiTXFWak9vekhOdXZMWlc0WC1WZU5EanlDTFktR0twOHBocjQ5czllWXYzTWducDZvZnAyRi1WUWV4MGhpZFFoaWZQV0dNWkJJeVFKbHc?oc=5"/>
-    <id>https://aimatome.gamelab.website/#f63b9c62e4ea</id>
-    <updated>2026-12-09T21:00:00.000Z</updated>
-    <summary>デジタルクロス</summary>
-  </entry>
-  <entry>
-    <title>OpenAIが示すAI時代のサイバー防御、「Daybreak」で脆弱性の発見から修正まで自動化へ</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4Nm5uUXh4ZlF2aHJMNUJpSktkYzlKVXlrSkNMdnlaUi1qMWMzU01ZOUc3NmhhMWFWTHphb1pIeFZBdFc3VEVWUWdGcmE5bzFxWVBOMjFzZ3loMFBacDhfYlVNR1plSHBJ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#15290832c7e7</id>
-    <updated>2026-12-09T21:00:00.000Z</updated>
-    <summary>マイナビニュース</summary>
-  </entry>
-  <entry>
-    <title>AWSのCFO「AI需要は本物…サーバー・半導体投資は3年内に回収」</title>
-    <link href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQN2dnMWdMQXZxVURaaW9EX3ZqYlRWQ1lTQTlVWDN2TnBDZ1BzWVYyandjLUdfX2dVOU9oeHVfNDJOTDlfdUZMc3pfU3daUUFwWllLeTctLUMwVENMOFVSOWtSTkVZbE9SQXVSTE5LbVY4WC05T243bUp5eDJFSHFpcw?oc=5"/>
-    <id>https://aimatome.gamelab.website/#fde27ea51000</id>
-    <updated>2026-12-09T21:00:00.000Z</updated>
-    <summary>조선일보</summary>
-  </entry>
-  <entry>
-    <title>政府、国産AI半導体の公共調達を拡大 2030年までに100の公共機関導入へ</title>
-    <link href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUGw2VGVzaEluUHRKTGduVXlpNGpFUUFwR0lnREFXcGdiZkdWbGwtaFFXMzdfNzNEeXdsYXd0Nml1RndhVHhKY2pzbEhiU1BlUUhzR3JRT09pX0lVbkpVYzZqQ3hxTmhlX3JHdFdjODQ5OG1Vc2V5aTRfYWhhb1VxakJ3RUU5NV9GcF9ZN1RxOXVtN2pGQTNqbEF4UWdIZlg2bU1Jb29QOVlPd3EzZ1NNZGxoUkRfQ19lbmU2U1VuMGtLczJKaWE5RFdtemhtYWdSTUZoTTdB?oc=5"/>
-    <id>https://aimatome.gamelab.website/#43d923ea7c89</id>
-    <updated>2026-12-09T21:00:00.000Z</updated>
-    <summary>디지털투데이</summary>
-  </entry>
-  <entry>
-    <title>富士通がフルスクラッチの国産LLM「PHOTON 35B A3B」Google Gemma 4を21種で上回る</title>
-    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE51UlkzeWVweUk0b25qNlVqcGVFVVlfdlZlNmJmTTRxLWd6RFQ4VTFDcHVRa1djQldWMExmYnktUkZuRzlVbVJzQlR5VmJodDlOQU04?oc=5"/>
-    <id>https://aimatome.gamelab.website/#ac1a5f67dde8</id>
-    <updated>2026-12-09T20:58:26.000Z</updated>
-    <summary>ビジネス+IT</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、ChatGPTに警告表示・チャット強制終了・24時間のアカウント停止を導入 暴力防止策を強化</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9aNFhwWkpPNXJrSkY1a0tVNGtCMk0zZi1JNzlCcC0yM2JkZlJRdmt5X2hTRld1cm5UNzVFaWJ1a1MxaWNrMENqUkI0dmxzNEJ1SDBSeUhIYkpycTRTOHctQTA4aF9xWlhTNFZhMFpUdG1jQ0sy?oc=5"/>
-    <id>https://aimatome.gamelab.website/#befabc61fd04</id>
-    <updated>2026-12-09T20:55:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>スマートバンク、「日本初」AI専用プリペイドカード「ワンバンク AIカード」開始</title>
-    <link href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mWmRwanJuYW1SMEh2NEROdGQ5dzEzdTJPQjB1cDgwRktCT3g5MlFCWnhvSUFzNmo0cVF4RE80YjIxTU1NUTFQSzJia1hiTVE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#d1d4ad4ec00a</id>
-    <updated>2026-12-09T20:33:24.000Z</updated>
-    <summary>ビジネス+IT</summary>
   </entry>
 </feed>
