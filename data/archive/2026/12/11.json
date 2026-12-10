@@ -1,5 +1,45 @@
 [
  {
+  "id": "689920a65b99",
+  "title": "複数のAIが同じファイルを編集中でも、自分の1行だけをGitコミットする方法",
+  "url": "https://qiita.com/freefreefree1222/items/c77d060fb602247aa814",
+  "source": "Qiita",
+  "summary": "想定環境 Git 2.x シェル: bash / zsh（macOS・Linux） 状況: 複数のAIセッションが、1つの作業ツリーを共有して並行作業している 例で使うファイル: docs/index.md（共有の索引ファイル。パスは説明用） 起きたこと 自社の作業...",
+  "publishedAt": "2026-12-10T17:00:39.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c2a85b7c7994",
+  "title": "Orca Bots + Antigravity で自分の分身を作ってみる⓪ 〜全体像と構成要素〜",
+  "url": "https://qiita.com/itakosu55/items/0ff7ebe0904ff851184e",
+  "source": "Qiita",
+  "summary": "こんにちは、いたこすです。GDG on Campus Osaka の前代表で、Web アプリ開発やイベント運営をやってます。(実は技術記事を書くのは今回が初めてになります) この連載では、普段自分が使っている連絡ツールや予定・資料を AI からも参照できるようにして、タスク...",
+  "publishedAt": "2026-12-10T16:58:11.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a808f5e44281",
+  "title": "SRT字幕・Excel(.xlsx)・i18n JSON/YAML の数式とタイムコードを1文字も壊さずにAI翻訳する決定論的パイプライン設計",
+  "url": "https://qiita.com/hugo12358/items/26ab9e7f3e3c26e5e165",
+  "source": "Qiita",
+  "summary": "字幕ファイル（.srt / .vtt）、多言語アプリの i18n JSON / YAML / .po、あるいは社内見積書の .xlsx をそのまま LLM に投げて翻訳すると、ほぼ確実に次の事故が起きます。 SRT のタイムコードズレ・キュー結合: 00:14:22,1...",
+  "publishedAt": "2026-12-10T16:54:36.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "a5b9e5f20db3",
   "title": "Claude CodeのPro、Max、Ultraプランにおける利用上限の仕組み",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczNVaklTT0g0anREWjF3N29vRW5yNjNoVDJ2dklkaThLYmpnam5XeTJWMWs5WUJTX1p5VEp6Zk41c3dsNjd6azAxUWEycTZhMkowTG5qMjhQTkZjNDFubmlwZld4NmFsdFFmOWVqcUw0WGZTX1BKRWZkR01ZZmpPTHI4LUVRRkdGYkE?oc=5",
@@ -142,6 +182,33 @@
   "categories": [
    "product",
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "61d0d43e7d89",
+  "title": "HPのAI複合機、手書きメモからプレスリリースまで作成",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOURNV0MwVHl4c1ZFb0kzb2pEanNOTWY4Z3h2V1Y1R19ZeE9Cb05lSEhGV2tBUjRQYXVScVAzcUMxXzJvdmtObjlrVWVVV013cXhqUTMzN3NXRC02aUtlNTEtNy1fUTRlUFV0c2stQUt0U0RnOEUtNU1EOTl3RkVuVw?oc=5",
+  "source": "조선일보",
+  "summary": "",
+  "publishedAt": "2026-12-10T15:34:00.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8ad2b42e13a8",
+  "title": "ブロードコム、第4四半期AI半導体売上高245％急増",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUC1HSnYwVE9VSHRVSXFZS3ctQnppd0s0c042VGhPemtDTlF3UmJMbU10Y2lHLWhnVXU4eW9jLUNZeU9XbzVPeDhNU3o5U0FkQlNYTk5YY19FV1RVaFJ4UU1JYzBxSl93Xzc5bkxadE1hR193MW1lOGFxbHQ1UHZLQg?oc=5",
+  "source": "조선일보",
+  "summary": "",
+  "publishedAt": "2026-12-10T15:34:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
   ],
   "isPR": false
  },
