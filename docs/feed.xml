@@ -5,35 +5,49 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-12T04:00:34.366Z</updated>
+  <updated>2026-12-12T04:30:25.288Z</updated>
   <author><name>AI matomechatter</name></author>
   <entry>
-    <title>AIバックエンドネットワークの世界(MRC*SRv6)をCMLで試してみる</title>
-    <link href="https://qiita.com/smorisug/items/e8138404cad40eb71276"/>
-    <id>https://aimatome.gamelab.website/#e26bddc9b043</id>
-    <updated>2026-12-12T03:56:20.000Z</updated>
-    <summary>Qiita ／ 免責事項 本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本We...</summary>
+    <title>Gemini 4 キャッシュ料金変更：書き込み1.25倍と読み取り95%割引</title>
+    <link href="https://qiita.com/picnic/items/e53eedaf0193e16fca1c"/>
+    <id>https://aimatome.gamelab.website/#b647dc273789</id>
+    <updated>2026-12-12T04:29:31.000Z</updated>
+    <summary>Qiita ／ はじめに 2026年12月11日の Gemini API リリースノートで、Gemini 4 全モデルのプロンプトキャッシュ（コンテキストキャッシュ）の料金と仕様の変更が予告されました。適用日は 2027年1月12日 です。 ポイントは次の3つです。 キャッシュ書き込...</summary>
   </entry>
   <entry>
-    <title>Claude Code のサブエージェント振り分け術：読む所は Haiku／Sonnet、考える所は Opus max【Muse交換ノート】</title>
-    <link href="https://qiita.com/mii2026/items/0dd97f5bb71ce2ed09fb"/>
-    <id>https://aimatome.gamelab.website/#36e4f18ddfe6</id>
-    <updated>2026-12-12T03:51:28.000Z</updated>
-    <summary>Qiita ／ 要約3行 Claude Code（AI によるコーディング支援ツール）では、ユーザーがサブエージェントの定義ファイル（.claude/agents）に model と effort を書くと、節ごとに担当モデル（Claude のモデルで、安い順に Haiku／Sonne...</summary>
+    <title>Claude Code v2.1.346の破壊的変更まとめ｜サンドボックスとCI対応</title>
+    <link href="https://qiita.com/picnic/items/2c7b5d0ef4bd54324475"/>
+    <id>https://aimatome.gamelab.website/#01d67b920701</id>
+    <updated>2026-12-12T04:28:19.000Z</updated>
+    <summary>Qiita ／ はじめに Claude Code v2.1.346 には、サンドボックスと CLI の挙動に関する破壊的変更が含まれています。CI や自動化スクリプトに組み込んでいる場合、更新後に動き方が変わる可能性があります。 主な変更は次の3つです。 Linux のサンドボックスが...</summary>
   </entry>
   <entry>
-    <title>AIの「テスト全部通りました」を信じてよいか、アプリを219通りに壊して確かめた</title>
-    <link href="https://qiita.com/Nobalto/items/269ce97dbdc1083d2cd5"/>
-    <id>https://aimatome.gamelab.website/#dd456607bc6d</id>
-    <updated>2026-12-12T03:46:47.000Z</updated>
-    <summary>Qiita ／ はじめに AI にテストを書いてもらうと、「すべてのテストが通りました」と返ってきます。 でも、そのテストは、アプリが壊れたときに気づけるのでしょうか。 Qiita で読んだ AI「テスト通りました」← これ､本当？ という記事がおもしろかったので、自分のアプリで試しまし...</summary>
+    <title>【Qiitaアドベントカレンダー2026 Day 11】型システムと静的解析はAIのガードレール</title>
+    <link href="https://qiita.com/k4nd4/items/3c6f1fdd031a36229356"/>
+    <id>https://aimatome.gamelab.website/#3f0d9846c24a</id>
+    <updated>2026-12-12T04:28:02.000Z</updated>
+    <summary>Qiita ／ はじめに この記事は、全25日間にわたってお届けするアドベントカレンダーの Day 11 の記事です。 このアドベントカレンダーにおける記事の執筆方針はAIとの音声インタビューでアドベントカレンダーを走り切る #ひとりアドベントカレンダー - Qiitaを参照ください...</summary>
   </entry>
   <entry>
-    <title>paiza.ioでrust その32</title>
-    <link href="https://qiita.com/ohisama@github/items/67b07b85ec2c0ee0ac4f"/>
-    <id>https://aimatome.gamelab.website/#f72b92a9f9fd</id>
-    <updated>2026-12-12T03:36:50.000Z</updated>
-    <summary>Qiita ／ 概要 paiza.ioでrustやってみた。 AIに聞いてみた。 テトリス サンプルコード use std::time::{SystemTime, UNIX_EPOCH}; const WIDTH: usize = 10; const HEIGHT: usize = ...</summary>
+    <title>Claude Compliance APIでプロジェクトとファイルの削除が可能に</title>
+    <link href="https://qiita.com/picnic/items/f5d5f036cb401d659bc6"/>
+    <id>https://aimatome.gamelab.website/#79db3c8efd16</id>
+    <updated>2026-12-12T04:27:06.000Z</updated>
+    <summary>Qiita ／ はじめに 2026年12月11日のリリースノートで、Anthropicの Compliance API に関する変更が案内されました。新しいプロジェクト機能（new projects experience）のプロジェクトとファイルを、Compliance APIで削除でき...</summary>
+  </entry>
+  <entry>
+    <title>NVIDIAのGPU、レンタル価格が最大40％下落 AI半導体「供給過剰」なぜ起きた？（ITmedia ビジネスオンライン）</title>
+    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1ycnE0TG5vaTUtMVcwQlhPWGR1WGlidC1qSV9Yc1Bydm5wdWd5LVludEdzMGJheUk4V01HaGE0ZVRGR1Z6YnIzR3ZvZXB1cFNnTDVfY1hxNFdTTkpGMWg1SWV0dmtHYnp5QVZLRW9QYXlGbWpKMlF2VVBhY0pqTW8?oc=5"/>
+    <id>https://aimatome.gamelab.website/#0aaa2eb8ae24</id>
+    <updated>2026-12-12T04:12:59.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
+  </entry>
+  <entry>
+    <title>マイクロソフトは11人のエンジニアチームと共にAI Copilot Coworkを開発し、フォーチュン500企業の約80%を惹きつけた。</title>
+    <link href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVBjb1FfSXUwZndHVk1GYjJJRjFiZXdxU0M0RmhJcWlyWkI0VlZZeHdYTEFRUnQzR3FNeTdzUFdZN3JZM25USmd0cHBSZ0lSandjMFlDMVF0ZFlGbXgwLUNGaG4wZ2Nyc090amxnVTZERTNQTW9PWEFjbzB4OEE1eGxLakduLURRMTI1cEtldnB0SC1WN3h1R3hfSjZXTjhLQWRJTVNwTDBEUG5YcFVuUzZMbnVXZ3NsZkdYZkQwYVM?oc=5"/>
+    <id>https://aimatome.gamelab.website/#608963d9545a</id>
+    <updated>2026-12-12T04:05:54.000Z</updated>
+    <summary>Vietnam.vn</summary>
   </entry>
   <entry>
     <title>ChatGPTは中国で使えないのに、OpenAIが上海に初の子会社――狙いはハードウェアの供給網</title>
@@ -198,17 +212,10 @@
   </entry>
   <entry>
     <title>ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？ - ITmedia Mobile</title>
-    <link href="https://news.google.com/rss/articles/CBMib0FVX3lxTE0tMDFPS2lOQl9pbl8zeFRQTlBVSkx5NEM0dHNLNEVIcUl3MzNiM210anI2MWF3aHJ2SVpwTll4dDlZejNiTWFmcGpPOVFSN0hheDJlMWc2cHAtU0tNYWo3emtPVFpqUzJYMzhJVVN2TdIBaEFVX3lxTFBkcnNobUpMdFJOb2w4anowWkRvU1JXc2MzRGhhYzgwSXVkV2xtaVlmalVjQ0NGN2VRY1N1NkpKT2ZPaU9qcnhSUXl2WHFnZGRlNk55RzVxZE9sRW1zV1c1Wm9xc09NSnpO?oc=5"/>
+    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkcnNobUpMdFJOb2w4anowWkRvU1JXc2MzRGhhYzgwSXVkV2xtaVlmalVjQ0NGN2VRY1N1NkpKT2ZPaU9qcnhSUXl2WHFnZGRlNk55RzVxZE9sRW1zV1c1Wm9xc09NSnpO0gFoQVVfeXFMUGRyc2htSkx0Uk5vbDhqejBaRG9TUldzYzNEaGFjODBJdWRXbG1pWWZqVWNDQ0Y3ZVFjU3U2SkpPZk9pT2pyeFJReXZYcWdkZGU2TnlHNXFkT2xFbXNXVzVab3FzT01Kek4?oc=5"/>
     <id>https://aimatome.gamelab.website/#6485b421b4ca</id>
     <updated>2026-12-12T01:00:00.000Z</updated>
     <summary>ITmedia</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、「GPT-6.3 Astra」投入－数週間で刷新、動画・音声生成も</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1jWUJibGdxdWhVVk9qV05Oci1FeE1ZY2FzVU4wYi00dUUwVExJNEJudDBHcW5MYVJZYXlPMVlwdFM4YkE2bzh0X0hubHF5S1FnTFcwM2hmYkpnRkZENUJtQ3dyYk5Oa0pSZlNBanB5RjBzSjMx?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c53bfdfba3de</id>
-    <updated>2026-12-12T01:00:00.000Z</updated>
-    <summary>TBS NEWS DIG</summary>
   </entry>
   <entry>
     <title>ＡＩロボ、世界シェア３割目指す 政府、半導体や防衛も重点支援</title>
@@ -335,13 +342,6 @@
     <id>https://aimatome.gamelab.website/#89edc1b0bd49</id>
     <updated>2026-12-12T00:05:33.000Z</updated>
     <summary>Zenn ／ 個人ブログ（WordPress）の記事を公開する前に、AIに点検・採点させる Claude Code のスキルを作りました。公開済みの記事を採点させると 70 点で、直させると 96 → 100 点になりました。ただ、同じスキルが出した「公開後30日の最低PV」の見積もりは 6 で、合格の線 30 に届きませんでした…</summary>
-  </entry>
-  <entry>
-    <title>岡部由起子さん、フィギュア採点へのAI導入は「まず回転判定から」 日本のペア強化の課題は男子選手の不足</title>
-    <link href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55dTNmT0FkWXRmdEJzb29RNXBrb1ZwZTVLZndGU3ZHaEdkTThmYXg3Q2hTaHBoQ1Atc3ZnQ2VyOE1KMmdVMUViN0ZOckJzZW5MYXhnVUhPV3hNdXRYOXNDQWlON2dOdXM?oc=5"/>
-    <id>https://aimatome.gamelab.website/#3d9252ce6dda</id>
-    <updated>2026-12-12T00:03:16.000Z</updated>
-    <summary>Deep Edge Plus</summary>
   </entry>
   <entry>
     <title>OpenAIは収益目標を未達、新AIモデルが市場で失望を招く - Investing.com</title>
