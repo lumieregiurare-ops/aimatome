@@ -80,6 +80,19 @@
   "isPR": false
  },
  {
+  "id": "d3e96b96abce",
+  "title": "AI に短く読みやすい日本語を書かせるための指示",
+  "url": "https://zenn.dev/moshjp/articles/b1f28ceda6ca48",
+  "source": "Zenn",
+  "summary": "この記事は MOSH Advent Calendar 2026 の 13 日目の記事です。 こんにちは。CRM チームの Andy です。 今年は、PR の説明や設計ドキュメント、Slack の質問の下書きを、ほとんど AI（Claude Code）に任せるようになりました。おかげで、文章を速く書けるようになりました…",
+  "publishedAt": "2026-12-12T14:33:41.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "099373b54167",
   "title": "Qwen4-35B-A3B に「ルール違反だけ直して」と再生成させたら出力が0字になった話（決定論的ハーネス設計）",
   "url": "https://qiita.com/Spherical-Grid-Lord/items/757800d0dd09ff079df5",
@@ -211,6 +224,19 @@
   "isPR": false
  },
  {
+  "id": "e600e2d4354f",
+  "title": "17/17と40/40：さくらAI Engine（GLM-5.3-Flash）を実作業2件で検証",
+  "url": "https://zenn.dev/haru0515/articles/c1c9e06ec20d2b",
+  "source": "Zenn",
+  "summary": "「無料枠のモデルは、実際の開発作業を任せられるのか」 ベンチマークの点数ではなく、手元の実作業で確かめました。さくらインターネットのAI Engineで使える preview/GLM-5.3-Flash をエージェント実行基盤（omp）経由で2件の実作業に使ったところ、履歴ケースの再検証では17件すべてが再現し（17…",
+  "publishedAt": "2026-12-12T13:47:50.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e94a93705aa1",
   "title": "AIエージェントのAPI代、3分の2は入力トークンだった：月額をPythonで分解して削りどころを探す",
   "url": "https://zenn.dev/hisyou_system/articles/5a947dd7b420d5",
@@ -244,6 +270,19 @@
   "source": "Zenn",
   "summary": "ローカルLLMを始めた人が最初につまずくのは、だいたい同じ4か所です。GPUが使われていない、VRAMが足りない、モデルの選び方が分からない、Ollamaの設定が合っていない。この記事では、それぞれの確認方法と直し方を順番に書きます。 「モデルは動くけど遅い」という場合、まず疑うのはここです。内蔵GPUと単体GPUの…",
   "publishedAt": "2026-12-12T13:14:40.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3c7c20b471ac",
+  "title": "日本語TTS Irodori-TTS v5をDatabricksのサーバーレスGPUで動かしてみた",
+  "url": "https://zenn.dev/hiouchiy/articles/8edf2bc5158414",
+  "source": "Zenn",
+  "summary": "この記事は個人の検証結果であり、所属組織の公式見解やサポートを示すものではありません。 2026年12月に、日本語 TTS の Irodori-TTS が v5 になりました。話者は「Voice caption」という文章か参照音声で決め、話し方は「Style caption」で決めます。さらに、文中に [soft …",
+  "publishedAt": "2026-12-12T12:54:47.000Z",
   "image": "",
   "categories": [
    "infra"
@@ -386,6 +425,19 @@
   "url": "https://zenn.dev/ait/articles/claude-hook-audit-oss",
   "source": "Zenn",
   "summary": "Claude Codeはフックを実行するたびに、その所要時間durationMsをセッションログに書いています。既に手元にあるそのデータを読んで、どのフックが何分ぶんループを止めたかを出すツールを作りました。 ラッパーを仕込む必要も、計測のためにフックを再実行する必要もありません。Python 3.9以上、依存ゼロ、…",
+  "publishedAt": "2026-12-12T12:23:49.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3a143f5f936c",
+  "title": "Claude Codeが重いとき、どのフックが待たせているかを既にあるログから調べる",
+  "url": "https://zenn.dev/ait/articles/claude-hook-audit-oss",
+  "source": "Zenn",
+  "summary": "Claude Codeのフックは、ツールを呼ぶたびやプロンプトを送るたびに動くスクリプトです。整形・検査・通知などを足していくと、セッションが重く感じることがあります。ただ、どのフックのせいかは画面からは分かりません。 フックが終わるまで、Claude Codeは次の操作に進みません。1回が0.3秒でも、ツールを呼ぶ…",
   "publishedAt": "2026-12-12T12:23:49.000Z",
   "image": "",
   "categories": [
@@ -1921,9 +1973,9 @@
  },
  {
   "id": "67c35e0a20b6",
-  "title": "【2027年株式市場の勝ち筋を探る】AI・半導体株は再び上昇するのか？「億り人オブ・ザ・イヤー2026」で3位の会社員投資家が読む「エヌビディアをめぐる混乱の先に待つ展開」（マネーポストWEB）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTYjVfaE5yTnBzRVI5NFI2U0tvcm1SUlM1bDJHdTllRDFadUpCanRSYUFueVVibEJ6VUFLZFNnTFIwamNCcjg3MGtXRDhIQUg0UTlRQnA4NEhGRWxJQ3RTaC1DRUJxdVMwMTJwVk81dFAzdC13c21ZcFROQktNOTQ?oc=5",
-  "source": "Yahoo!ニュース",
+  "title": "【2027年株式市場の勝ち筋を探る】AI・半導体株は再び上昇するのか？「億り人オブ・ザ・イヤー2026」で3位の会社員投資家が読む「エヌビディアをめぐる混乱の先に待つ展開」 | スマートニュース",
+  "url": "https://news.google.com/rss/articles/CBMi_gdBVV95cUxNVTZ6bFdES0xtbTZSRkdqODlPV3JuNURWQ052LUdkMVkzVmNjZWhCYVI3TDlEekI5blUxc1A3bGtRcWh0aTRza1ctYUVnNlQzT1Y3LXp6aWs3MFBBOXd4WTRya1dfMWZHaE9DWnJwRi1oR1E3SFdyOWNZTENUOVcyWnhDMDBCMG5MMnQyVm13MTFjOEJmdUxMZDlHcnFtWk40dWZja092T2J5amNxS2tkc29vMHJwWldXbTJtRFJGS1NSQXBuelRGUU9SaXVMTThJNWxRZHEzU2lJbXNzcFNQa2FOcjl1c3llUHRubm4ybC11VmNLMWV4Tzk2OGd5TEMyUzZja2w3ZXhOaDc2X3piUUtmSzNYaDlWa1dGM1luOEFaV3lsbjNxd1VwajN2WnBqNWNuNERjLXpHT3JFcThqZEluS3FLbFNDTlVFMlV5ZkROOUthQkp5MFluekJyZzBycUpmT09ZcEdOWm5tRC1pbE1jbWRoRWkzaWdOTHhKUnRsWkdsN2d1Y284RFFXcURDMVZkM0QxSWpuQXZ6c2poWlBzX1RQNjI0dFNBaHZkRThiSldENHFkTVFzVV80QUlaVFRNNkRpTW55QVVPZHAwTkRsZmJtX3BmY3h0YkZXVUZtU2t3UzRpREJGSF9Pd3hYd01Nd04xdk9aVU4wRUNMS2I2T1VULUhpWkhPWVNWWl9pWHAwOVJMZl9hZjFGc1E3TnpQX3hUZUQwYm9MUzYzd1FFMHNtdXlEdVhweTFfY3V4SEpxTHB5ZVpyRnRYdlFWVXpfaFdpWjNFdE0wV1VNOTM4YUNSM1E2czl6aFUxNmRrMUdYSnhPb2lEMnlpUDFuek9WNmNFMnp3dzFNZnc5Q1Q4b0xfT25lbFppaktjcHYzXzcyNnR2YS1WYURlM19nRl9VRDNHUTA3UXdIVjR4ZUJkMUxJYnQyWjlSem80RXJCUVNhU0xFdWYtTXdyR0s1WWt5VDRLVHhMdjBQajJwU0p1ZjFCVlp1ZWtzYnhZTjJvQ2FXNDNFMld0QzFReDdLU25lN1BmRVRnRWxVaDBhZDc3ODFqZDVHNzBXOThNNkEyN3ZLQ0p4SE5yYkFDdEtnNXd0OFRNcUZBTEd0ZFJOTUwyd3c3RTdmUGlQb0VleDFKcUxMU0NIMlZzRzVfRGhZQl9ORUpjdVNDUVNSdUYwMnc4QmEyaEc4X2tRdFotQUdKY1ROakhIakFlMVdCWG5JNDFhQnlrX0p1N2xPRXZ0XzZ5bzNxWFhFelBXMW9PXzJtSnVHMVlhWGsxOUFCTGhEUFJoQ1VXQ3BCOGptM3Y2d2ptcThyd3EzWlJfZURESlhtTzNFSF9ubklMNVNadw?oc=5",
+  "source": "SmartNews",
   "summary": "",
   "publishedAt": "2026-12-12T06:15:00.000Z",
   "image": "",
@@ -3176,19 +3228,6 @@
   "isPR": false
  },
  {
-  "id": "810067708497",
-  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmhMLW5OaUdmd25sX1pVVmJTMDlHUV85eHNWakFQa3BXQ05aS2hKUUFLVVA5SjkyV1BOMXFCX3FRQ2ZZQnFPR2hKWVdwcWhScWxibXRVTlA0REZlWGhHeUQ1UldwczJadTNjSnBYTmVNVGkzTGZiU2tydmZMRnVLV3V3bU5zRmNk?oc=5",
-  "source": "山陽新聞",
-  "summary": "",
-  "publishedAt": "2026-12-12T01:22:29.000Z",
-  "image": "",
-  "categories": [
-   "policy"
-  ],
-  "isPR": false
- },
- {
   "id": "99c0aa8f482f",
   "title": "ハーネスは捨てる前提で作る。評価の物差しを残す前提で作る。 - All Harnesses Are Slop(Even Mine) -",
   "url": "https://zenn.dev/gema/articles/1321e59b80eddb",
@@ -3536,7 +3575,7 @@
  {
   "id": "57519d360c91",
   "title": "日本AIコーディングアシスタント市場は2035年に28億4770万米ドルへ拡大、CAGR 19.9％｜生成AI・自律型コード生成・ソフトウェア開発自動化の進展が企業の開発生産性を加速",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCM0R0M1hfNDZjTHh0anQwck1aSTVLLWZta0ZZRnZrU0NUelkwcm5CZWhTd2dpRXNFd1E0N2w3QVYwQkZPc2g1Y1pPRmxCWjg?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tMlRuTDZMeVljektIbU4zd0hUcHRyMnhBV201N1d2WEx6cXNMbUo0Zm83ZXVIVkcxY3pXSXpxWnZaTlJucTFJ?oc=5",
   "source": "Newscast.jp",
   "summary": "",
   "publishedAt": "2026-12-12T00:41:00.000Z",
@@ -3617,7 +3656,7 @@
   "id": "c3b0addbca9c",
   "title": "OpenAI、10－12月の法人向け製品売上高は社内目標を42%下回る－WSJ",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10ZTFQd3pGdW9vOUhCY0NtSUxQTF9zZGxIN0x6RjlHcE4zZEN4Y1pmYmZudWRmSzNMYlRpNzhLMGJaZTVXMEg4YVV1cDA1RHlpa00tbVBkNmNRVm1QQVlPYXF0Yi1kSDdXOFNCYjR0NjRSZ3NDbWFB?oc=5",
-  "source": "Bloomberg.com",
+  "source": "Bloomberg",
   "summary": "",
   "publishedAt": "2026-12-12T00:30:00.000Z",
   "image": "",
@@ -4007,6 +4046,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "810067708497",
+  "title": "ＡＩが「１０億人の死者を出す」 政府が監視を、ゲイツ氏規制訴え",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1idVhkYi1Fb0FkMF9Xdzd1UUpTcDlaYWpxM1NVZlNyR0Jpam8xWFVNUG1yeUdxaU1PLUl0NzdiaG5YbGUtSE5CengzNExQU1lPd004MjBRRk14Y0RrdkhCYWZLcTJQZ21FZVg2ejRkbl9WRDA?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-11T23:41:29.000Z",
+  "image": "",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
