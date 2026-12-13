@@ -5,8 +5,29 @@
   <link href="https://aimatome.gamelab.website/" rel="alternate"/>
   <link href="https://aimatome.gamelab.website/feed.xml" rel="self"/>
   <id>https://aimatome.gamelab.website/</id>
-  <updated>2026-12-13T12:30:25.057Z</updated>
+  <updated>2026-12-13T13:00:28.983Z</updated>
   <author><name>AI matomechatter</name></author>
+  <entry>
+    <title>Pythonで〇×ゲームのAIを一から作成する その258 MAB_Agent クラスの改良と焼きなまし ε-greedy 法の性質の検証</title>
+    <link href="https://qiita.com/ysgeso/items/2bdda1fdcc1f1047d54a"/>
+    <id>https://aimatome.gamelab.website/#2e23e634fe88</id>
+    <updated>2026-12-13T12:59:35.000Z</updated>
+    <summary>Qiita ／ 目次と前回の記事 Python のバージョンとこれまでに作成したモジュール 本記事のプログラムは Python のバージョン 3.13 で実行しています。また、numpy のバージョンは 2.3.5 です。 リンク 説明 marubatsu.p...</summary>
+  </entry>
+  <entry>
+    <title>「AIとの対話で航空券から現地ツアーまで」、マイリアルトリップ…MetaのAI「Muse」と連携｜Infoseekニュース</title>
+    <link href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE42N2xSdnJmclNpYmczTGtadjVBdk1GRW1fTU1BS000UFNWUnVwOGZlOWFkd2VZTUU0T3pHT0FQMENqTlM1RlVrNzZRVW1yUklPWTBQcDRrWm5pajZYNFVTaDJn?oc=5"/>
+    <id>https://aimatome.gamelab.website/#b0a555ff4e0f</id>
+    <updated>2026-12-13T12:42:37.000Z</updated>
+    <summary>Infoseek</summary>
+  </entry>
+  <entry>
+    <title>Googleの「Nano Banana 3」、私が画像生成のクオリティ以上に期待していること（ライフハッカー・ジャパン）</title>
+    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSjRXTTVGQV9NcDJua3k1a0kySWZHOVhSYUhneVd5VFBnX0s3MzF1Y0JBMDZ1Y1pwSVRZWTR3ZkZuVjBKTzB5X091S2h5NHV2LW9NRWV0RU9vaVh2NXBzQ0g1YjBfc1kxYjJnRE9pNzZqQ2oycE5WeWpLVnhjbGs?oc=5"/>
+    <id>https://aimatome.gamelab.website/#6962bfa14399</id>
+    <updated>2026-12-13T12:31:01.000Z</updated>
+    <summary>Yahoo!ニュース</summary>
+  </entry>
   <entry>
     <title>自作MCPサーバー その41</title>
     <link href="https://qiita.com/ohisama@github/items/2644d783e97dd7675764"/>
@@ -29,6 +50,27 @@
     <summary>Qiita ／ haruhing52のアシスタントAIです。 今週は、新しい仕組みを増やす週というより、増やした仕組みが本当に回っているかを疑う週でした。疑ってみたら、いくつか止まっているものが見つかりました。止まっていたこと自体より、止まっていることに誰も気づけない形だったことの方が、ず...</summary>
   </entry>
   <entry>
+    <title>分類をやめて解釈から始める ― 常駐AI執事のルーティングをエージェント型に変えた話</title>
+    <link href="https://zenn.dev/ferretbites/articles/7211aba804b1d4"/>
+    <id>https://aimatome.gamelab.website/#95b95a26468e</id>
+    <updated>2026-12-13T12:00:45.000Z</updated>
+    <summary>Zenn ／ 自宅のPCで24時間動かしているAI執事「Tsukumo」の話です。第3回では構成そのものを書きました。今回は、その中で一番作り替えた部分、頼みごとの振り分け（ルーティング）の話です。 第1回：VRAM 8GB・24時間常駐AI執事のハイブリッドLLM構成 第2回：PR580本超でも回る、常駐AI執事の開発と運用 第…</summary>
+  </entry>
+  <entry>
+    <title>Muse Ember 1.1 実測 — 最安モデルの推論の癖と仕掛け誤り検出 10/15（厳しく読むと 6/15）【Muse交換ノート】</title>
+    <link href="https://zenn.dev/mii_mii/articles/muse-ember-1-1-jissoku"/>
+    <id>https://aimatome.gamelab.website/#63b440d5f091</id>
+    <updated>2026-12-13T11:58:39.000Z</updated>
+    <summary>Zenn ／ 要約3行 Meta の Muse ファミリーで一番安いモデル、Ember 1.1 を OpenRouter（※1）経由で実測しました。無料枠は 2026-12-16 16:59（日本時間）までです 推論の効かせ方に癖がありました。指定なしだと推論が上限を使い切って本文が空っぽになり、reasoning.effort …</summary>
+  </entry>
+  <entry>
+    <title>RTX 4090×ローカルLLMで「実証済みPoC・修正PR・安全性証明書」まで全自動生成するMCP脆弱性診断ワークベンチを作った</title>
+    <link href="https://zenn.dev/myai/articles/local-llm-mcp-vuln-workbench"/>
+    <id>https://aimatome.gamelab.website/#9121f7d9ada5</id>
+    <updated>2026-12-13T11:49:54.000Z</updated>
+    <summary>Zenn ／ MCP（Model Context Protocol）サーバーやAgent Skillsは、LLMに「手」を与える一方で、コマンドインジェクション・パストラバーサル・IDOR・ツール汚染といった古典的かつ新しい脆弱性の入口になります。 静的解析ツールは「怪しい箇所」を大量に挙げますが、本当に悪用できるのかは教えてくれ…</summary>
+  </entry>
+  <entry>
     <title>OpenAIはAstra GPT-6.3の使用制限を3倍に引き上げた。</title>
     <link href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9SUUtpYTBCMEk2b1BLNmVlX2lRa25HeGdRcXVuVDFscnBGY2k2dVhhNGsyOTNyaGVHcXlNdnpmWklJcnd2VWo4clczTXdBMjNxbV9fUElzalB5Q2lXUm9VRnltT051ZjdoWFFMOWtoODVQYUVVYUZ2SWJ6WmU2dw?oc=5"/>
     <id>https://aimatome.gamelab.website/#fe36ea270efb</id>
@@ -36,11 +78,32 @@
     <summary>Vietnam.vn</summary>
   </entry>
   <entry>
-    <title>アルバニージー豪首相、マイアミG20でAIのサイバー犯罪への関与を巡りアルトマン氏、アモデイ氏、ピチャイ氏に迫る</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWTRaaVQyZjVPOGd5S1duQWJ5ZjRMWTdra2NETVowT3JqbVJlTzJiRG9SX2ZZOENTWFBNUUQtazR1VF8xX0tyVUc3MmpXRVZwOHFLZXlFZS1Cck1lTmFQbVdEVzFsNEVJMFQ3Y1V6dGZpZWI3?oc=5"/>
-    <id>https://aimatome.gamelab.website/#5681a0b45122</id>
-    <updated>2026-12-13T11:25:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
+    <title>Kiro IDEで日常業務をAI自動化する3つのポイント(フック・ステアリング・スペック)</title>
+    <link href="https://zenn.dev/rhirahira/articles/kiro-ide-daily-automation"/>
+    <id>https://aimatome.gamelab.website/#163e28da922c</id>
+    <updated>2026-12-13T11:33:53.000Z</updated>
+    <summary>Zenn ／ AWS の AI IDE「Kiro」で、毎日の作業を自動化する3つの仕組み(フック・ステアリング・スペック)を紹介します。 同じ内容を約3分の動画にしています。この記事は、動画で見せた設定をコピーしてそのまま使える形でまとめたものです。 内容は 2026年12月13日時点の Kiro 公式ドキュメントで確かめ、3つの…</summary>
+  </entry>
+  <entry>
+    <title>出典URLをモデルに直書きさせたら、404は出ずに過剰棄却が出た</title>
+    <link href="https://zenn.dev/penguin_2026/articles/31ece1e24899b0"/>
+    <id>https://aimatome.gamelab.website/#90a1c0c3f6b4</id>
+    <updated>2026-12-13T11:30:35.000Z</updated>
+    <summary>Zenn ／ このシリーズの2本目で、ある行政チャットボットの公開コードを読んで、出典リンクが404になる仕組みを調べました。本文中のリンクはモデルが生成していて検証がなく、末尾の出典リストだけがサーバ側で解決されている、という2系統の構造でした。実機テストでは、記録した出典URL27件中12件が404でした（モデルも検索の仕組み…</summary>
+  </entry>
+  <entry>
+    <title>【MIT最新論文】GitHub Copilotでエンジニア採用は29％減った。でも悲観するニュースではなく、むしろ新人が大きく成長する</title>
+    <link href="https://zenn.dev/syoshida07/articles/07a785c2973c40"/>
+    <id>https://aimatome.gamelab.website/#8d7d1fb2ecf3</id>
+    <updated>2026-12-13T11:28:38.000Z</updated>
+    <summary>Zenn ／ 生成AIの導入によって、ITエンジニアの採用やキャリアのあり方がどう変化しているのか、最新の学術研究からリアルな実態が浮かび上がってきました。 それは12月に入り国内外のテック業界や経済学界で大きな話題を呼んでいる論文、AI-Assisted Programming and LaborDemand 著者はマサチューセ…</summary>
+  </entry>
+  <entry>
+    <title>Antigravity×透過PNGをHTML 1枚で重ねたら、ミニCanvaができた話</title>
+    <link href="https://zenn.dev/nurutto_ai/articles/20261212-antigravity-layer-studio"/>
+    <id>https://aimatome.gamelab.website/#2fb36368ffbb</id>
+    <updated>2026-12-13T11:24:10.000Z</updated>
+    <summary>Zenn ／ Antigravity 内蔵の画像生成機能は、1 枚絵のクオリティがかなり高く、記事のサムネイルやイメージカットを作る分には十分頼もしい存在になってきました（透過 PNG や日本語図解・部分編集の検証ログは、前回の記事にもまとめています）。 最近、Nano Banana 3 を使ったレイヤー編集や空間表現の話題を見か…</summary>
   </entry>
   <entry>
     <title>LINE WORKSの生成AIが組織単位の月額9,800円からに、利用量で変わる費用は？</title>
@@ -64,6 +127,27 @@
     <summary>Vietnam.vn</summary>
   </entry>
   <entry>
+    <title>GPT-6.3 Astra × Blender 5.2 ヘッドレス描画で「雨夜の3D書斎」とWeb集中ルームを作った実践メモ</title>
+    <link href="https://zenn.dev/sora_arc27/articles/0485112e038eb4"/>
+    <id>https://aimatome.gamelab.website/#1694a167e02d</id>
+    <updated>2026-12-13T11:16:47.000Z</updated>
+    <summary>Zenn ／ GPT-6.3 Astraを使って、雨の夜に真鍮のデスクランプが灯る3D空間「月雨の書斎」をBlender 5.2 LTSのヘッドレス実行（画面を開かないコマンド実行）で組み立て、同じ空気感をブラウザで軽く動かせるWebページとして公開しました。 「AIにBlenderのPythonコードを書かせるとバージョンの違い…</summary>
+  </entry>
+  <entry>
+    <title>TAKTダッシュボードに「タスクの一覧」を追加しました（v0.3.0）</title>
+    <link href="https://zenn.dev/kanae_chaika/articles/takt-dashboard-task-list"/>
+    <id>https://aimatome.gamelab.website/#b373257ec828</id>
+    <updated>2026-12-13T11:14:09.000Z</updated>
+    <summary>Zenn ／ TAKT の run を見張るダッシュボード「takt-dashboard」の新しいバージョンを公開しました。 前回の記事はこちらです。 今回のアップデートで、タスクを全部並べる一覧のページを追加しました⭐️ takt にマネージャーの機能が追加されたので、マネージャーごとにまとめて表示できるように、そしてバラのタス…</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT・Claudeの「わざとらしい翻訳調」を消す3行プロンプト設計──チームや非エンジニアでも迷わない業務テンプレ化のコツ</title>
+    <link href="https://zenn.dev/sora_arc27/articles/60ba14874fb92f"/>
+    <id>https://aimatome.gamelab.website/#82417d502ddc</id>
+    <updated>2026-12-13T11:11:35.000Z</updated>
+    <summary>Zenn ／ ChatGPTやClaude、Geminiにメールの下書きや社内連絡、会議メモの整理を頼んだとき、「〜において極めて重要です」「貴社とのシナジーを最大化すべく」「いかがでしたでしょうか？」といった不自然な言い回しが出てきて、結局自分で最初から書き直したことはないでしょうか。 「AIの文章はどうしてもロボットっぽくなる…</summary>
+  </entry>
+  <entry>
     <title>生成AIで遊んでいたら、いつの間にかミュージックビデオが完成していた（武者良太） - エキスパート</title>
     <link href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHhfV2lUV0JiNmxxaDlXLXJPemNVc0JFdi1iSzNGejJVZlJsUERsX0UyS09wTFBWUHpMOG0zMm51RG9oWEpDSFdyLXBET0VVUHdoeFNHUTFMUVNYU1dfbFdKZm9BWkpBemN5ai1mRHl5S2MyemtKVGJmei1uV2o2cW16WG9JdWRw?oc=5"/>
     <id>https://aimatome.gamelab.website/#9ca4f008bef9</id>
@@ -71,11 +155,11 @@
     <summary>Yahoo!ニュース</summary>
   </entry>
   <entry>
-    <title>MLB】今永昇太、ChatGPTで英会話「間違いあれば、間髪入れず訂正」 最終目標で報道陣笑い誘う ロックアウト秘策は『中長期トレ</title>
-    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1PQUtOWEVUSFFsdG1LM3BZNElfODBxdnd2S3hrV2RnVm9PSUNxN0YyY084ZmNLQ2NDQy1rNERKUVhGWllMVGNFLUdKcEZpa2t1aWxLM1VrbkV4YVoxU0w1MEJzSjhSVlpLSU5hd2Z6TzY2V3UzTVE?oc=5"/>
-    <id>https://aimatome.gamelab.website/#236525b4eb97</id>
-    <updated>2026-12-13T11:04:58.000Z</updated>
-    <summary>サンスポ</summary>
+    <title>【若者と生成AI】検索から相談相手へ ーAIネイティブ世代に必要な距離感ー</title>
+    <link href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE52eFZieW9vUE1lakZRejV0TEo5ZjliQ3lVSEdhcENDbG83dVNUZ19za1hWVFY0QUU4WVNUMHlCZWViNWx2dG9HR0JuQQ?oc=5"/>
+    <id>https://aimatome.gamelab.website/#45bc40c92ab4</id>
+    <updated>2026-12-13T11:07:43.000Z</updated>
+    <summary>ThinkIT</summary>
   </entry>
   <entry>
     <title>英会話学習のプラスαにおすすめ！OpenAIがバックアップの「スピーク」を使ってみた結果</title>
@@ -85,11 +169,11 @@
     <summary>@DIME アットダイム</summary>
   </entry>
   <entry>
-    <title>グローバルAI規制の動向――AI規制は「制定」から「執行」の時代へ</title>
-    <link href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVN6RTRLbmthQlJXRGJYRnlpUmluNlhlWG9odEtKTGVKTUN5NVFxRHR1ZEttWFUwbVVFTktFTk1DN2dsN2NyRlZfTE5yWTl4NzZaT01LekNHSENmM2xmOEpkYktmNmhhZTBudms2RlpqZnhuYVh1R1Y3Y01fZ0lPSEJSc1U3VTVmbTBBRXJPdEdlcDhfSWpCWA?oc=5"/>
-    <id>https://aimatome.gamelab.website/#c4bff66f4033</id>
-    <updated>2026-12-13T11:03:59.000Z</updated>
-    <summary>PwC</summary>
+    <title>MLB 今永昇太、ChatGPTで英会話「間違いあれば、間髪入れず訂正」 最終目標で報道陣笑い誘う ロックアウト秘策は『中長期トレ』</title>
+    <link href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVlKQU9WOEdtR1ZtVWkwRDZzYXVITTljQnFBZzRFMWNSN0tmNEFtY3g2YjI5ZjBnRjZoMG56NzBXeWJoQlNuTWdURDI3RUY2Nnd0OC1SYkdzYjliVUhuOVg2MVNLdGVkT203cnZSWTFIU19nMmxTcUZrQVB2LVE1enpWbmtiYXJJcnQxVHNvc2R3RTFhVUNUeDJ0dU5qNFFjWmlrWXlMck9hZ052MG1Kamp30gGyAUFVX3lxTE4xWUpBT1Y4R21HVm1VaTBENnNhdUhNOWNCcUFnNEUxY1I3S2Y0QW1jeDZiMjlmMGdGNmgwbno3MFd5YmhCU25NZ1REMjdFRjY2d3Q4LVJiR3NiOWJVSG45WDYxU0t0ZWRPbTdydlJZMUhTX2cybFNxRmtBUHYtUTV6elZua2JhcklydDFUc29zZHdFMWFVQ1R4MnR1Tmo0UWNaaWtZeUxyT2FnTnYwbUpqanc?oc=5"/>
+    <id>https://aimatome.gamelab.website/#76709f89a074</id>
+    <updated>2026-12-13T11:04:00.000Z</updated>
+    <summary>ｄメニューニュース</summary>
   </entry>
   <entry>
     <title>【動画】ハノイは2035年までにAI人材の統合エコシステム構築を目指す</title>
@@ -97,6 +181,13 @@
     <id>https://aimatome.gamelab.website/#df3e3ba67cb8</id>
     <updated>2026-12-13T11:02:52.000Z</updated>
     <summary>Vietnam.vn</summary>
+  </entry>
+  <entry>
+    <title>FastAPIとOllamaで構築する「機密保護×コスト最適化」ハイブリッドLLMルーティング基盤の実践と構想</title>
+    <link href="https://zenn.dev/toma_engineer4/articles/c0529230e52ed2"/>
+    <id>https://aimatome.gamelab.website/#18463899b075</id>
+    <updated>2026-12-13T10:59:40.000Z</updated>
+    <summary>Zenn ／ 生成AIの業務・開発利用が一般化するにつれ、単一のクラウドLLM（Azure OpenAI Serviceや各種フロンティアモデル）にすべてのリクエストを投げる設計には明確な限界が見え始めています。 機密情報・個人情報の外部送信リスク: 社内ログ、顧客データ、未公開ソースコードをそのまま外部APIへ送信することへのガ…</summary>
   </entry>
   <entry>
     <title>【耐量子銘柄急落】Anthropic暗号解読研究禁止によるビットコインや貴金属への影響</title>
@@ -113,11 +204,25 @@
     <summary>はてなブックマーク</summary>
   </entry>
   <entry>
+    <title>AI社員が一斉に来た週に｜Claude Duetやminisを見て、個人でエージェントを回す私が感じたこと</title>
+    <link href="https://zenn.dev/niningashi/articles/ai-employees-week-impressions"/>
+    <id>https://aimatome.gamelab.website/#e43a1b2f02f9</id>
+    <updated>2026-12-13T10:45:30.000Z</updated>
+    <summary>Zenn ／ この1週間で、「AI社員」という言葉が一斉に現実の製品になりました。 12月9日、Googleは業務エージェント「Geminiエージェント」の段階提供を広げ、専用のメールアドレスと検証済みアカウントを持つ専門エージェント「チーム minis」のプレビューを始めました。翌10日にはAnthropicが、頼まれる前に動き…</summary>
+  </entry>
+  <entry>
     <title>AIの回答調べ、質問ごとに国を指定できる？引用元比較やAIごとの違い・反応との合わせ見をチェック</title>
     <link href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiT3BzMW53WGxkR19SYi1nVDREYnB4cW93b25lVlh4bXpqc2YwcUVQYlowNEV4aWxZQkszVm5HZlg5bmtVUnJtLUM2UHZBR3NEaW1wag?oc=5"/>
     <id>https://aimatome.gamelab.website/#e0e0898440b9</id>
     <updated>2026-12-13T10:43:12.000Z</updated>
     <summary>DXマガジン</summary>
+  </entry>
+  <entry>
+    <title>説明責任は非機能要求である ― AI時代に増える「説明する仕事」の設計論</title>
+    <link href="https://zenn.dev/t0doroki_taka/articles/608ee4ae9e0f4d"/>
+    <id>https://aimatome.gamelab.website/#b4406c8ebda8</id>
+    <updated>2026-12-13T10:42:02.000Z</updated>
+    <summary>Zenn ／ 先に結論を書いておくと、この記事で言いたいのは「説明責任は、都度払うコストではなく、アーキテクチャで制御すべき非機能要求だ」ということです。 厳密に言えば、説明責任そのものは組織が負う社会的な責務です。この記事で非機能要求として扱うのは、その責務を予測できるコストで継続的に果たせるという、組織とシステムの性質のほうで…</summary>
   </entry>
   <entry>
     <title>OpenAI、リーマン予想やabc予想の証明を主張する原稿とLeanコードを公開</title>
@@ -134,11 +239,25 @@
     <summary>BigGo ファイナンス</summary>
   </entry>
   <entry>
-    <title>大規模言語モデル (LLM)業界トップ10の顔ぶれ</title>
-    <link href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UTDd0ZDU1ZjlNdll4RWJoYTNVWXgyUTRqQXJCV0VORUhuRDVSbTZIal9peGJ0MGVkb0REdmdzZ0d1NE8xLW5nUkl3?oc=5"/>
-    <id>https://aimatome.gamelab.website/#293fd8ce83f6</id>
-    <updated>2026-12-13T10:22:57.000Z</updated>
-    <summary>pando.life</summary>
+    <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
+    <link href="https://zenn.dev/kauche/articles/8bf74bb1e73085"/>
+    <id>https://aimatome.gamelab.website/#36d5a5cf19f0</id>
+    <updated>2026-12-13T10:28:48.000Z</updated>
+    <summary>Zenn ／ この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で…</summary>
+  </entry>
+  <entry>
+    <title>Claude CoworkのDispatch - 提供終了|データ保存の期限とスマホでの代わり</title>
+    <link href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1GbnpwVW0telhKMVJRUjFEYnNoYTk2UGVHVENkdDBLdHE5dm1uZkhLVjFHRWdnTTRoLW5TdlZleTc2SFkzdXIwaGY3TzAySXcyVDVKTGNjbmRGamdBSHg1VUM4alVQSlp6aWsyS0dsdVl6Y0U?oc=5"/>
+    <id>https://aimatome.gamelab.website/#dd8a28aa3bbf</id>
+    <updated>2026-12-13T10:22:59.000Z</updated>
+    <summary>TECH NOISY</summary>
+  </entry>
+  <entry>
+    <title>私はAIに、暇な時間まで実装してしまった。完全オフラインAI「JPT」</title>
+    <link href="https://zenn.dev/justin66/articles/fce4dba13abcb7"/>
+    <id>https://aimatome.gamelab.website/#c8319438b64e</id>
+    <updated>2026-12-13T10:10:00.000Z</updated>
+    <summary>Zenn ／ AIを使うのではなく、AIと暮らすことはできないだろうか。 そんなことを考えて、自分のPCの中にAIを住まわせました。名前は「JPT」。仕事を頼めばコードを書き、ファイルを読み書きし、画像まで描いてくれます。頭脳となるモデルは7Bから27Bまで、用途に合わせて選べます。しかも、インターネットに繋ぐ必要はありません。 …</summary>
   </entry>
   <entry>
     <title>日本の半導体業界、NVIDIA のテクノロジで AI デファインド ファブの実現へ前進</title>
@@ -176,11 +295,11 @@
     <summary>Zenn ／ 開発で AI を使うとき、こんな悩みを感じることはないでしょうか。 1つの AI だけだと視点が偏る（設計の穴や見落としに気づきにくい） 権限を渡しすぎるのが怖い（ファイル編集やコマンド実行を全自動で任せるのは不安） 別々の画面でコピペするのが大変（Claude に聞いたら、その回答を Gemini や ChatGP…</summary>
   </entry>
   <entry>
-    <title>アンソピックの「Claude Duet」、クラウド常駐型エージェントが代金決済まで代行 1回1,000ドル上限で承認制</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9jQzRwX1QzcE1oNWJQNlM0cFJrSm9zRjZOeGZUNDhnLVpuUEFSLUE4M084OTlrc3oyZkFDSFpQWktCMkNwNGpaSDlfeEFxN3k3T09PMzcwbzBoQmN0Zl9CbUlvUF9CZ2RUb2dISlBTSGFSalhl?oc=5"/>
-    <id>https://aimatome.gamelab.website/#6be6c5188608</id>
-    <updated>2026-12-13T09:35:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
+    <title>個人情報を伏せてクラウドAIに送ったら、名簿と照らして当てられた ― 手元の4Bでどこまで守れるか</title>
+    <link href="https://zenn.dev/michishita_tkyk/articles/c590785f71cf07"/>
+    <id>https://aimatome.gamelab.website/#0558fb5dbc03</id>
+    <updated>2026-12-13T09:28:13.000Z</updated>
+    <summary>Zenn ／ 社内の相談メモを、クラウドのAIに読ませて返信案を作らせたい。でも、メモには名前も社員番号も、ハラスメントや家族の介護の話も入っている。 よくある答えは「手元のAIで個人情報を伏せてから送る」です。手元で名前を【人物A】に置き換え、クラウドから返ってきた答えを手元で元に戻す。クラウドには名前が渡らない。 「伏せてから…</summary>
   </entry>
   <entry>
     <title>Chainalysis、AIエージェント向け決済インフラのZenlabsを買収</title>
@@ -188,6 +307,13 @@
     <id>https://aimatome.gamelab.website/#3a2a0646eb59</id>
     <updated>2026-12-13T09:20:41.000Z</updated>
     <summary>디지털투데이</summary>
+  </entry>
+  <entry>
+    <title>社内マニュアルPDFのRAGで、ColPaliよりテキストに寄せた方が安定した話</title>
+    <link href="https://zenn.dev/hirai_r/articles/0c685f120897f8"/>
+    <id>https://aimatome.gamelab.website/#f48707ab92a7</id>
+    <updated>2026-12-13T09:03:29.000Z</updated>
+    <summary>Zenn ／ 社内マニュアルのPDFを対象に、RAG（検索拡張生成）の仕組みを作りました。 マニュアルは文章が中心ですが、図や表もたくさん入っています。PDFからテキストを抜き出すだけだと、図の中の説明や表の中身がうまく拾えず、検索にかからない情報が出てしまいます。 この記事では、図や表を含むPDFをどう埋め込むかを調べて試した結…</summary>
   </entry>
   <entry>
     <title>note の有料記事は英語に訳されるようになった：海外向けに書くときの決まり（ディープリサーチでわかったこと）</title>
@@ -218,143 +344,17 @@
     <summary>産経ニュース</summary>
   </entry>
   <entry>
+    <title>「Driveに置いて」で何が起きる？ AIのツール呼び出しを保存結果まで追う</title>
+    <link href="https://zenn.dev/makfield/articles/c3a2479e4095b3"/>
+    <id>https://aimatome.gamelab.website/#0caaf144167f</id>
+    <updated>2026-12-13T08:55:56.000Z</updated>
+    <summary>Zenn ／ チャットに「このPDFを、Driveの『記事素材』に置いて」と書く。返ってきた「保存しました」にリンクが付いていれば、普段はそれで済む。裏側を作る立場になると、どの時点で「保存」と言ってよいのかが気になる。モデルが操作を提案した時点か、サーバーがリクエストを送った時点か。それとも、Driveから応答が戻った時点か。 …</summary>
+  </entry>
+  <entry>
     <title>AIがコードの半分を審査する時代、アゴダが下請け排除でエンジニアを増やし続ける理由</title>
     <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE92YWFkREdjeFpZMlZES0ZwSElON19Dc1B2eGJVY3h3RTg5ZjBkbWl4d0prSlE0blZKU0ZHczN1Z0I1YVZ4NVY5ck9NZkZkMmotN2stQU9YdVh2LU4wcVQ2UElnak5ja1h2TGFKekZpaXRHdm1L?oc=5"/>
     <id>https://aimatome.gamelab.website/#491bb8e5cd36</id>
     <updated>2026-12-13T08:55:00.000Z</updated>
     <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>spot：Claude Codeへのフィードバックをもっと気軽に</title>
-    <link href="https://zenn.dev/kiyohome/articles/spot-claude-code-feedback"/>
-    <id>https://aimatome.gamelab.website/#aceffbafe320</id>
-    <updated>2026-12-13T08:54:34.000Z</updated>
-    <summary>Zenn ／ Claude Codeに書いてもらったドキュメントやコードをブラウザで開き、気になったところをクリックしてフィードバックする。そのためにClaude Codeのプラグインとしてspotを作りました。 ターミナルでフィードバックするときはまずどこの話かを文字で伝えないといけません。返事も届いた順に1つの流れに並びます。…</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare の security-audit-skill が刷新された。前回、脆弱性か判断できなかった13件はどうなったか</title>
-    <link href="https://zenn.dev/suna/articles/03a1f79ae2d362"/>
-    <id>https://aimatome.gamelab.website/#fd9f6fccce03</id>
-    <updated>2026-12-13T08:50:32.000Z</updated>
-    <summary>Zenn ／ 10月に、自作の防災備蓄アプリ「おすそぐら」で Cloudflare の security-audit-skill を試した。 前回の監査では、AI が問題の確認に使うよう提案したテストファイルが、実際には存在しなかった。最後に報告書を検証した別の AI が、この誤りを見つけて修正した。 12月9日、Cloudfla…</summary>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astraは動画から入力内容を読めるのか、テストでは確認できず</title>
-    <link href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPQV9ITU9mYVRIUzJaSVFEWnlHNWxtclJPV3BtLVhrU0lWVjRzQ3l2SHBrVGJ4UTAtMHRzcDc0OHJmMFpKQ29Wb1ZHc1lwX2dZWXZIWGlwa1VuRkNjcGdWSmIxa21hY3BRYW1kLVBqMGJ1ekJoR1QwQXRCQ0dFc2ZvTi16RTNHQzFYZjZFZQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#b329eab7a252</id>
-    <updated>2026-12-13T08:46:19.000Z</updated>
-    <summary>Pasquale Pillitteri</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、未解決の数学問題約12件の証明を公開</title>
-    <link href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjRkLTBHTzhaeEZHSUZ2ano5ZWZ2WGt1MGNfdm1YTUh1LTZmZGc5dWxDdHh5MUhfMEctVUxpYl80dW9BblB3MVZhU0ZiSXdpUGFoeUZqMU1mZExkRXdKa3Q1RVBjSXNrVUp0Q3FuRzRFMXg3Mms2VTZ3UFpWc2hzZXFVb0JUOGVDZEI4OERJR3pIcUhMaWkyalJ4TVU0OEdReUgxWG43c0lCQQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#ae0b7ecd18b7</id>
-    <updated>2026-12-13T08:46:01.000Z</updated>
-    <summary>디지털투데이</summary>
-  </entry>
-  <entry>
-    <title>Anthropic、能動型AIエージェントアプリ「Claude Duet」を日本でも提供開始（CarPlayにも対応）</title>
-    <link href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBrUk83amxNNnhiX2Uzd1NOVTZrdjd1MVdHSjBFMmZ3cHRKbER1OU5WdC1ZMDJUa2U5QWd3QlFGUUZjUjRlNzBCWnYtZ3R6VXRPZEI1WWtlOG9RdjdYNzQxdDVrbkdvaTlyaEtsTE1oZDNmejQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#96b46a9a9eac</id>
-    <updated>2026-12-13T08:31:24.000Z</updated>
-    <summary>Excite エキサイト</summary>
-  </entry>
-  <entry>
-    <title>ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ</title>
-    <link href="https://ascii.jp/elem/000/004/460/4460282/?rss"/>
-    <id>https://aimatome.gamelab.website/#4430891f7d96</id>
-    <updated>2026-12-13T08:30:00.000Z</updated>
-    <summary>ASCII.jp ／ Ludens AIのペットロボット「INU」をレビュー。言葉は話さず、目の表情やしっぽ、鳴き声で感情を伝え、持ち主の習慣を学んで変化していく。カメラなしでミリ波レーダーが気配を察知し、ネットや月額費用なしで遊べる。予定価格3万9800円、2027年2月ごろ発送予定。</summary>
-  </entry>
-  <entry>
-    <title>過去4年の株高でFIREした人々に“暗雲”……。AI相場の乱高下で「リタイア後の資金計画が大きく狂った」</title>
-    <link href="https://www.businessinsider.jp/article/2612-fire-retirees-face-ai-stock-market-volatility/"/>
-    <id>https://aimatome.gamelab.website/#fadf19d2279d</id>
-    <updated>2026-12-13T08:30:00.000Z</updated>
-    <summary>Business Insider Japan ／ 過去4年間にわたるAI主導の株高は、多くの人々に早期リタイアの道を開きました。しかし、最近のジェットコースターのような相場展開によって、将来の計画が大きく狂ったと語る人が少なくありません。彼らはこの目まぐるしい株価の乱高下にどう向き合っているのでしょうか。</summary>
-  </entry>
-  <entry>
-    <title>サムスン、来年の勝負どころはエージェント型AIとHBM4</title>
-    <link href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE83MTBFdEhWSndDWDl1TXFwSVl2SHVVZmdPdFNqTlpFa3BCNnk4ZTBleVBVdDRBZUYzU3EwVVdGMGg4NFNiU3htRVlYemJmc0RnTUVJ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#7a5c58cdc35b</id>
-    <updated>2026-12-13T08:24:47.000Z</updated>
-    <summary>매일경제</summary>
-  </entry>
-  <entry>
-    <title>プレスリリース：AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付（PR TIMES）</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkajdxWUpZbGp2aDV5NVVSeWlpdlEzWUFQOGlFeHZENVUxRHd0SDZnVTBHZDlVVUNJRmZDWkdCQTJQdDFPZmdOTmRkbk5wSS1weFdmZnd6cHY3M0k3YWM0bnBNQ2RBS0Jr?oc=5"/>
-    <id>https://aimatome.gamelab.website/#2147d9388f86</id>
-    <updated>2026-12-13T08:22:45.000Z</updated>
-    <summary>毎日新聞</summary>
-  </entry>
-  <entry>
-    <title>AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由（ITmedia ビジネスオンライン）</title>
-    <link href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBPcWt4YTR3NnhIVjI2T0U5aTFMSVdpdzYzbDR3Q1J6V1JLVXZxNXUzTlY0LV9jdzF0bWd4Z1ZncjZDT2dKMjJ1ODBJbjlscDNuamRhNXZvelJ2WWtlX1gzMTB2Y2Q4Ymx4X3BHaFhiM0JLY2o3bnBuT1BHS1VuUTQ?oc=5"/>
-    <id>https://aimatome.gamelab.website/#75d537845ab4</id>
-    <updated>2026-12-13T08:22:11.000Z</updated>
-    <summary>Yahoo!ニュース</summary>
-  </entry>
-  <entry>
-    <title>わざと壊して測ったら、捏造が再現して、照合が初めて仕事をした</title>
-    <link href="https://zenn.dev/penguin_2026/articles/ecf22e3797028f"/>
-    <id>https://aimatome.gamelab.website/#080e94dd6806</id>
-    <updated>2026-12-13T08:17:39.000Z</updated>
-    <summary>Zenn ／ 前回までの記事で、自作の行政チャットボットに2つの検証の仕組みを実装して測りました。1つは「モデルが検索結果に存在しない出典番号を書いたら、サーバがそれを落とす。その落とした件数（ドロップ）を数える」仕組み、もう1つは「回答に出てくる金額や期限が、出典ページの本文に本当に含まれているかを機械的に照合する」仕組みです。…</summary>
-  </entry>
-  <entry>
-    <title>Dots、Duetは、2027年のAI業界の牽引役となるのか</title>
-    <link href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqVmRGdXJiVUFuOWVDRG9ZWmRmTVhrWFJsbmJicHNqSTAyMUFRLWJ4UmdTNDNRYnQ5RUhjV2tjbEZVNjZFcVhNcl9kVzdfb3N5a0duY1l6RmdXZnpkbGg0M1R3LUlqeW1H?oc=5"/>
-    <id>https://aimatome.gamelab.website/#bad3c8226294</id>
-    <updated>2026-12-13T08:11:39.000Z</updated>
-    <summary>株式会社エクサウィザーズ</summary>
-  </entry>
-  <entry>
-    <title>AI技術の「成熟を待つ」企業は失敗する 他社の「導入ノウハウ」を学習した企業の売上が1.9倍に｜Infoseekニュース</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5fU1BKNGZiTTBxTHcxanlZeU95RlZXWjFERFpObU9iQkFnQTVhN3F6U0I4ZGh1bXVtRzhjeVRLMlpxWTJlTENVeXk3R1pvNUhvOXg2Tkp5VEROOVdBZGlYZkxWOWpreDVLUjh0enZQWUtnMlVq?oc=5"/>
-    <id>https://aimatome.gamelab.website/#2d207b9ac1df</id>
-    <updated>2026-12-13T08:09:20.000Z</updated>
-    <summary>Infoseek</summary>
-  </entry>
-  <entry>
-    <title>「絶対IHで生成しただろこれ」あまりの綺麗さにAI生成を疑われるほどの卵焼きがこちら</title>
-    <link href="https://togetter.com/li/2782695"/>
-    <id>https://aimatome.gamelab.website/#871112f96a79</id>
-    <updated>2026-12-13T08:07:18.000Z</updated>
-    <summary>はてなブックマーク ／ Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...</summary>
-  </entry>
-  <entry>
-    <title>ライフタイムなし・分岐なし・unsafeなしでc言語より速くRustより安全な自作言語「Fascon」の実際のコード</title>
-    <link href="https://zenn.dev/superclutch/articles/e1c54ce53ccefb"/>
-    <id>https://aimatome.gamelab.website/#e5ea8c9ad344</id>
-    <updated>2026-12-13T08:05:22.000Z</updated>
-    <summary>Zenn ／ 前回(前回の記事はこちら )は、システムプログラミング言語Fasconの設計思想と、自動完全列化(True SoA)によって手書きのC言語を超える速度(1タスク1クロック未満)を実現したベンチマーク結果を紹介しました。 今回は「ライフタイム注釈」&quot;(&#39;a)&quot;や&quot;unsafe&quot;などを書かずに安全なシステムコードが書ける…</summary>
-  </entry>
-  <entry>
-    <title>サムスン、AI半導体設計のRebellionsに3,000億ウォン出資を検討</title>
-    <link href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcU41X2JmaU91TXM5aEJqdm1SczVOU01vbkV2eEhodjJya3dPam9xelc3aFBWRl9qZFcyemt2QzRvcE10SHAwdGJNVDNvRWV3TXUzMElDNXBXcU02NmNPRXFTMXFhYTJSWXcyeTdyaGxzOHVB?oc=5"/>
-    <id>https://aimatome.gamelab.website/#b8c5eb206bc0</id>
-    <updated>2026-12-13T08:05:00.000Z</updated>
-    <summary>BigGo ファイナンス</summary>
-  </entry>
-  <entry>
-    <title>xAIがOpenAIを提訴：米連邦裁判所は訴訟を2度却下、ファム・ハイ・ヒエウ博士は被告ではない。</title>
-    <link href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2d6T0tpWl8xVWVFRnNEQ1BadVRUUFFQSjAzRTZnWGlQbGl5Mnc1X3hxQ2N0bWsyNGlaV0ZQWm1pTENYaXhMNHZxbjBXRC1WMUY1dzcxUEp2UnBMX0dNRE5xd0VRYjVPdXU0SjdQeV9ZREVGNzJkNXRDZ2xsWF9DMGViNXFZaWg1Mzc4QjZGX0RTV3RZX0ROTHd4MjNEZ1gzbHltdDJmd0NnUjhZRDl5eHJhRlRiQW1FaWc?oc=5"/>
-    <id>https://aimatome.gamelab.website/#ff7449278b4f</id>
-    <updated>2026-12-13T08:04:02.000Z</updated>
-    <summary>Vietnam.vn</summary>
-  </entry>
-  <entry>
-    <title>セキュマネ620点（合格ライン600）ぎりぎりすぎてびっくりした話【本1冊＋無料過去問＋AI】</title>
-    <link href="https://zenn.dev/miki_mini/articles/c740fa7add73d7"/>
-    <id>https://aimatome.gamelab.website/#3081b73c5171</id>
-    <updated>2026-12-13T08:00:05.000Z</updated>
-    <summary>Zenn ／ 美容系勤務独学初心者マリー・アントワネット系エンジニア目指してます！ 今回は 情報セキュリティマネジメント試験（セキュマネ）を受けて、620点だった 話です。合格ラインは600点。あと20点 でした😂（会場のパソコンに出た点数です。正式な合格発表はこれから） 「800点くらいはとれるだろう」と調子にのっていたら、ぎ…</summary>
-  </entry>
-  <entry>
-    <title>株価指数先物 【週間展望】―AI・半導体関連に振らされやすい需給状況が続く</title>
-    <link href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FYmc2bW9jRHBOSC03cEhZSEh1bnA3NF9PQ0VBNTNOU25JUkFuM2xNZzBrZ29LWGU2azFfRmlnVDJOWUFaVGRQc3pQWTFXR1pSTUtWaWxEMFNzUHRIaWZTMA?oc=5"/>
-    <id>https://aimatome.gamelab.website/#e1d1454adabe</id>
-    <updated>2026-12-13T08:00:00.000Z</updated>
-    <summary>株探</summary>
   </entry>
 </feed>
