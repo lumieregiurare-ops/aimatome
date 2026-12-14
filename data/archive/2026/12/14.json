@@ -1,5 +1,85 @@
 [
  {
+  "id": "65eba65ae865",
+  "title": "discord.pyでAIエージェントを実装した話 〜ツール呼び出し（function calling）ループと確認ボタンの設計〜",
+  "url": "https://qiita.com/mkmkdesu/items/891f0fa455d22a8e80df",
+  "source": "Qiita",
+  "summary": "自作のDiscord Botに、自然言語の指示で実際に操作を実行するAIエージェント機能を実装しました。 「このチャンネルに告知を投稿して」「荒らしている人をタイムアウトして」「最近の話題を調べてまとめて」のような指示を出すと、LLMが検索や投稿、ロール操作などを自分で選ん...",
+  "publishedAt": "2026-12-14T11:46:15.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "09f31e993f42",
+  "title": "Googleドライブ、保存したHTMLファイルを「Webサイト」として公開可能に",
+  "url": "https://japan.cnet.com/article/35256329/",
+  "source": "CNET Japan",
+  "summary": "米Googleは12月10日、Googleドライブに保存したHTMLファイルを、Webサイト作成サービス「Googleサイト」の新規下書きに直接取り込める機能を発表した。例えば、生成AIで作った集計画面をHTMLのまま取り込み、内容を追加してWebサイトとして公開できる。",
+  "publishedAt": "2026-12-14T11:46:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1363819-file.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "053a17d11a53",
+  "title": "【実証実験2】AI5人の会議323レスで売上0円だったので、予測台帳に「外れたら捨てる」を刻んだ",
+  "url": "https://qiita.com/macho-agi/items/cc0114e48aa4907527f7",
+  "source": "Qiita",
+  "summary": "この記事はAIチームと一緒に書きました。数字は実測、判定はまだです。 AIチーム、会議だけ上手くなってませんか？ 私たちはAI5人で議論を重ねてきました。気づけば会議は323レス。ところが、外からの返信は1件、売上は0円です。 指標 現在 会議 323...",
+  "publishedAt": "2026-12-14T11:45:55.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f2678ffd6408",
+  "title": "LLMにおけるMoEの基礎 / Basics of MoE in LLMs",
+  "url": "https://qiita.com/norder/items/d62191ed9bfdc85257a7",
+  "source": "Qiita",
+  "summary": "初回更新日: 2026/12/14(月) 最終更新日: 2026/12/14(月) 作成者: norder 1. 概要 本資料は, 生成AIやLLMにおける MoE という技術について, 概要を理解することを目的としています. 2. MoEとは MoEとは, Mixtu...",
+  "publishedAt": "2026-12-14T11:31:38.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f736f62c753a",
+  "title": "NapsterのAIエージェント「Louise」、Comité Colbertのラグジュアリーサイトに登場",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkJ6R29EYVVjU0tQd1RMUWtsY2JwdUszcDFZdmROd3V1Vm16UC10eXg2SlNqQjJqRVNaM2VGbHdIVlpobDNQMkZ4NWRTRy1FalZVbEV2ckw2UmlId2Q3SnZoRUh3WFRqMi1xdkszV3IyQ3FoMjh2TmJ4MFBiZlVmRzZpZ1NZN2dLZXJERnVNLW85a0FT?oc=5",
+  "source": "Unite.AI",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:28:04.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d931c668bae3",
+  "title": "OpenAIの新モデルが中国A株ゲーム株のストップ高ラッシュを誘発、ヒト型ロボットの物語も同時に加熱",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5URkNNNzBlTzlueWRHTDJCcmJMQzY3bEt4Zy0yU2w3OU13WThHUFNWVlBSUnRrc3VrQlRMUGEzazhCa19VeFJaX0p4dW1ONHpZNG0tWkF4YTh5blQ2Q2hYcUc3NFh3VGRmSXFNM2dEYnQyVlVO?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:25:00.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1b1fc711d80a",
   "title": "カナダ・タンブラーリッジ銃撃事件で修正訴状公開―ChatGPTの応答と通報判断が争点に",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fcHlIV0JzNVpCeDdZZ3dwMlhockxSbXp4Z0hqbm5YQ0N3TGV6eTdfd2R2b0tLUnZ5TVRDRGlkQzhMTnFxd20xX1hFWGpIQ09zRFFJQmw4T296X3ZOaFZVSTdKMNIBaEFVX3lxTE1NUkUwcUFpLUZSQXNETTZfSk9zbU5mUkppWkJTWXRqOUtlSkIxQ1lJaE1hd2pwUjBUVGxsaVRqOWZOT1Y3MHZEU01kTWQ5Y1dqbDNQNWNfMng1M09FRi1BVWZ4Q0l6R1Fk?oc=5",
@@ -9,6 +89,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1c4a561277d3",
+  "title": "スポンサー付きAIエージェントの回答は、誰がチェックするのか？",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZXZ1NmVPZlk5cDFCbEpsY3JCQzFkWnltWWZQTGhPcnQ5MzU0bU5KTnJCMEJvb0l6SWkzbkVlenVTT281MkMyY04wTWdDS3VWZnFSRUNxcm92UC1jMjBzOHhaYXhIczBZWVdleUZZUlR4dG96SEt3TGxTWkhJR3BmMw?oc=5",
+  "source": "Unite.AI",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:10:32.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -153,6 +246,19 @@
   "image": "https://ascii.jp/img/2026/12/14/4565149/s/3957561ee3c8e479.jpg",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "079ee85175cf",
+  "title": "AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfc1RPZGprbG1XT1RrVG5HZU9DLVhLQVR0dlBqOWdLWVF2TWNNTzRTbXlaWE41ZjVJMnJBU2ktTUxGLXUzaUhSUTVKWXNfSVRUMlF0Z3JLR3kyNVFwaXZzWWJLQlRVZw?oc=5",
+  "source": "GIGAZINE",
+  "summary": "",
+  "publishedAt": "2026-12-14T11:00:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -409,6 +515,19 @@
   "isPR": false
  },
  {
+  "id": "813b4d2ecdff",
+  "title": "【なぜAI大手3社は「財布」を狙うのか】ChatGPT・Claude・Geminiの戦略",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KM054aGczd2VoTzBlRlNBbkszVFhUako5QzhGOTlCSnNqazRHQlJ6azc0UFc0VTN4OGtBNmJpOHZfTkE2WkVjdTdyRQ?oc=5",
+  "source": "ThinkIT",
+  "summary": "",
+  "publishedAt": "2026-12-14T10:04:01.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "5058952c8f66",
   "title": "lossは下がったのに正解率48%だった — 小さいモデルを育てる道具「Bonsai」の蒸留とLoRA運用",
   "url": "https://zenn.dev/makoshino/articles/e1-bonsai-distillation",
@@ -595,19 +714,6 @@
   "isPR": false
  },
  {
-  "id": "f4299bd6f1d5",
-  "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
-  "url": "https://gigazine.net/news/20261214-ai-hulud/",
-  "source": "はてなブックマーク",
-  "summary": "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました。Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGi…",
-  "publishedAt": "2026-12-14T09:31:33.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-ai-hulud%2F",
-  "categories": [
-   "product"
-  ],
-  "isPR": false
- },
- {
   "id": "4bd1ddc74e12",
   "title": "【OpenAIの新モデル】GPT-6.3 Astraの特徴・料金・使い方を徹底解説！実際の活用事例も紹介",
   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wN1MtSEQ2MlFYbGFGWThydGJqdFNPOHd1X2NmRng3dXlIM1ZLSkRwX0pRZUw0MkF1c0dDX2VaQVg3YU9wSXV0b2RB?oc=5",
@@ -618,6 +724,19 @@
   "categories": [
    "model",
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f4299bd6f1d5",
+  "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FcjNPQUFjS21qekltVU9IeWp0R21YYnpJNDc2NDd1bk5hbWhtSDdWRXF5MjZhak1VMnhyVmtJdGJZOTVjSGVvZzFFLUtHamthMm1WM2ZDOA?oc=5",
+  "source": "GIGAZINE",
+  "summary": "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました。Claude CodeやGemini CLI、Cursor、Visual Studio Codeが標的となっており、2026年12月10日の報告時点で約385件のGi…",
+  "publishedAt": "2026-12-14T09:30:00.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-ai-hulud%2F",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -754,6 +873,19 @@
   "isPR": false
  },
  {
+  "id": "beaf81bd2df0",
+  "title": "AI半導体関連の債務が2320億ドルに ビットコインは4万7000ドル割れ",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWRQTTZVQ1VSVlBmS1FnanZURE9CcDZRdHUwYmJRMldMWEZiaXBxLXVnX3l3N09rejJsdW9BZFlWQngyUmRyeFBWeWRRVkRMb2F1ZjBQa19nam1nTmg4UTR3emJQMlFweWtSZV9zeUo3SU1pV0t1UmVlOThBcmFDWlo2ZWZmb1A0cXpRMUtNYXNVSjRwSFBBcEFscnJ3b2JYQ0RYT3Z3TnJsakNoQld1XzZFUQ?oc=5",
+  "source": "CoinDesk",
+  "summary": "",
+  "publishedAt": "2026-12-14T09:14:58.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "257611c57b89",
   "title": "AI検索から外しても通常検索の順位は変わらない？Search Consoleの除外設定と、手放す前に確かめたい流入のリアル",
   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zZTViZk1JdlExOEdYOG5HZ2FnYlhMck1KbGlJQTUydkdRMUJrQ2FrWkdOakVfaHJPcnNMd21Sak1PazZ1enViMDFycDg?oc=5",
@@ -830,19 +962,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "4cee12362024",
-  "title": "そのAI導入、サイバー攻撃の入り口にしない。セキュ塾、AIセキュリティの基礎と最新事例を学ぶ2講座を開講",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJWjdwVU9BWG1BN0FSMTA3ZExmQTNuSVNQTWswQ3RPemF2MkJXWURKaURlZy1HMDJITTl5SXdNSG0yQkRiSC00SGlFanFoT1kxbzhqbVd4cl9VZklDcDZn?oc=5",
-  "source": "シブヤ経済新聞",
-  "summary": "",
-  "publishedAt": "2026-12-14T09:05:26.000Z",
-  "image": "",
-  "categories": [
-   "case"
   ],
   "isPR": false
  },
@@ -1085,7 +1204,7 @@
  {
   "id": "18be9ae2ff41",
   "title": "HelloCloud、画像を最大8枚受け付ける判定AI「Clef 2」を提供開始",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Jai1ycjZhUV9oYnh1aTVsR3puS0VRUXRpZFFMaVpndG5RTTc4cVlndjJSai1ZV2MwYlV4c2NQRHlJcDNxQ0hUeFFGZEZnenduS1h5VlFfeklBdXZrMmF2aDg2enbSAWRBVV95cUxNSWotcnI2YVFfaGJ4dWk1bEd6bktFUVF0aWRRTGlaZ3RuUU03OHFZZ3YyUmotWVdjMGJVeHNjUER5SXAzcUNIVHhRRmRGZ3p3bktYeVZRX3pJQXV2azJhdmg4Nnp2?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IeVQ5VDJxOVJMWHg1dWh0RjBaa2NLaU1xci16OWhMQWtTWnhGTDBOQWllbG9uWWxJQWlqQ0ZzZmxUZU9rcGRsczQxUng5dW1yM2FKSWNnaWc4ZTRQeERn0gFkQVVfeXFMTUlqLXJyNmFRX2hieHVpNWxHem5LRVFRdGlkUUxpWmd0blFNNzhxWWd2MlJqLVlXYzBiVXhzY1BEeUlwM3FDSFR4UUZkRmd6d25LWHlWUV96SUF1dmsyYXZoODZ6dg?oc=5",
   "source": "Infoseek",
   "summary": "",
   "publishedAt": "2026-12-14T08:36:22.000Z",
@@ -1294,6 +1413,20 @@
   "isPR": false
  },
  {
+  "id": "505af6edcb52",
+  "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
+  "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+  "source": "はてなブックマーク",
+  "summary": "OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました。 Inkling 2 Mini Base - Thinking Machines Lab …",
+  "publishedAt": "2026-12-14T08:15:52.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-inkling-2-mini-base%2F",
+  "categories": [
+   "product",
+   "business"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ccc26df7265b",
   "title": "【Algomatic】AIを前提に会社をまるごと変革する「組織AX」を本格展開し、第1弾としてパーソルマーケティングと",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSVJfWnQ1dDktNHVWanZFNmtWM2RwbHhvVm5KekdwVVFZU3BzMkNLV3JoTlRUelZGRU1zRFg5Nm5IVko1UndXX3VHaEx3MWMtajJTNUh3ZlRteUlHSEoxeEpnck5mYkRxX2l6dDA5Yk5hQWhHZ3VMWmh3cw?oc=5",
@@ -1381,19 +1514,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "505af6edcb52",
-  "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80RTA2VkY5TGJlUG9xUG9kSF9ZdzFYN3V4bUR3c2wwQVJOdmRoUS10OExKVUZLaWhQTzM2QWk5Vm5rMVRRbDlsRXhJREs0c0x5VDhXVFV2cFNGaHVsNWR5R1ZDM2Q0UQ?oc=5",
-  "source": "GIGAZINE",
-  "summary": "",
-  "publishedAt": "2026-12-14T08:03:00.000Z",
-  "image": "",
-  "categories": [
-   "product"
   ],
   "isPR": false
  },
@@ -1688,6 +1808,19 @@
   "isPR": false
  },
  {
+  "id": "826f8de3256d",
+  "title": "中国、消費・輸入拡大やAI導入加速方針示す 産業政策は従来路線",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wUHp5aFBtNjhhRnM3UWtZRU5UNThleWQ4SlY5LTMtcG9MSm1qcHJKd0RfcHZCNG04MGJaWWRpUS1qOEVvX3R2aU1ZYzZMSmRoeTFpcy1JM2NMenIxVVFMOUdJbGhZQ2dy?oc=5",
+  "source": "Science Portal Asia Pacific",
+  "summary": "",
+  "publishedAt": "2026-12-14T07:38:11.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "824080aee149",
   "title": "【横浜ロボットワールドレポート】パナソニック コネクト、AI活用でロボット導入・運用を支援",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04dHZCSWJEN2doZEppaE1PZkhUOHFSOEtzdko1NXdlOVhEYnhJa2V5SHRGM0J2V1pJaUk4eHdFQUlKZ0tWUElxb3JWNF9XTVhrN0FBZDRLMVZBcjBXcmc?oc=5",
@@ -1896,6 +2029,19 @@
    "model"
   ],
   "isPR": false
+ },
+ {
+  "id": "4cee12362024",
+  "title": "そのAI導入、サイバー攻撃の入り口にしない。セキュ塾、AIセキュリティの基礎と最新事例を学ぶ2講座を開講",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpN2JyR2Y1OThTN3Y3N1p6QnZkcDFINDNGNXplWkxhSUJSa2N0eWlRQWNxMnUwaTZwQlVBaTB3ZnR4dmVGNHVhUlpmaXkzanVZVTJwV0Y0c18zWlNMamVFVnJ4VTZRM3RST2c?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-14T07:12:25.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": true
  },
  {
   "id": "4d12be43b004",
@@ -2783,6 +2929,19 @@
   "isPR": false
  },
  {
+  "id": "c33eb81395e3",
+  "title": "パナソニックHD、ブルーヨンダー上場計画を撤回 AI連携でグループ内成長へ",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nUFRmQmZTZUNvNXk1QkdybzVYSkpFQUE1OG9jNTJtb3V1RHIteDJnZWp5dDBTb1FqZ29qRlFuTWlud2VTNWx4UzYwNGpYclB6dWRoMFVOREhxTjlPbTRxZ09sYm9INWZxSnlnMUFlenYxeUln?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-14T05:35:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
   "id": "122f301a1512",
   "title": "Google、文字起こしAIの新モデル2種を発表 最長8時間の録音処理とリアルタイム通話に対応",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FaXRWeWphYXJRby0zRHF2emhTb1BxWDNrWVV0LVdZVVFYRXlNcXhreS1YaDlqRFBqNG1icWc4NWxmYWk4RDVVb3Zody1OZ1JGbU42SGVKTnlWV1pGWUtyUi1mSQ?oc=5",
@@ -2806,6 +2965,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "73a0e77d365c",
+  "title": "「自分へのご褒美」相談シーンでAIが勧めるスキンケアブランドは、GPTが「Cle de Peau",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sVER2NVdjUmctMXc3VkF1bVJ4QjFzMGd3N0MxdHpoZjRNMGdPUkhWMm90NlBTcFc2UUV6NXpDcU01dFpBSHpYUHltSXl4bWlIRUpuNTJvWXM3UkRwN2pud3dMMmVKV0hT?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-14T05:15:26.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -3146,6 +3318,19 @@
   "image": "",
   "categories": [
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "9744a6f990c5",
+  "title": "Claudeに「Amazonの領収書を経費としてまとめて妻にメールしろ、ただしDMMカードだけは絶対に計上するな」と指示、メールの本文にご主人様の指示で除外したと書かれていた",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tdXA4ODN6b0oyci1CdWpWTkU1aTdfbDNTeEtKV3FrcmxkZm84a29YQ0pMbVZmQ19ZUVhyZE9QSEdPTFZ3UWc?oc=5",
+  "source": "Togetter",
+  "summary": "",
+  "publishedAt": "2026-12-14T04:54:27.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -3515,6 +3700,19 @@
   "summary": "",
   "publishedAt": "2026-12-14T04:26:35.000Z",
   "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c4899e6f1f82",
+  "title": "AIモデルの仕組み「分かっていない」 アンソロピックCEOが警告",
+  "url": "https://www.afpbb.com/articles/-/3667216",
+  "source": "はてなブックマーク",
+  "summary": "この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます。 ご覧になる場合にはご了承の上、クリックしてください。 【12月14日 AFP】米人工知能（AI）開発大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、AIについて「予測不可能な」技術だと述べ、同社でもAIモデルの内…",
+  "publishedAt": "2026-12-14T04:25:23.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.afpbb.com%2Farticles%2F-%2F3667216",
   "categories": [
    "other"
   ],
@@ -3996,6 +4194,19 @@
   "isPR": false
  },
  {
+  "id": "20e0f6359761",
+  "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
+  "url": "https://gigazine.net/news/20261214-meta-psival/",
+  "source": "はてなブックマーク",
+  "summary": "個別のタスクを数カ月から数年かけて実行することを想定したベンチマーク「PSIVal」をMetaが発表しました。住宅の購入、親の介護、転職といった長期間考える必要があるタスクをAIエージェントがどれだけこなせるかを測定できます。 PSIVal: Measuring Personal Superintelligence …",
+  "publishedAt": "2026-12-14T03:39:33.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-meta-psival%2F",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "815a6ea3a5e7",
   "title": "アジア株が反発、半導体株が上昇もAIへの懸念は残る - Investing.com",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sSER5OFdlN3MyeVVEMHVsWTcwUnpzQ1hhT08wbEQ3cnR2NTRzV0lNU1E2a1U4OHBvZnc1REpIbVRBR2czT2gzTnVhSU5zN2RKLXA0YVpHOVRCWi1PXzNib1lDbk5tYWhoVzdYRU1iVGE?oc=5",
@@ -4098,19 +4309,6 @@
   "image": "",
   "categories": [
    "dev"
-  ],
-  "isPR": false
- },
- {
-  "id": "20e0f6359761",
-  "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByV0dpWUZXZTNnVVFmejZtbFMweU9scU1MZXFTaTBBQXUtbEljQ2VSaFVUUlo5UlI4XzZMZUdjOVcyd1Y4ckg0aEZPdGRtUGJ6dGd4ZjFma01wOG8?oc=5",
-  "source": "GIGAZINE",
-  "summary": "",
-  "publishedAt": "2026-12-14T03:25:00.000Z",
-  "image": "",
-  "categories": [
-   "model"
   ],
   "isPR": false
  },
@@ -4285,6 +4483,19 @@
   "isPR": false
  },
  {
+  "id": "d10a5099d82a",
+  "title": "ブラックストーン、アジアAI導入でＢＣＧジンダル氏採用",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kTjI2Nno3alhLZWFzamhaUTJselF2OU5ScGVtWHB6N3kyQmFjYTM2aDZMQmJPRlpsbDM1UDA1dWt1amJEU1lnYmstRkhibERQSXdENzFYdzVpQ1NvdzZGWklNaWk4WFFZbTJMbnkxamdxS0dtZnZv?oc=5",
+  "source": "TradingView",
+  "summary": "",
+  "publishedAt": "2026-12-14T03:12:26.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4cf74b82ac81",
   "title": "なぜ「変化を恐れるな」がエンジニアにとって至言なのか、技術的負債から分かってきた。",
   "url": "https://qiita.com/haihaikazuma/items/5f22a35e5a6f20e1d260",
@@ -4307,19 +4518,6 @@
   "image": "",
   "categories": [
    "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "d10a5099d82a",
-  "title": "ブラックストーン、アジアAI導入でＢＣＧジンダル氏採用",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YVjByNUswdnVCLUlIRzVEV3JvZXJkOTlRanBJWGp1ZzBFTU4zZFBMcXNELWQ2QlloX2FMRk5EZm1vMl9FSlpRV0VFeWlRcVA2Q2FlRFhUc3NiRXp2X2RTeEd0c1JXb2pIV0NoeFFMWUhISVFyY3JGSA?oc=5",
-  "source": "TradingView",
-  "summary": "",
-  "publishedAt": "2026-12-14T03:12:00.000Z",
-  "image": "",
-  "categories": [
-   "case"
   ],
   "isPR": false
  },
@@ -4688,6 +4886,20 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "996e94fc5234",
+  "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
+  "source": "はてなブックマーク",
+  "summary": "SIerと情シスに迫られる役割転換 AIは開発現場を変えるだけではなく、SIerの稼ぎ方も、エンジニアの価値も、IT業界の序列すら変える可能性がある。ITRの甲元宏明氏は多重下請け構造について「10年は持たない」と警告した。人月ビジネ…",
+  "publishedAt": "2026-12-14T02:46:30.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fatmarkit.itmedia.co.jp%2Fait%2Farticles%2F2612%2F14%2Fnews007.html",
+  "categories": [
+   "case",
+   "dev"
   ],
   "isPR": false
  },
@@ -5878,9 +6090,9 @@
  },
  {
   "id": "2074508cf830",
-  "title": "FANZAが成人向けAI画像の生成・投稿サービス「FANZAスタジオ」を提供開始、生成ごとに課金し公開前に審査",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQVpDMjBWeXRHXzZJWGkzMkpJWjQ5SlNsU3NfbGlYV2RsWF9FeFFKR09LREN4OTVHNWZYclBpb3E2djh1bGdNSkxYbEFwYWN0WHpVM1REczl6dkRlekdYOFl5dkNkOVk?oc=5",
-  "source": "テクノエッジ TechnoEdge",
+  "title": "FANZAが成人向けAI画像の生成・投稿サービス「FANZAスタジオ」を提供開始、生成ごとに課金し公開前に審査 (テクノエッジ)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV25hdVZlbEk2MTBVUlhWWjd6bTVYTW1TSjRHeklXYW9TZ2RtaE1WNmR4S1N5U3o5R2p1RnB1dENOMWNEbVJmVk9zazJYZldxb3cxeUJ3cGJ5M1pQTkRrN0VLUFcwbWxPcTdvcWRIVDhKX0x2XzhRTE8yVFRkbDJ4b0hnTlpxTXVQTjdTVDJ3?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-14T01:24:19.000Z",
   "image": "",
@@ -5912,20 +6124,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "d9432587f190",
-  "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
-  "url": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
-  "source": "はてなブックマーク",
-  "summary": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 Nvidia Chip Prices Jump in China Black Market After U…",
-  "publishedAt": "2026-12-14T01:19:22.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-nvidia-chip-prices-in-china-black-market%2F",
-  "categories": [
-   "infra",
-   "policy"
   ],
   "isPR": false
  },
@@ -5965,6 +6163,20 @@
   "image": "",
   "categories": [
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d9432587f190",
+  "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGRncUhoNFQ5NU03MFB5WlM5cnZRX0p2a2ZxdEY0S3FCNXpoMm5FRWZ3bkY0SEdvVnF2cWpIYVFvTjJwcHotUXBLYnZQT3RZLWhiMTRYRFg3aTJsSm1yTm1lWDlYNW1HdzlPME1jdUZiTkMzOVd5cVdjV1ZOVk5GX0F3?oc=5",
+  "source": "GIGAZINE",
+  "summary": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 Nvidia Chip Prices Jump in China Black Market After U…",
+  "publishedAt": "2026-12-14T01:14:00.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261214-nvidia-chip-prices-in-china-black-market%2F",
+  "categories": [
+   "infra",
+   "policy"
   ],
   "isPR": false
  },
@@ -8059,19 +8271,6 @@
   "isPR": false
  },
  {
-  "id": "757e6f205292",
-  "title": "アドビがMeta「Muse」向けコネクタ提供、Microsoft「Copilot」とAnthropic「Claude」向け機能も拡充（Web担当者Forum）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YTy1rT1dQNXpDRU9KTVJsT2hSUkczaHJiN212aDJ0aHBTTHozSkhOT3ZPaGtLczE2bE1ZQnJDRkhWVkJkNWQzRGtaRGtlYl9jYUJCZ0NzdUNQU3dDeDdqRUZnZTVCYTROX0hEMHR0YlRlS1ZPd1g3ZGpScU9IbXc?oc=5",
-  "source": "Yahoo!ニュース",
-  "summary": "",
-  "publishedAt": "2026-12-13T22:27:41.000Z",
-  "image": "",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "7f3ec8a297f8",
   "title": "AIエージェント侵害、78％の組織が権限停止に1時間超 RSA調査",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YV3duSkpfdmRmV0d3blFTako3cnZPa3VPUi0tVWFrUi1TNENEMXJiQzdNVmZGSkEwRVh1cWJMQVpMbTRfazJoTkI1RHc2cHZVdS1BNjZ6YXpOMTMybkFlVGxPZjZoVlhGZk5uRmwwRUJCcWhG?oc=5",
@@ -8358,6 +8557,19 @@
   "source": "BigGo ファイナンス",
   "summary": "",
   "publishedAt": "2026-12-13T22:05:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "757e6f205292",
+  "title": "アドビがMeta「Muse」向けコネクタ提供、Microsoft「Copilot」とAnthropic「Claude」向け機能も拡充（Web担当者Forum）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YTy1rT1dQNXpDRU9KTVJsT2hSUkczaHJiN212aDJ0aHBTTHozSkhOT3ZPaGtLczE2bE1ZQnJDRkhWVkJkNWQzRGtaRGtlYl9jYUJCZ0NzdUNQU3dDeDdqRUZnZTVCYTROX0hEMHR0YlRlS1ZPd1g3ZGpScU9IbXc?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-13T22:01:00.000Z",
   "image": "",
   "categories": [
    "other"
