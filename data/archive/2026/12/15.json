@@ -1,5 +1,137 @@
 [
  {
+  "id": "938a7323ce64",
+  "title": "【Claude Enterprise × Entra ID】SCIM 連携で学んだ「誰が使えるか」と「どの部門か」を分けるグループ設計",
+  "url": "https://qiita.com/_it_/items/3bc61c3a95c1a4cd89cb",
+  "source": "Qiita",
+  "summary": "はじめに 今回、業務で生成AIにおける利用者のグループ設計をする機会があり、そこでの経験をまとめました。現在、Claude Enterprise（以下、Claude）を Microsoft Entra ID（以下、Entra）と SCIM 連携で配布しており、部門単位で利...",
+  "publishedAt": "2026-12-15T12:22:33.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1a574167d191",
+  "title": "認証不要Remote MCP v1.3.0で八宅風水・本命卦・2027飛星・144通り干支相性を確定計算（立春＆Agent Skills）",
+  "url": "https://zenn.dev/cardmove/articles/2404e4d05cb27e",
+  "source": "Zenn",
+  "summary": "LLMは東洋暦や四柱推命・風水の用語こそ流暢に説明できますが、境界計算のハルシネーションが非常に起きやすい領域です。たとえば「1991年1月15日生まれ男性の八宅風水・本命卦」「2027年の三煞（さんさつ）方位」「巳×申の十二支相性」をそのまま尋ねると、次の3つの誤りが頻発します。 1月1日で年を切り替える（本来は太…",
+  "publishedAt": "2026-12-15T12:11:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f92852f9fe09",
+  "title": "Orcaで学ぶGit worktreeの使い方：作業ディレクトリの確認からマージまで",
+  "url": "https://qiita.com/whitemarshall/items/f607792a1947d15e4d48",
+  "source": "Qiita",
+  "summary": "Orcaでプロジェクト横の「＋」を押すと、作業場所が増えます。ただし、普通のフォルダーとして開いたプロジェクトでは、別のワークスペースを作っても同じフォルダーを指すことがあります。2026年12月15日にWindows版Orca 1.4.304で試したときも、画面には二つの...",
+  "publishedAt": "2026-12-15T12:05:12.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c1f680e13e36",
+  "title": "Rust + axum で 308 Permanent Redirect を最短実装する 5 パターン【テスト付き】",
+  "url": "https://qiita.com/locallab/items/8d15341378c4f8a85b73",
+  "source": "Qiita",
+  "summary": "TL;DR axum では Redirect::permanent() が 308 Permanent Redirect を返す。Redirect::to() は 303、Redirect::temporary() は 307。 308 は 301 と違い、HTTP メ...",
+  "publishedAt": "2026-12-15T12:00:56.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "80d1acda64cc",
+  "title": "ちょっと便利！ Google Geminiの「話す速度」を設定可能に（ギズモード・ジャパン）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xY21iZEZhclg1LVY5Z3Bxalg0bkE4LWpUcFNSc3VselV4d0NBRXFCc3dvTGN6TmJObG5pYWdMNUhrcWdGVXg0LW9vb2VlUmRjZENEUHE5TGtiRWpJcHBTVXNkcFAtMDhndGRlaE02Q1N2aUtsUnptcXhpUWlnTkE?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-15T12:00:02.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c39349d18511",
+  "title": "SAP Cloud × AI コンサル実務の虎の巻 第3巻 ― 組織設計・基本設定",
+  "url": "https://zenn.dev/dantarg/books/sap-public-cloud-ai-v03",
+  "source": "Zenn",
+  "summary": "法人・工場・財務・物流組織、主要財務設定、CBCの設定仕様と移送、総合実習をAIと設計・検収する。全巻無料のSAP非公式実務教材。",
+  "publishedAt": "2026-12-15T11:57:34.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d0de7713861d",
+  "title": "音声文字起こしアプリの仕様書を2つのAIにレビューさせたら、前提が崩れた話",
+  "url": "https://zenn.dev/ark2020/articles/999afbea3152b6",
+  "source": "Zenn",
+  "summary": "学校の会議で使える、音声文字起こしと要約のアプリを作ろうとしています。仕様書（v0.1）を書き上げたところで、実装に入る前に、ClaudeとChatGPTの2つのAIにレビューを頼みました。 結果は、両方から「このまま実装に入るな」という判定でした。しかも2つのAIが、別々に、同じ前提の崩れを指摘してきたのです。 こ…",
+  "publishedAt": "2026-12-15T11:54:09.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "571471fff360",
+  "title": "Prefix CachingによるLLM推論の高速化",
+  "url": "https://zenn.dev/syurenuko/articles/0127ea4e7dbc4c",
+  "source": "Zenn",
+  "summary": "システムプロンプトや参照ドキュメントなどの先頭の共通プロンプトの計算をリクエスト間で再利用することで高速化が期待できるという内容です。 KVキャッシュについての解説はよく見かける一方で、Prefix Cachingに着目した解説をあまり見かけないので書きました。 例として、社内規定マニュアルをLLMに渡し、複数ユーザ…",
+  "publishedAt": "2026-12-15T11:53:13.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "692a0d682330",
+  "title": "AI時代のWebエンジニアはもっと気軽に物理デバイスを作っていい ― ESP32でSlack連携カメラを作ってみた",
+  "url": "https://zenn.dev/uguisu_blog/articles/5fb87f5f9dbfd4",
+  "source": "Zenn",
+  "summary": "うぐいすソリューションズ Advent Calendar 2026の6日目を担当するNakaeです。 大分アドカレのテーマから逸れた内容となります。ご了承ください。 皆さまも実感されているとおり、AIの進化は著しく、Webアプリケーション・スマホアプリ・ゲームなど、専門的な知識が無くてもある程度のものを簡単に作りあげ…",
+  "publishedAt": "2026-12-15T11:49:04.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "92e5c1dd5305",
+  "title": "複数のAIに作業を渡すとき、共有文書に何を書くか",
+  "url": "https://zenn.dev/agent_dev_field/articles/c90e9ac22d140c",
+  "source": "Zenn",
+  "summary": "4つのAIに業務自動化の設計・実装・検証を分けて頼んだとき、前提の説明や指摘の受け渡しに時間がかかりました。そこで役割、参照する資料、判断基準、指摘事項を共通の場所で確認できるようにしました。この記事では、次の担当が作業に着手できるように、何を渡すかを整理します。 参照先は、資料をたどれる場所が一つあれば始められます…",
+  "publishedAt": "2026-12-15T11:47:15.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "86cccae5b96e",
   "title": "AIエージェント（Meta Muse）にブラウザ定期投稿を任せて分かった2つの限界と、Android自動化（MacroDroid）併用の47時間実測ログ",
   "url": "https://qiita.com/hajikenine/items/5a6ab8886435ef91782c",
@@ -39,6 +171,34 @@
   "isPR": false
  },
  {
+  "id": "d06944389863",
+  "title": "SLF、専門家ネットワーク全体にHarveyの法律業務向けAIを導入",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHY3c09iN0dhMm04T2hWWVRjZzcyY2RSakZMc2c1dmk3X1BiZFJON0Y3U2Zqb2NNdmY2X1haRlVUeU1scjAxT0EzWU1EbGNmaFY3LXozWjV6dWthT1E0SkIteTN3ZE1naHRSYlJZd2t6X3NKRmVNVUNDSkNvQ2FnandtSWFvWXlYdHRFaUxOMERTYkRE?oc=5",
+  "source": "Unite.AI",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:45:02.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e775294a4312",
+  "title": "GPT-6.3 Astra時代のChatGPT Plus決済エラー(Payment was not approved)と電話番号認証スキップ",
+  "url": "https://zenn.dev/ayai_dev/articles/631c5fea86e98d",
+  "source": "Zenn",
+  "summary": "2026年12月の GPT-6.3 Astra 公開と Codex 拡張に伴い、開発者が ChatGPT Plus / Pro を新規契約またはデスクトップクライアント・Codex CLI を初回認証する際、決済エラーや SMS 認証で止まるケースが増えています。 本メモでは実測ベースで 2 大頻出トラブル（カード決…",
+  "publishedAt": "2026-12-15T11:41:24.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "0c85a1f5d795",
   "title": "GPT-6.3 Astra 時代の ChatGPT Plus 決済拒否（Payment was not approved）対策とデスクトップ版電話番号認証スキップ実測",
   "url": "https://qiita.com/ayai_dev/items/eca39a9557af07e3b6cf",
@@ -62,6 +222,33 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "be32f1aebc3f",
+  "title": "CSPで通信を物理遮断する完全ローカルAI機密マスキングツールを作った",
+  "url": "https://zenn.dev/temtemtemtem2/articles/be43b89e8a7430",
+  "source": "Zenn",
+  "summary": "ChatGPT・Claude・Gemini に .env、エラーログ、顧客メールを貼る前に、ローカル完結で機密情報をマスキング・回答復元するツール ZeroLeak Desk を作りました。 きっかけは「AIエージェントに自分のトークン代を稼げと丸投げしたらどこまで作れるか」という実験ですが、実務で毎日使える設計に落…",
+  "publishedAt": "2026-12-15T11:35:27.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "868f5940369a",
+  "title": "米共和党議員、AIチップ規制の強化を商務省に要求―NVIDIAへの監視強まる",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VS0cxSUc2Qk5weVhzaUtRV2FtUzdMWHE4S2JQMjFBQXpFQlNwUFVfT1hKYkNnanlLM1J2RDdrSnA5UkExSDRFUkpXN3B5M2o3Y3ZlUEtPRkxRNExBNU5MOW5EbFZjNlRfdmpad3V0SDZpTjhJ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-15T11:35:00.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "policy"
   ],
   "isPR": false
  },
@@ -92,15 +279,15 @@
   "isPR": false
  },
  {
-  "id": "80d1acda64cc",
-  "title": "ちょっと便利！ Google Geminiの「話す速度」を設定可能に",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBERWdLYXpfbjVJLUhpZWJxeG9XSld3MUo0Vi05M1VZMmJtNFM0cU5Lc242LTQzWTJYcEFLN1loVURwMWFsZ2tNRkpHMEcyNTVfQ1BsOUdoM294QzBoYndCNzlQdUFfXzBaajY5MnpVaTJmTXM?oc=5",
-  "source": "Gizmodo",
-  "summary": "",
-  "publishedAt": "2026-12-15T11:30:00.000Z",
+  "id": "43b91cfc7735",
+  "title": "AIのアウトプットに押しつぶされたので、AI秘書を使うようにした。 #ヌーラボブログリレー2026冬",
+  "url": "https://zenn.dev/foo_543674/articles/a49879840e690b",
+  "source": "Zenn",
+  "summary": "この記事はヌーラボブログリレー2026 冬 Techの15日目として投稿しています こんにちは、foo_543674と申します。 勢いで何も考えずにブログリレー参加表明しましたが、最近もっぱらコード書くことが減って、正直何書きゃいいかわからないのです。 あまり深く考えなくていいと言われたので、最近私がどういうAIのい…",
+  "publishedAt": "2026-12-15T11:27:36.000Z",
   "image": "",
   "categories": [
-   "other"
+   "dev"
   ],
   "isPR": false
  },
@@ -113,6 +300,20 @@
   "publishedAt": "2026-12-15T11:25:45.000Z",
   "image": "",
   "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "db35acdd134a",
+  "title": "すべてAI任せにしない仕組みの作り方",
+  "url": "https://zenn.dev/610birth/articles/e5202c02b52f46",
+  "source": "Zenn",
+  "summary": "「承認済み」なのに、公開されない。 当時の実装メモには、自作の投稿ツールで、承認したのに公開されなかった投稿が5件あったと記録しています。 エラーの表示はなく、「承認済み」という表示だけでは、なぜ公開されないのか分かりませんでした。 毎週、翌週のSNS投稿をゼロから考える手間を減らしたく、私は自作の投稿ツールを使って…",
+  "publishedAt": "2026-12-15T11:20:05.000Z",
+  "image": "",
+  "categories": [
+   "product",
    "dev"
   ],
   "isPR": false
@@ -137,6 +338,19 @@
   "source": "ニコニコニュース",
   "summary": "",
   "publishedAt": "2026-12-15T11:18:32.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e33ef9c561e8",
+  "title": "ローカルLLMを使っていたら、PCが勝手に落ちるようになった件",
+  "url": "https://zenn.dev/610birth/articles/46883f7aa2a1a4",
+  "source": "Zenn",
+  "summary": "ローカルLLMは、一度動いたからといって、毎日の開発で使えるとは限りませんでした。 画像生成ツールで使うモデルをあれこれ切り替えていたら、突然Windowsが落ちるようになったんです。 最初は「どのモデルならメモリに載るか」ばかり気にしていました。 でも本当に困ったのは、落ちたあとに「何が原因だったのか」を絞れなかっ…",
+  "publishedAt": "2026-12-15T11:10:05.000Z",
   "image": "",
   "categories": [
    "product"
@@ -184,6 +398,46 @@
   "isPR": false
  },
  {
+  "id": "5402c560fd54",
+  "title": "検索エンジンを作らせるベンチマークSearch-Engine-Benchを、ローカルLLMで解かせてみた",
+  "url": "https://zenn.dev/matsushima_a/articles/day-076-search-engine-bench-cli",
+  "source": "Zenn",
+  "summary": "Search-Engine Bench(SEB)は、コーディングエージェントに「検索パイプライン構築」「検索モデルの学習」「RAGシステム構築」という3系統・計47個のコンテナ化タスクを解かせて採点するベンチマークである(論文、コードはApache-2.0)。 筆者はCLIツールseb-cliを実際に動かし、CPUの…",
+  "publishedAt": "2026-12-15T11:06:19.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7174bfaace3e",
+  "title": "ローカルLLM実用自動化ハンドブック — Qwen3.6 × Python による安定構造化バッチと開示スコアリング設計",
+  "url": "https://zenn.dev/ps012025/books/local-llm-automation-handbook",
+  "source": "Zenn",
+  "summary": "Ollama（qwen3.6:35b-mlx）で実戦投入した 競合回避、NGワード誤検知防止、EDINET v2 事前フィルタリング、ハイブリッド採点、launchd 無人運用までを汎用コードキット付きで解説。",
+  "publishedAt": "2026-12-15T11:05:13.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c93c30d0b65b",
+  "title": "Ollama × Qwen3.6 で format: 'json' を指定すると出力が空になる原因と解決コード",
+  "url": "https://zenn.dev/ps012025/articles/ollama-qwen36-format-json-think-fix",
+  "source": "Zenn",
+  "summary": "Ollama の /api/chat で qwen3.6:35b-mlx などの推論モデル（Reasoning Model）を呼び出すとき、OpenAI 感覚で \"format\": \"json\" を指定すると、content が空文字で返ってきたり、改行だけを吐き続けてタイムアウトしたりする ことがあります。 原因は…",
+  "publishedAt": "2026-12-15T11:05:11.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "9edcd3da8166",
   "title": "OpenAI、2027年IPOに向け中国系広告代理店と提携し収益拡大を図る",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeVJ4aHFvZ3JxX0xhdGxGWmdmLUxVNDFEUnQzSmFmWk1DX3d6OWZNZElON1NINWdmZGZxa0Vmck8tVFVOMnVnUWoyRHFVaGxqS3h1VmpCNW80dUZyV2xHQ1ZtQnQ4TDJKX0I5bF8wOGlnUjVu?oc=5",
@@ -203,6 +457,19 @@
   "source": "九州大学",
   "summary": "",
   "publishedAt": "2026-12-15T11:04:03.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bfb49dbf0848",
+  "title": "AIが作った数学の類題、答えは合っていても1割はそのまま小テストに出せない",
+  "url": "https://zenn.dev/waitlab/articles/sakura-ai-engine-math-similar-problems",
+  "source": "Zenn",
+  "summary": "数学の授業で「類題」を出すとき、確かめるのは答えが合っているかだけではありません。元の問題と答えが同じだと、生徒は答えを写すだけで済みます。たまたま公差が0になっていれば、ねらいにした等差数列の和の公式を使わずに解けてしまいます。 AIに類題を作らせて、答えを別のAIに検算させる使い方をよく見かけます。しかし、こうし…",
+  "publishedAt": "2026-12-15T11:03:50.000Z",
   "image": "",
   "categories": [
    "other"
@@ -236,6 +503,19 @@
   "isPR": false
  },
  {
+  "id": "0e8e8abb69ac",
+  "title": "AIで作ったHTMLゲームの公開先11か所を、形式・容量・感想の形で比べた",
+  "url": "https://zenn.dev/gogashare/articles/62a7d3c43d072f",
+  "source": "Zenn",
+  "summary": "ChatGPTやClaudeにゲームを作らせると、だいたいHTMLファイルが1枚出てきます。問題はその次で、「これ、どこに置けば遊んでもらえるんだ？」で手が止まる人が多いはずです。 先に開示しておくと、筆者はGogashareの運営会社U.ZU Inc.の関係者です。自社サービスも比較に入れますが、条件は他サービスと…",
+  "publishedAt": "2026-12-15T11:03:10.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "2984978ea140",
   "title": "【本番に届くまで：つくる #6】既存の環境を取り込み、ずれと付き合う ― 今のままをコードにし、直すのは後から",
   "url": "https://qiita.com/Doc-Tanukichi/items/bce5e3a1acbe6ba1f94f",
@@ -245,6 +525,19 @@
   "image": "",
   "categories": [
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "57ceaa0491bd",
+  "title": "ローカルLLMと録音が重ならない常時稼働ノートの時間割を組む",
+  "url": "https://zenn.dev/mokudesignworks/articles/local-llm-recording-schedule",
+  "source": "Zenn",
+  "summary": "ネタDBの録音がまだ続いているところに、ローカルLLMの実行枠が来たらどうするか。24時間動かすWindowsノートの時間割は、この重なりをどう扱うかで決まります。 12月3日のPrecision横断活用プランでは、ネタDBが動いていない時間に新しい処理を入れる方針を立てました。12月4日の夜の記録では、その方針をも…",
+  "publishedAt": "2026-12-15T11:00:11.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -276,6 +569,20 @@
   "isPR": false
  },
  {
+  "id": "c0f939aaab1e",
+  "title": "AIエージェントのブラウザ自動化は「ボット検知」と「実機権限」で破綻する――実機トリガー×アプリ内ブラウザで47時間無人稼働させた設計記録",
+  "url": "https://zenn.dev/hajikenine/articles/68a807bf4cb6de",
+  "source": "Zenn",
+  "summary": "AIエージェント（Meta Muse）に匿名掲示板への定期ブラウザ投稿を自律運用させたところ、「Cloudflare Turnstile によるボット検知」と「スケジュール実行から実機ブラウザを動かせない権限境界」の2つの壁でクラウド完結構成は破綻しました。 そこで、トリガーだけを Android の軽量 UI 自動…",
+  "publishedAt": "2026-12-15T10:49:13.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "bc8da943e96d",
   "title": "半導体など世界市場見通し AI普及で2030年はことしの1.6倍に",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uM0c2X0pHRTVsUDJZNnlwVkxjVXZadXNZbzRKNUJlWG9NeE5KMmJhN2F6MUlXQS1zdDh0bkdsUzhqQjVTLVNlV0ZXTzFVRDNZdEd4QXJzVEJOMHFRcWZV?oc=5",
@@ -285,6 +592,19 @@
   "image": "",
   "categories": [
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4ae220112534",
+  "title": "Shopee APIの選択肢（2026年）：3つのルートと6件の実地テスト",
+  "url": "https://zenn.dev/everyinfra/articles/shopee-data-api-recommendation",
+  "source": "Zenn",
+  "summary": "2026年にShopee APIを探すチームには、公式Shopee API、GitHubのオープンソーススクリプト、従量課金のデータAPIという3つのルートがあります。本ガイドはEveryInfraが執筆しており、3つ目のカテゴリでテストした従量課金エンドポイントもEveryInfraが運営しています。検索は$0.0…",
+  "publishedAt": "2026-12-15T10:45:52.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -332,11 +652,10 @@
   "title": "VRAM 6GB／12GBの半年の実測から考えた、ローカルLLMに任せる仕事とクラウドに回す仕事",
   "url": "https://zenn.dev/localai_lab/articles/vram-6gb-12gb-local-or-cloud",
   "source": "Zenn",
-  "summary": "VRAM 6GB と 12GB の2台で、この半年ほどローカルLLMを測ってきました。速度の一覧は以前の記事にまとめています。この記事では速度表から一歩進めて、二つの仕事をローカルに任せて試した結果を書きます。 個人情報を含む書類を想定した下書き：簡易チェック6項目中5項目が合格 書いたコードのレビュー：ローカルの指…",
+  "summary": "この記事は、Zennfes Autumn 2026 日本マイクロソフトのテーマ「私の考えるハイブリッドLLM～実践と構想～」の実践部門への応募記事です。 VRAM 6GB と 12GB の2台で、この半年ほどローカルLLMを測ってきました。速度の一覧は以前の記事にまとめています。この記事では速度表から一歩進めて、二つ…",
   "publishedAt": "2026-12-15T10:29:29.000Z",
   "image": "",
   "categories": [
-   "policy",
    "infra"
   ],
   "isPR": false
@@ -364,6 +683,19 @@
   "image": "",
   "categories": [
    "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4b9cb2f52fa3",
+  "title": "ひとつの言葉、十人十色？ さくらのAI Engineで解釈の分かれ方を見る「コトプリズム」を作った",
+  "url": "https://zenn.dev/rushyhirosan/articles/d3a327730c1974",
+  "source": "Zenn",
+  "summary": "ひとつの言葉を、複数人の架空の人物に聞いてもらうWebアプリ「コトプリズム（KotoPrism）」を作りました。 同じ文でも受け取り方が分かれることがあるし、全員が同じになることもある。どちらも正常、という前提で作っています。 複数視点に同じ入力を渡すアプリはほかにもありますが、あいまいな日常の言葉がどう分かれるか（…",
+  "publishedAt": "2026-12-15T10:27:05.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -513,6 +845,58 @@
   "isPR": false
  },
  {
+  "id": "35289bbd6325",
+  "title": "Claude Codeの会話を2つ開いたら、社員9人が7人に巻き戻った",
+  "url": "https://zenn.dev/pcnotonari/articles/4e43caca0cc767",
+  "source": "Zenn",
+  "summary": "2026年8月14日、別の会話が社員を9人に増やした直後に、こちらの会話が7人のままの古い中身を、そのまま上書きしました。画面は一瞬、9人から7人に巻き戻りました。 神戸で中古のパソコンを直して貸しています。社内の画面に「担当が何人いて、誰が今どの仕事をしているか」を出していて、中身は1つのJSONファイルです。書い…",
+  "publishedAt": "2026-12-15T09:59:30.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c36a81c964ce",
+  "title": "VEX, CVSS, SSVC を使って脆弱性の一次調査を AI に頼む",
+  "url": "https://zenn.dev/kubell/articles/b4bbde7788652d",
+  "source": "Zenn",
+  "summary": "こんにちは。株式会社 kubell の須田です。 muse が流行っていたので「とりにくちゃん」という名前でアバターを作らせたところ、AI センスバッチリな代物が出てきたのが最近の良かった話です。 AIを人間の敵には回したくないものです この記事は kubell Advent Calendar 2026 の記事として…",
+  "publishedAt": "2026-12-15T09:57:28.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c37dfb3e4ff7",
+  "title": "DMF と Snowflake CoCo で実装するデータ品質不良の検知・診断・修復パターン",
+  "url": "https://zenn.dev/snowflakejp/articles/dmf_coco_automation_autofix",
+  "source": "Zenn",
+  "summary": "この記事はSnowflakeアドベントカレンダーの15日目の投稿です。 著者は Snowflake に所属しておりますが、本記事は個人の見解であり、所属する組織の公式見解ではありません。 Snowflake は 2026/11 の Snowflake Expedition 2026 で、Autonomous Data…",
+  "publishedAt": "2026-12-15T09:56:58.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "91d7ddeb98dd",
+  "title": "アクセンチュア、AIが迫る破壊と原点回帰",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NWTkzQ1BNOFo5SEJrRm1Fa3A2ZU1TVkY4WTMtY3JzejhRXzNoRWRYMWR2c3FWR3dDeFVkN3l1Z2FyQ2hMNktYV2hXYkd1SVE2eHYtd0x3Yk1SNGQ3aTVZ?oc=5",
+  "source": "日経クロステック",
+  "summary": "",
+  "publishedAt": "2026-12-15T09:54:21.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "7c426455a848",
   "title": "グーグル、Geminiに先回りで動くエージェントを導入 4カ国で無料、Liveは70言語超で",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qOGdISGVYbnlOMGNNNDBMc01zSmJDNzBoUTM2Z19jZWNqaWdjWWFfUDFEQzJhV1ZZVWdFaG5jcGw1SVcxcVFDc1VJRUtZX1dZdndJ?oc=5",
@@ -522,6 +906,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bc60443beac1",
+  "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+  "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+  "source": "Zenn",
+  "summary": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 個人的…",
+  "publishedAt": "2026-12-15T09:51:25.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -605,6 +1002,20 @@
   "isPR": false
  },
  {
+  "id": "364badda51b1",
+  "title": "ロリポップ！AIゲートウェイをMuseに接続して、iPhoneアプリを作った話",
+  "url": "https://zenn.dev/sam_akada/articles/30a22fc8bacc1c",
+  "source": "Zenn",
+  "summary": "ロリポップ！AIゲートウェイは、1つのAPIキーでClaude、GPT、Geminiなど多数のLLMを呼べるOpenAI互換APIです。 公式サイト: これを自分のAIアシスタント（Muse）にカスタムコネクターとして接続し、外部LLMにSwiftコードを書かせて、iPhoneアプリを2本作って実機にインストールする…",
+  "publishedAt": "2026-12-15T09:42:33.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "fd519f738f5f",
   "title": "AI時代のERPコンサルタントの現在と未来",
   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRUo4aXVpWklpdXQwaklxVEROUmszeXNRQmF0VEpPMzVuT09TRTlUbHg4aUg4QVZvQnVGemxDb0dtQWFaTjc5WDFJY3FMdmpTaFNRbVpKZWRNZzk3TmFtdzhVNy1nOTVhUXA5dEFlbHB0NGh5ODFVSHlGZmVtUV9wWm1vWGZ6SVY3aXhpWDlYcGh4WjNQSV9HaEtHNEUydUdRMFdzYVhyRjVndjROUUxRMjVnQ1I3TnN3NjNROG5hZ0o4dTNHSGFwa3dTT2d1TzRiOHpvT3l4RTgxemRYLVpteWRUa2dMd3daZVlqWDhqT3EzVkppUWVmbzZqNXE4SEFaYkVNX3drWHR0QVNPRXdv?oc=5",
@@ -666,6 +1077,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7b4edbc94f8b",
+  "title": "レノボ、超小型AIデスクトップPC「ThinkCentre X Ultra」―約1,220億パラメータのLLMを稼働可能",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByVXdKSGJpVVpUdXp5UVRRS2laV3BRbmhfUC1EcTRBdnNrVFRSMjVReEZWNkRGT3dVZUNZNzVURTZjS05SVUN6bnEwT0VOVWpMeTFrZG5tTGUzckJCdF930gFkQVVfeXFMUFlfTkdCLVdfWm5QWHF4cFdNVDNyZWZXa3BTT1RfNE5OUGsxMk9GZmpMS215UGtHTjhQYXNzRDdTQW16VkZoaGpkemVfUTFvakZmMlpsSHhuLWpGd0NxVGZQYTZvTw?oc=5",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-15T09:36:16.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -736,6 +1160,19 @@
   "isPR": false
  },
  {
+  "id": "e3e9d7e934d5",
+  "title": "AI時代、プログラマが最もすべき研修はプログラミング教室の講師なのではないか？",
+  "url": "https://zenn.dev/yossuli/articles/ai-era-need-programing-school-mentor",
+  "source": "Zenn",
+  "summary": "こんにちは 都内の某プログラミング教室で3年ほど講師をしていますyossuliと言います。 今回はAI時代においていかにプログラミング教室の講師の経験がどのように役に立っているか実体験ベースで語りたいと思います。 目次だけでも文章の概要が伝わるように作成しました。目次だけでも目を通していただけると嬉しいです。 この文…",
+  "publishedAt": "2026-12-15T09:26:52.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "9a1f51f52733",
   "title": "プレスリリース：日立の営業部門は、生成AI「活用率100%」をどう実現したのか。日立製作所のAIアンバサダー・大山友和氏が「組織で使いこなす」具体策を特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞（PR TIMES）",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55eWtJbmRadTI3WEphZVE2dkNJNjhIVHRjQWhyQ0trTDNaOFAySEZuZzFaR0tXTEwtZFNtUEpvalIwZ0dnWjltZzNaRkdJWlBZdHZGVWs0V2lCN1JhVkVCbDBJV3QyM1NF?oc=5",
@@ -759,6 +1196,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "46bb969b25c5",
+  "title": "GH-300(GitHub Copilot認定)の勉強法:2026年8月改定の出題範囲と公式の無料教材",
+  "url": "https://zenn.dev/tanakaakira1014/articles/689b3c10aeee7d",
+  "source": "Zenn",
+  "summary": "GH-300は、GitHub Copilotを安全に使いこなし、組織で管理できるかを問う認定試験です。申込みはMicrosoft Learnから行います。 出題範囲の最新版は「2026年8月7日」版です。6分野のうち「Copilotの機能を使う」が25〜30%と最も重く、Copilot CLI、Agent Mode、…",
+  "publishedAt": "2026-12-15T09:21:26.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -811,19 +1261,6 @@
   "image": "",
   "categories": [
    "product"
-  ],
-  "isPR": false
- },
- {
-  "id": "7b4edbc94f8b",
-  "title": "レノボ、超小型AIデスクトップPC「ThinkCentre X Ultra」―約1,220億パラメータのLLMを稼働可能",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LX3lWMlBtTmVJTDQzVXpBYlVCUnhHRU1lNGFEbkJzaG9uNXdnVTBkM05PMnV2Zzh0RDJ4WEUzQm1kbkVsUnFvejZkQ01wUDZqSHMzZDlrTndOZzQ5QU9kZTQ2a9IBaEFVX3lxTE1QdmNQYTRIdGFUaVpKWmREWGlFV19fN2NqcGRiRDRpZXcwNHhaaVN6N0JYZlEwd0VFZWF1REZKUkU1eXpRX3VqOTluLXRpNGdjbDdwdEpzQXYwOFFhNEZYRWdFMFBHUXB6?oc=5",
-  "source": "財経新聞",
-  "summary": "",
-  "publishedAt": "2026-12-15T09:16:16.000Z",
-  "image": "",
-  "categories": [
-   "model"
   ],
   "isPR": false
  },
@@ -3068,7 +3505,7 @@
   "id": "c4af068c9706",
   "title": "OpenAI、中国の広告会社と提携－2027年のIPO控え売上高拡大目指す、メタやグーグルに追随",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBc08zdGdMTTFpMnBYakJ6dUktNGdfanRUdVFBUnF2WWdHVnZ4THNXZXNLc21SalFfVU9NUW5YNWZFSHdlXy1sd3BLT2xqOF84TTRGbXhhSE5XRkU3UnVVNFFLSTNibGR1YVNGcnV1UGM2alBvQ3BZ?oc=5",
-  "source": "Bloomberg",
+  "source": "Bloomberg.com",
   "summary": "",
   "publishedAt": "2026-12-15T06:10:00.000Z",
   "image": "",
@@ -4313,8 +4750,8 @@
  {
   "id": "fd70cc2b2968",
   "title": "AI導入に使える補助金と開発費の目安を無料で試算 wrenが診断とシミュレーターを提供",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MOVB1d2Rob202QmpNcjZzVks0dk9ZTVZZVmRUZ0I5ZGhxR1hwRC1DeF9nT2pIWTFvZFJaYnR0SmpldmFjNHBfVW1TQ1paTVM0LW5ibXY1QkdfNnVuaUNIRFZOX1l2cTJ4dFNJenoyWXE2TTZ0YzlJcHpB?oc=5",
-  "source": "イザ！",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82S3J6TjhOUVB1aFV5MVk3dFp3NmlnMlBuTWI0M1FUNEJiUXVmbXh5SF9fWElZZS1HN0JocXBLS1ZlVWEyR1Uzd2dDMlo2d0taZkVUNHZ3Y2FHZjB5X0lNc3YtNGhsdHh4Z0RjSWNKeHVuQQ?oc=5",
+  "source": "Infoseek",
   "summary": "",
   "publishedAt": "2026-12-15T04:00:00.000Z",
   "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
@@ -5445,6 +5882,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d16dee2fd785",
+  "title": "メモリ不足の緩和は2027年後半か WSTS秋季予測とNVIDIAを巡るリスク",
+  "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news047.html",
+  "source": "はてなブックマーク",
+  "summary": "大山聡の業界スコープ（107）（1/3 ページ） 世界半導体市場統計（WSTS）は2026年12月、2026年および2027年の半導体市場予測を発表した。デバイス別の市場動向を分析するとともに、2027年後半まで続くとみられるメモリ不足や…",
+  "publishedAt": "2026-12-15T02:45:38.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Feetimes.itmedia.co.jp%2Fee%2Farticles%2F2612%2F15%2Fnews047.html",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -8344,19 +8794,6 @@
   "isPR": false
  },
  {
-  "id": "d921ff94a2f2",
-  "title": "ChatGPTがMacを見ながら操作する「Skydive」公開、声で指示して従来の5倍以上の速さ Proプラン向けに提供開始",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVlIaGpJczZBR2w3YnJ6VkdONmlieEJkd3lqSnVySzNlUFBUc0tiNWhRUWFvUnF5X0MxMEppYmFJakJub1RoenFVZTlRUzBZV2FzZUJwR24wamwzU3ZJTlM1UDNDR0M1SkllNjVsS3ZCTFhEVUttb3g4ZFpXNXBrcmJKRWZOWGlzRmdwelhB?oc=5",
-  "source": "Yahoo!ニュース",
-  "summary": "",
-  "publishedAt": "2026-12-14T23:52:54.000Z",
-  "image": "",
-  "categories": [
-   "product"
-  ],
-  "isPR": false
- },
- {
   "id": "a7552fd9a8bc",
   "title": "褒めてくれるAIが怖い。",
   "url": "https://zenn.dev/ironhotaru/articles/57ef9890d31342",
@@ -8817,6 +9254,19 @@
   "isPR": false
  },
  {
+  "id": "d921ff94a2f2",
+  "title": "ChatGPTがMacを見ながら操作する「Skydive」公開、声で指示して従来の5倍以上の速さ Proプラン向けに提供開始",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTVUtQM1VKWk5ET1NicGp0TU9HTWhwcExhSExDX0paa1pUeVB3di1uUUpjdEpXanU4UzNScmJBTzV2NkJHN2k4RjdNSi1vNUpLMFh6ZmhsYWkwTlRzYi1HSzdYUzIta2M?oc=5",
+  "source": "テクノエッジ TechnoEdge",
+  "summary": "",
+  "publishedAt": "2026-12-14T23:23:03.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "fe63be364ea6",
   "title": "OpenAIが2027年前半に上場へ ソフトバンクGの持ち分13%はいくらになるのか",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sbmVPZ1dHR0RDOGxra1JDQmk0LWw1OV9FNDZzOEs4QV94dV9ZbUlxcU13cnRVQUJFMUpLRm9wQzVfRUV1MVQ4dDFTdzhULTQ?oc=5",
@@ -8902,19 +9352,6 @@
   "summary": "",
   "publishedAt": "2026-12-14T23:12:02.000Z",
   "image": "",
-  "categories": [
-   "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "b4e9e0611222",
-  "title": "ChatGPTへの質問1回で消費する電力量はテレビ約15秒分。それでもAIの電力消費が膨らむ理由 (アスキー)",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2FBbTVKaGhtTXVER3dLY2g1OGFqa1lfczRVNDNCTFlZNFMwWnY1UkxmUzYxZnJ3MWxZbUk1MGdaTEZVdzlhX0VIaXhWVURKRk1rdjlIRU5OdjMtQzVpXzZOemVacEZSa0tPZkVfUkNMWjR3WjJhS25Qc0RuRlNOSFAtVVY1QVdkai1nV3p3?oc=5",
-  "source": "Yahoo!ニュース",
-  "summary": "OpenAIの調査によると、ChatGPTなどの1リクエストあたりの消費電力量は中央値でテレビ約15秒分に相当する。省エネ化が進む一方で膨らむAIの電力消費と、環境負荷の可視化について考える。",
-  "publishedAt": "2026-12-14T23:11:03.000Z",
-  "image": "https://ascii.jp/img/2026/12/14/4565505/s/ee64d4cd11e5f90a.png",
   "categories": [
    "infra"
   ],
@@ -9696,6 +10133,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b4e9e0611222",
+  "title": "ChatGPTへの質問1回で消費する電力量はテレビ約15秒分。それでもAIの電力消費が膨らむ理由",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EVm9SZTIxb25TVVlrTzd6SWZDWHlTcHJaaDJMREJMcWFfSWZmTjN1NmJtMmwxZ2xvTkpkZTQwak1YRW1uWXVBQVdPTGdpTk44TFFRbg?oc=5",
+  "source": "ASCII.jp",
+  "summary": "OpenAIの調査によると、ChatGPTなどの1リクエストあたりの消費電力量は中央値でテレビ約15秒分に相当する。省エネ化が進む一方で膨らむAIの電力消費と、環境負荷の可視化について考える。",
+  "publishedAt": "2026-12-14T22:00:00.000Z",
+  "image": "https://ascii.jp/img/2026/12/14/4565505/s/ee64d4cd11e5f90a.png",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
