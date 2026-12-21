@@ -39,6 +39,46 @@
   "isPR": true
  },
  {
+  "id": "3d4c10650309",
+  "title": "Muse Glimmer 1.5 を16GBのGPUで動かして、Claudeと同じ採点にかけた",
+  "url": "https://zenn.dev/cruizlab/articles/2e873e69a67bee",
+  "source": "Zenn",
+  "summary": "Meta が12月18日に出した Muse Glimmer 1.5（30B）を、VRAM 16GB のゲーム用 GPU で動かした。やらせたのは、小学校のお便りなどの画像から行事を拾う仕事。同じお便りを Claude とほかのローカルのモデルにも読ませて、同じ採点で比べた。 行事の見落としは、3回で123件中1件。測…",
+  "publishedAt": "2026-12-20T14:50:29.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d7bb0df64618",
+  "title": "microCMSで「1人用AI人狼」をサクッと作るつもりが、気づいたらDOでMutexとOutboxを書いていた話",
+  "url": "https://zenn.dev/mei999/articles/50ee885554bcd8",
+  "source": "Zenn",
+  "summary": "大変申し訳ございませんでした！！！！！！ この記事は microCMS Advent Calendar 2026 の 12月16日 の記事です。 今日が何日か？ 確認するのはやめておきましょう。盛大に遅刻しました。スライディング土下座です。 遅刻の理由ですか？ シンプルに忙しかったのと、普通に忘れてました……！！（最…",
+  "publishedAt": "2026-12-20T14:48:24.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0b4ce03c0df7",
+  "title": "Claude Code・Codex・Gemini 利用者向け：LLM API の料金比較と OSS 4層検証の実践ガイド",
+  "url": "https://zenn.dev/xiuai/articles/7b1aaad84b58e3",
+  "source": "Zenn",
+  "summary": "Claude Code や Codex、Gemini CLI などのコーディング Agent を日常的に回すようになると、API 運用で必ずぶつかる課題が 2 つあります。 同一モデル・同一トークン量で比較しにくい：公式直結とマルチモデル対応ゲートウェイでは、入力・出力・キャッシュ読み取り単価やプラットフォーム手数料…",
+  "publishedAt": "2026-12-20T14:47:31.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "59f434eb9dbf",
   "title": "マイクロソフトAI最高経営責任者、UBI財源に富裕税導入を提唱",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVItOG9WbW5LYkZDYUd1bUp0NVBxUGV4a0NqM0JEcFM4VlZqdHhhQV9jOVBJd0FFVWdNTXFFQ3pIM0JEWDJkblBqYjlRRngtOWRlekg0Y29OZXNaLVNsbVVTWW5aZWppMG9ld21naUhFVG9xQzN0NURibjFRR0JfTW9ZbVRLQ0s5Nl9IRjFQbDRRQ3FLTGFBSVh2bXFTR0k3UGhCNzNfLXZIOE5iVmxsSlplNXg?oc=5",
@@ -131,6 +171,32 @@
   "isPR": false
  },
  {
+  "id": "c1a32b0a2ed1",
+  "title": "iPhoneのサイドボタンからSiriを排除。ChatGPTやClaudeを即呼べる神アプリ「HeyAny」登場 - すまほん!!",
+  "url": "https://smhn.info/202612-heyany-iphone-side-button-ai",
+  "source": "はてなブックマーク",
+  "summary": "札幌のアプリ開発会社ラッコの代表、若林大悟さんは12月18日、iPhoneのサイドボタンから好きなAIに話しかけられるアプリ「HeyAny」をリリースしたとXで発表しました。若林さんは「Siri以外のAIをサイドボタンから呼び出したい人はぜひ！」と投稿しています。 iPhoneのサイドボタンから、好きなAIにすぐ話し…",
+  "publishedAt": "2026-12-20T14:21:37.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fsmhn.info%2F202612-heyany-iphone-side-button-ai",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "daaeb7ca83f8",
+  "title": "プログラミング未経験の私が Claude Code にアプリを作ってもらうときに気をつけている8つのこと",
+  "url": "https://zenn.dev/dosquats/articles/claude-code-tips-for-non-engineers",
+  "source": "Zenn",
+  "summary": "プログラミング未経験から、Claude Code に日本語で頼むだけで、スクワットアプリ「Do Squats」（Expo + Supabase）を作っています。iPhone は App Store の審査中、Android は Google Play のクローズドテスト中です。 この記事では、未経験者が AI に開発…",
+  "publishedAt": "2026-12-20T14:14:46.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c6a9d9dce8ba",
   "title": "GoogleがAI関連で10億ドルの罰金を科せられたのはなぜか？",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zM1FZaUJSVUl3R2lLVlh0MldTYXBIVEhYVzNweld6aTk2b1RqQTZXcHV6SkJ0ek10aDJlSk00WHVUMTAtNWdRb09vekpkV1p3SUlhblhLOWZMZ1h1dFQzOE5xcmY2NzJTUnhlcnNNMnZmN0Iwb0pjakVUMm56UQ?oc=5",
@@ -140,6 +206,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a6447f5f5c96",
+  "title": "Subako を使ってすべてのアプリケーションに自立エージェントを組み込む時代……来ている",
+  "url": "https://zenn.dev/kikuvi/articles/c4e901788eb909",
+  "source": "Zenn",
+  "summary": "この記事はSubakoアドベントカレンダー2026の20日目の記事です。Subako Advent Calendar 2026の記事一覧はこちら↓ 自立 AI エージェントが流行っていて、ますますチャットのみができる AI のフェーズは終了していっていると感じます。1 人、あるいは複数の主体として自立して動き、ユーザ…",
+  "publishedAt": "2026-12-20T14:10:15.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -166,19 +245,6 @@
   "image": "",
   "categories": [
    "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "c1a32b0a2ed1",
-  "title": "iPhoneのサイドボタンからSiriを排除。ChatGPTやClaudeを即呼べる神アプリ「HeyAny」登場",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uSHhYcUZfbU04ampTdnNBT05DYTFHOHl1M2o1Z01WR0hHaXBNNkFmcEpSbUhwMm9SeHI3NmtBSTNVVXgtMTdyXy1zekFCLS1YTkRMMUtMXzEtVDd4LVZKdTVhRdIBaEFVX3lxTE5LWDhEeS1lOTFCUlZqdkF5YnhsMVJCNGRJaFBYV01kU2JNbG9QZXR6akViZldwei1VdUZZOVVSN2J3U1MzNW1Rbjg1U0RZMW1SZGZUcXBUWlJnLUpXakh4ME9vdmlWaVRW?oc=5",
-  "source": "すまほん!!",
-  "summary": "",
-  "publishedAt": "2026-12-20T14:08:51.000Z",
-  "image": "",
-  "categories": [
-   "product"
   ],
   "isPR": false
  },
@@ -473,6 +539,20 @@
   "isPR": false
  },
  {
+  "id": "c2554c94d1ac",
+  "title": "OpenAIの資金調達ハードル上昇、貸し手がチップ担保ローンの期間を3年に短縮要求",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKcVFwUlZ3U3NOVm1PSDA1cU4tYjBlVFRUWFJtVHlVVkZ2c0ZJc3E0dTNlckFkeDdIRnJjd2YzOFFQYm5ZZ3Y0X1NNSlcyR0twcUwwVEdoLThJeW5CcVpQaWxkbUlyTWUtSWkxQW9VR2VXbWhJ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-20T12:05:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "0d69530e24aa",
   "title": "モデルによって最適なデザインハーネスは変わる",
   "url": "https://zenn.dev/motogram/articles/model-harness-fit",
@@ -690,7 +770,7 @@
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQkNNMUdFSXp4OWdLWWhrd2Z6bnhqOHQ5ejRxbThhM29WTER0ekRBQVlzY2hjT25MQzZscVk3X2oybk5JQ3JtYnpJejFCS3Jld3lsenNjQWI4NE5pd2E4S2FVMmNjalpPM1hfU0tQZVVtQkVQ?oc=5",
   "source": "BigGo ファイナンス",
   "summary": "",
-  "publishedAt": "2026-12-20T10:35:00.000Z",
+  "publishedAt": "2026-12-20T10:38:43.000Z",
   "image": "",
   "categories": [
    "other"
@@ -869,6 +949,19 @@
   "isPR": false
  },
  {
+  "id": "92cbb69597ff",
+  "title": "ChatGPT SkydiveがWindowsに対応",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtNUJSWWhaRzhwUEx5bFBLdVR5N2gtZDdXUWpjZ29naFpLSHpkMXFCM1hnVXVQZGJYZmlVMnFpeE5tYVJ6VGVZWkxJU2FqWWEwZ2E0b3E3R0pONVFzZDhmaGJkeGxKQV9Hdk9TcG55eUtBckFnNXc?oc=5",
+  "source": "remio",
+  "summary": "",
+  "publishedAt": "2026-12-20T09:43:05.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "9c9d87d6bb7f",
   "title": "Anthropic の rattle で自作ツールを検証してみた — 証明が届く所と届かない所",
   "url": "https://zenn.dev/bamboo_nova/articles/4ed18605eda216",
@@ -905,6 +998,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2824311a5335",
+  "title": "韓国銀行「AI半導体好況でも消費回復は台湾より遅れる見通し」",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WcGJjaFpBa2NnNWJMZzQ1WlI5LTl2RmRpZWd1YnpvSHlpTXRIZzB5NWxnYjJBUjRwRGJoWVN3RmR1ajM5TGpZUERsQ3ZhaGFSLWxlaVhRcTRvOG1uYWp1Vm43LXZOLVVvUGkzTGNmOHpUdXB5?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-20T09:21:17.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -1161,19 +1267,6 @@
   "isPR": false
  },
  {
-  "id": "91410957470b",
-  "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
-  "url": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/",
-  "source": "はてなブックマーク",
-  "summary": "生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング（汚染）」と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生...",
-  "publishedAt": "2026-12-20T08:37:03.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.sankei.com%2Farticle%2F20261220-X4XDY25EIBMI3NB7NVRQV7PFDM%2F",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "4b7012189e52",
   "title": "AnthropicがClaudeに「自社モデルの改善方法を教えない」制限を導入 — AI同士がAIを強化するループを断ち切る自主規制の中身と限界 - ai.freelance-job.com",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtRlFBLVFZelNyNlptZXFZVndNd1RERm4xMS1VSHBjUFZ2M2RwZENWY3pJdm5DVTZzeWxDN09QVU9MNWhUWVlTQjhYZkFRNTRFTmMzbjNTUnY0ZDZybGhaY1N1NEFqRk0xYjluZUFn?oc=5",
@@ -1195,6 +1288,19 @@
   "summary": "最近、GitHubを専用の画面ではなく、AIとのチャットを通じて操作することが増えています。 先日、個人開発で使っているGitHubのIssueにラベルを付けようとしました。GitHub MobileやSafariで操作してみたものの、どうやって付ければいいのか分かりませんでした。 そこでChatGPTに、そのIss…",
   "publishedAt": "2026-12-20T08:34:11.000Z",
   "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "91410957470b",
+  "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導 8月までで6千件超",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2YlV6VE5MZVlmYWlOMlA3bE9vUnpobUN4NnpVYVZpdlBvN1pGQ1ZvM1luTDlDMEE4ZENIMm9NanhpMGw5T19QWEtJanhYaE1lSVhHQko3RmstdWlmQ2tnRXY3ZkxfU2d3TDJadTR6T0Znemh5WGc?oc=5",
+  "source": "産経ニュース",
+  "summary": "生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング（汚染）」と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生...",
+  "publishedAt": "2026-12-20T08:26:06.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.sankei.com%2Farticle%2F20261220-X4XDY25EIBMI3NB7NVRQV7PFDM%2F",
   "categories": [
    "other"
   ],
@@ -2073,6 +2179,20 @@
   "isPR": false
  },
  {
+  "id": "31296d8ebfc5",
+  "title": "継続的に改善できるメタデータ基盤とAIでの活用について — HACK The Nikkei",
+  "url": "https://hack.nikkei.com/blog/advent20261214/",
+  "source": "はてなブックマーク",
+  "summary": "取り組みの全体像 「日経電子版の有料会員数の月別推移を見たい」。この一文からグラフを描くまでには、いくつか判断が必要です。電子版の有料契約を表すのはどの契約コードか。月末時点の契約状態はどのテーブルに残っているか。同じ人を二度数えないために、どの ID を使えばよいか。 指標の定義や集計に使うデータソ...",
+  "publishedAt": "2026-12-20T04:30:21.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fhack.nikkei.com%2Fblog%2Fadvent20261214%2F",
+  "categories": [
+   "business",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "76e92b03849e",
   "title": "GPUを購入した話",
   "url": "https://zenn.dev/m4h0x/articles/4673034eb2ad4e",
@@ -2378,19 +2498,6 @@
   "isPR": false
  },
  {
-  "id": "c1adf23e138c",
-  "title": "OpenAIの896ページ数学論文がビットコインのセキュリティ警報を引き起こすも、鍵の解読は確認されず",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ySUlvLU1qaHZrTERBdDFOMEVCenM0c2FYMHIyUHJlWVI1d0YtUC1iN3hqSWpVdWlMbU1EV0gwbWF3ZmIxN2ljRWk4cFF5WmtRSlJFa0RoVW1nUlYtRDJ3aDl4NnpmMlRSR1RCVU15Wklvclpz?oc=5",
-  "source": "BigGo ファイナンス",
-  "summary": "",
-  "publishedAt": "2026-12-20T03:01:48.000Z",
-  "image": "",
-  "categories": [
-   "model"
-  ],
-  "isPR": false
- },
- {
   "id": "84a5d4b01072",
   "title": "Geminiにカメラで見せて聞ける音声会話、米Googleが刷新 映像は履歴に残る設定に注意（いけとも） - エキスパート",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGt2NjFyMTFsV2xFYjRvSWlQMWJtdnczQ19DOXlWNmtIRmswSDQyaXZPUnZ1cC1WZWpoWkFWOUMxRkkyekotMFZ4cGNTYURDb2hoVFYzMmxULTM3ZjctSGFOQU91T2JSWjJ1WDJUVHM1N0tRM1h2dzYyTDJjaWZRbjhsRDQ3MzhY?oc=5",
@@ -2400,6 +2507,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c1adf23e138c",
+  "title": "OpenAIの896ページ数学論文がビットコインのセキュリティ警報を引き起こすも、鍵の解読は確認されず",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ySUlvLU1qaHZrTERBdDFOMEVCenM0c2FYMHIyUHJlWVI1d0YtUC1iN3hqSWpVdWlMbU1EV0gwbWF3ZmIxN2ljRWk4cFF5WmtRSlJFa0RoVW1nUlYtRDJ3aDl4NnpmMlRSR1RCVU15Wklvclpz?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-20T03:00:42.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -2638,6 +2758,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ab672bd65c73",
+  "title": "AIモデルはコンテキストウィンドウの40%使用で「バカになる」――エルヴィン・アガマザダ氏が語る「スキル」による解決策",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QUEVQeEg1QUZUajQtOHRXd2xnMkk1aXRKLTRuSHh5MkpEbDRhbHdpRzBBQUU0SXZ6TXFpdVpJOHZSOXNhX3dVX3hQRHZRdWFMQTNEV2ZIVGZydw?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-20T02:09:58.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -2917,6 +3050,20 @@
   "isPR": false
  },
  {
+  "id": "25f2edcdde4e",
+  "title": "OpenAI「GPT-6.3 Astra」、3Dゲーム開発を一変 コードを書かず20時間で完成",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53bkdWS2NObW9rbzM4V2p6aFBwRFBIaFNkWmxSdXN5dk9ZMWJUM0ZteE9PMXVuZWI4RDdqbHhKNk1jLWdBZkVLZzBuZVFOWld6UTFnRmNOYTE5MzY5WXo3ZEF3UTg3LXpZb1UyX3hteGNuRkZ0?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-20T00:57:54.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "cd59f5444e90",
   "title": "アンソロピック、AIが生物学データで見つけた発見候補数百件を公開 最大1億ドル助成（ビジネス＋IT）",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUUhzLWQzU3NSaU0zNXJibDZUSmc3aDFwUDhDOU13dGZmVmdqNktkMjM1STEwaE9mdWZWMzlDblVTVWs0Q1Y4Ujcyc19jdkFrNU9nMWZ6alhHTElQYnQ3N2tRWG82QzdURWFaa2NnQnliczZrcGRPa2xKbzlhZmc?oc=5",
@@ -3192,6 +3339,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "78bea46ca7fd",
+  "title": "Apple WatchでChatGPTの「dot」と音声で対話 iPhoneを家に置いたままでOK",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rd2dGdkpqQkFUZGMxd2Z3blpvMmYtcWJpMTVvb1JxdFdGazR6QTN1WFZRcUE0UTZnal9ELU5lWWxqRGdnbGluQWlod3AteldTbWc4ZzBKZGJyM2p0TGkwSUlXYll1WkdaS010SlU3YkJlUjBibFgxOUFHTzRvVWc?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-19T23:57:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -4083,8 +4243,8 @@
  },
  {
   "id": "5ec06595db01",
-  "title": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減 1枚目の写真・画像",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RSWU5TGtfTVc2eEVkRl9BVVpyMXRXekFxMkFBN2FpM3VDQV83djB1clhGOXhFQWg4dEZDckQtanVQSmx5SzJVa1ZRQ2xyQzM3R1RzY003NjlJSDVZWlNtZURhLS1IZ1N3QVNERFVybHd1T3NScmRv?oc=5",
+  "title": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95UHBkUm10QTZDM2JzMnZkMVRVZG9IWGVRZUZxU1VWUnRlaWxTeW56WTV3Q1RTT0NtaVBwcnljSzV4N053U1NUTkJvbVktaXpMMmVYc21ibGo2cmhSV2w2QnhPYkJRNUdN?oc=5",
   "source": "GameBusiness.jp",
   "summary": "",
   "publishedAt": "2026-12-19T21:15:02.000Z",
@@ -4384,6 +4544,32 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "de018ee3cdbd",
+  "title": "Anthropic IPOで誕生する「1兆ドル企業」──アマゾン、アルファベット、エヌビディアなどが出資企業に与える恩恵とは",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBdlNwR2E1RV9IUUJQY2ZjVE5ObzZxaEczYnFtRG9XWktrNW5RZWF4OG1FM2R3c3R1dURVX1VWN3RFSnhPczdkbklkSVRoYkE2TS1wcVZzc2ZFbVRKUGZvLUctZTNLOG50LTZ6YnBEME5pVnps?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-19T19:16:41.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "53c8ae70488e",
+  "title": "テンセント、アリババ、百度が快手のAI動画「Kling」に約4,500億円出資、中国テック大型案件に",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhRVNfREFvYk16ZkxucDRNUkxnU3UyZDc4VHhUOWlMWGwzRlhxbnpwYmRjUEwtdzhZWTVFZHQ2c1FHeWpWSWxzSWFwOUNrZDFNbDYxbkFHSHBscW1DcnBYT0NzNkVQOWUyR3BBdklwWnhMSGpQ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-19T19:14:59.000Z",
+  "image": "",
+  "categories": [
+   "business"
   ],
   "isPR": false
  },
