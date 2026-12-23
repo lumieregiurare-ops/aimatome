@@ -1,5 +1,18 @@
 [
  {
+  "id": "ea5f3d3b43bc",
+  "title": "Claude Code auto modeの内蔵安全チェック終了：/statusで分かる影響判定と移行チェック",
+  "url": "https://zenn.dev/miyan/articles/claude-code-auto-mode-safety-check-ending",
+  "source": "Zenn",
+  "summary": "Claude Code の auto mode は、ツール呼び出しの承認をユーザーではなく分類器モデルに任せる権限モードです。2026年12月7日の変更で、auto mode の「内蔵安全チェック」（クライアント側で動くチェック。本記事では後述の理由からこう読みます）を終了する方針が告知され、対象セッションに警告が出…",
+  "publishedAt": "2026-12-22T14:59:18.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "3e3923dc87a5",
   "title": "孫正義会長「教育にAI使い倒すべき」 規制や管理は必要",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZWhuaE1pVGc1ckwyT2U1T2QzX3NUSy1vQ3Y2NXdoc0hfM3dKWnJTWEZ3UUlNQnc0RDVQUERGVFZsT2haWExJZlhNSU9HQQ?oc=5",
@@ -23,6 +36,20 @@
   "categories": [
    "policy",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "df05ba28841d",
+  "title": "「猫の話しかしないLLM」を作りたい。Codexとの会話でファインチューニングから公開までできた",
+  "url": "https://zenn.dev/uniale/articles/e3da3da59470f4",
+  "source": "Zenn",
+  "summary": "「Hugging Faceでモデルを公開したい。」 そう相談すると、こんな答えが返ってきました。 猫が書類に肉球で押印しました。訂正印が増えて、最後は足跡だけになりました。 答えたのは、今回作った日本語の小型LLM NekoOnly-150M です。何を聞かれても猫の冗談で返すように教えたので、自分の公開手順を聞かれ…",
+  "publishedAt": "2026-12-22T14:39:45.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
   ],
   "isPR": false
  },
@@ -68,6 +95,19 @@
   "isPR": false
  },
  {
+  "id": "0a969241b60d",
+  "title": "スキャンPDFをそのままRAGやNotebookLMに入れるとなぜ嘘をつくのか。縦書き・表を崩さないMD前処理",
+  "url": "https://zenn.dev/smkc/articles/74f4edae94f29d",
+  "source": "Zenn",
+  "summary": "300ページある社内規程のスキャンPDF（約320MB）を NotebookLM に放り込んだら、200MBの上限エラーで弾かれた。画像を圧縮してどうにか読み込ませたものの、今度は比較表の「前年実績」と「今年度目標」を取り違えた回答が堂々と返ってくる——。 PDF を ChatGPT や Claude、Noteboo…",
+  "publishedAt": "2026-12-22T14:20:18.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "fdff2041a25e",
   "title": "アンソロピックの新Claudeが高評価も株価下落",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NZ3Q3X3RiUUtJcG40QTVGUTRrOTRzQ2ozLTZIbmxaRjc0NDE0SV9ENkhOUmtRaExKOFBFTENaQmFGQlhfYUNUQUFSOGloRnNPNmpLMHZrWmtnY242T3o1VHl6ejg3MXEyN2dtYnNKSzBobmM?oc=5",
@@ -107,6 +147,32 @@
   "isPR": false
  },
  {
+  "id": "04194e5a0e53",
+  "title": "【AIの仕組みと未来の着地点⑤】作った人たちにも、AIの中で何が起きているのか分からない",
+  "url": "https://zenn.dev/fx_hamrat/articles/3e20f16c93a747",
+  "source": "Zenn",
+  "summary": "MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 ここまで、AIがどう作られるかを書いてきました。大量の文章で次の言葉を当てる練習をさせ、指示に従う練習をさせ、人が良い答えを選ぶ。 でも、これは「どう育てたか」…",
+  "publishedAt": "2026-12-22T13:42:10.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0f4112c3639e",
+  "title": "16GBのゲーミングGPUで21BのMoEを動かすFreeTokenを、RTX 5060 Tiで実際に試した",
+  "url": "https://zenn.dev/matsushima_a/articles/day-083-freetoken-edge-moe",
+  "source": "Zenn",
+  "summary": "FreeToken(FlashML-org、Apache-2.0)は、消費者向けGPUでフロンティア級のMoE(Mixture-of-Experts)モデルを動かすことを狙ったエッジネイティブ推論エンジンである。 READMEは「290B+のフロンティアMoEを、手元のゲーミングPCで対話的な速度で動かす」と謳い、G…",
+  "publishedAt": "2026-12-22T13:37:19.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c64b23c6a93f",
   "title": "AIエージェントのログを提供しオープンモデルの開発を加速させる「commontraces」",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vd0xlbGd6d2tVOURVUFh1aFoyQ21mbVNMb0FEQnM4ZkJyVlZKSUpkWkpMQVl4OW1RS0RLOS1zbXljX2t3Sl9KbHZxbkxDdGJfSGFrc3RzdjhIRGwz?oc=5",
@@ -135,8 +201,8 @@
  {
   "id": "72d672ba6974",
   "title": "SKハイニックス 米にAI半導体用いた実証施設建設へ",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84elp3QjRTM2R0a25ZMTVjSDRRLU5rX1VzUXMyTzhRTXlqUUhkUE5WLWFhQ0I0NC1kWnN6el9LY0gzTmxQOHhvNEh0MGtuZEtJMHZPM01LWkVGdw?oc=5",
-  "source": "聯合ニュース",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McklOZ1NxbzJDVHJ0TllOZEp3ajJfenhRZkYtUUNUZTlNZkV6OFlQN0lzUWtqVDY0YUxRcUVMd1dJbHJ1MUlfbGtDaHkzYmdZckNXOTNVREMyQ2p0cWVKckZjU1pqcUtfU0lrNnVpcUlqaDk4NmpVV3E3QS05a00?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-22T13:09:39.000Z",
   "image": "",
@@ -410,6 +476,33 @@
   "isPR": true
  },
  {
+  "id": "df47f0298a02",
+  "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZDNHQllRUmduZ3VOUlhJSjdkUHJWM09ReXlJY2s5U0FuUTN0MjVOYm52MjRVRFE0dklFNWFiZFoycUFSYnJUQzc2VWVobVpFdkFkTUVxOV9NallPRXlvN2U3eEZkRWpPcXc?oc=5",
+  "source": "GIGAZINE",
+  "summary": "",
+  "publishedAt": "2026-12-22T12:15:44.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ede99ef1e221",
+  "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO",
+  "url": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
+  "source": "はてなブックマーク",
+  "summary": "こんにちは、おーしろです。 2026年12月21日にClaudeへ 3D Builds という機能がベータ版として追加されました。作りたいものを言葉で説明するとClaudeが3Dモデルを設計してくれます。シミュレーションで試すところから3Dプリント用ファイルの書き出しまで面倒を見てくれる機能です。 ちょうど手元に3D…",
+  "publishedAt": "2026-12-22T12:06:15.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fdev.classmethod.jp%2Farticles%2Fclaude-3d-builds-macbook-stand%2F",
+  "categories": [
+   "product",
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "0132b2cb34b5",
   "title": "米国がAI半導体規制を強化、中国の「レアアース札」が反撃の切り札に WSJ「サプライチェーンの脱中国化には最低18カ月」",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZ1FXaXE0U2dUUnltTjFEck56M2JxNnl0VjR3Ny1YaVBJdmc2a3FETDczYnM5bFZCZHZzZDlZRElSMWlBNzAtZVg1VzVCSnBkTjhobHltOXVoQ25UY1ltZXRpX1F1cEdNVGpwbE1LSndySTY3?oc=5",
@@ -420,19 +513,6 @@
   "categories": [
    "policy",
    "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "df47f0298a02",
-  "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZDNHQllRUmduZ3VOUlhJSjdkUHJWM09ReXlJY2s5U0FuUTN0MjVOYm52MjRVRFE0dklFNWFiZFoycUFSYnJUQzc2VWVobVpFdkFkTUVxOV9NallPRXlvN2U3eEZkRWpPcXc?oc=5",
-  "source": "GIGAZINE",
-  "summary": "",
-  "publishedAt": "2026-12-22T12:00:00.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -526,6 +606,20 @@
   "categories": [
    "case",
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "49b4401b5bf6",
+  "title": "先端半導体の遠隔利用規制 外国のAI開発懸念 経産省 (時事通信)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWVCSWdFVlpTU2N6SThOcEJLR2swWUZXMWJ5N29tN0pjWUZ0bzNsNDJkY0d6aTZDVF90UTZ5R2FTRl9oUFJKY25sY1ZtSVJMb3dIaFVUby1RWEtVU0JHbUxnYlFBZW1renBKRlhGVGxjd0JKX2ZSV0M2MVZ3N1pLbWFlcG5JNkk5Wmt2Yi1n?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-22T11:43:10.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "infra"
   ],
   "isPR": false
  },
@@ -769,7 +863,7 @@
  },
  {
   "id": "4f829db42f46",
-  "title": "【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類型」の公募要領を公開",
+  "title": "【補助金】デジタル化・AI導入補助金2026の「スマートレジ類型」「POSレジ類型」の公募要領を公開 | 経済産業省 中小企業庁",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFWWR4ZXRzajFCU0ZWSmVWclF0eWtyYkRKUGJuRmpVYmxyV0pHa0k2V3BDRWlOd01XZ1h2RkRPbm5MX0JBRk14WXI3Q2pWeTNOa05EUjBmeVY?oc=5",
   "source": "中小企業庁 ミラサポplus",
   "summary": "",
@@ -1392,6 +1486,19 @@
   "isPR": false
  },
  {
+  "id": "ab9f7b527a15",
+  "title": "「GPTs」ノーコードで「ChatGPT」をカスタマイズできる機能",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZ1VPQ3FEdFVVYjk5LURJSjUwNVNhaEM4VzRyUW5oRUdyUWVnSU5nSUo0YWJmRE5jdEgxeW5CVEt3Q2lGUG9NOGFjQ2lPaGw3NjZsOXNTeUFzdlFMVlpYWFgyMjVyLXp5?oc=5",
+  "source": "窓の杜",
+  "summary": "",
+  "publishedAt": "2026-12-22T09:05:00.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4467de5e1ef4",
   "title": "住宅設計支援ソフト「ホームズ君」がAI機能を拡充、間取りの評価・改善提案を行う「工務店AIアドバイザー」をリリース",
   "url": "https://ascii.jp/elem/000/004/463/4463385/?rss",
@@ -1492,6 +1599,19 @@
   "summary": "グーグル（Google）は21日、AIエージェントを管理するプラットフォーム「Google Antigravity」のAndroidおよびiOS向けモバイルアプリの提供を開始した。",
   "publishedAt": "2026-12-22T08:56:26.000Z",
   "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "cf0f57fb7e37",
+  "title": "さよなら Dev Containers｜TechRacho by BPS株式会社",
+  "url": "https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344",
+  "source": "はてなブックマーク",
+  "summary": "TL;DR Dev Containers はセキュリティ境界ではありません。使う場合は十分注意しましょう。代替ツールを開発したので、興味があれば使ってみてください。 いきさつ ナウでイケてる皆さんは、各々様々なやり方で生成 AI をバリバリに使いこなしていらっしゃるかと思いますが、万が一 AI が暴走したときの被害は…",
+  "publishedAt": "2026-12-22T08:46:35.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftechracho.bpsinc.jp%2Fsakahara-shintaro%2F2026_12_22%2F163344",
   "categories": [
    "product"
   ],
@@ -2389,6 +2509,33 @@
   "isPR": false
  },
  {
+  "id": "673f885f93e4",
+  "title": "Attuned、AI連携サービス「Motivation + MCP」の提供開始",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yTVN5eTBtU1llSjJXVEd2ak1oV1E3YTg5NlpPbDVyNGg4NXpfV0ZuaWtzZTVpX0JaNVZrRWoyby1BUEpiUG1Z?oc=5",
+  "source": "Dellows News",
+  "summary": "",
+  "publishedAt": "2026-12-22T06:52:07.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "115357d807f0",
+  "title": "デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)",
+  "url": "https://www.oac.or.jp/news/6116/",
+  "source": "はてなブックマーク",
+  "summary": "TOP › NEWS › デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 組織のリスクを管理し、クライアントの期待を超える独創的なクリエイティブ創出のために！ デザイン・クリエイティブの本質を問われる時代へ。 AI時代は、クリエイティブに携わる全ての人に…",
+  "publishedAt": "2026-12-22T06:48:34.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.oac.or.jp%2Fnews%2F6116%2F",
+  "categories": [
+   "policy",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "4bf57dbaefe3",
   "title": "Anthropic「Claude Opus 5.6」がすごい 3D映像やゲームが新次元に",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JV1ZobDdOdlFUalRuRkVsRWJzcXZBSVBKMnpjZnNoLVNhcUt0TUYzQmVhcFJ5WWNxR2NhaFkxZDJPbUl4TTZxTlRScnQyOUFkaXdvYg?oc=5",
@@ -2456,14 +2603,13 @@
  {
   "id": "b80bfa2522a2",
   "title": "「Claude」有料版、年末年始は利用枠が2倍に Anthropicがキャンペーン",
-  "url": "https://japan.cnet.com/article/35256784/",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxenRjeWV2bG5VUUFTRWY4bThvbGxJd1h2ZmJKRk9qZzdQNnpybGloOHotTEZjVlRxZDFaZDVrOHI5VUl1NFhvN0hjbmdrTUdEaEE?oc=5",
   "source": "CNET Japan",
   "summary": "米Anthropicは日本時間12月22日午前4時、AI「Claude」の有料プランで利用枠を実質2倍にするキャンペーンを始めた。2027年1月4日午前9時まで、プログラミング支援ツール「Claude Code」も契約プランの利用枠内で通常の2倍使える。",
   "publishedAt": "2026-12-22T06:36:00.000Z",
   "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365340-file.jpg",
   "categories": [
-   "product",
-   "business"
+   "other"
   ],
   "isPR": false
  },
@@ -2504,6 +2650,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "95348294cb65",
+  "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 価格据え置きで視覚・空間認識が大幅向上、安全対策も強化",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hRXFqdlZ6V1h2WlZiTUJKZGJkOHREVEp2bjc2enNQaEd5Ty1ncGdBSjZnZlphS1U0QWt2T2JaUkVmaTRCT192UzNxQXd1Q3lxcGVrb3pkMGZlS2tQczJQaTdlOA?oc=5",
+  "source": "株式会社インプレス",
+  "summary": "",
+  "publishedAt": "2026-12-22T06:32:41.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2166715.html",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -2692,19 +2851,6 @@
   "image": "",
   "categories": [
    "product"
-  ],
-  "isPR": false
- },
- {
-  "id": "1164d7814bd9",
-  "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wbkRBcUpzMFpENjZZSGUyM01uMHNQUmk2SFJia002RVB2dzZFQzlDTEF5NDBfbFF1ZGRQc0hPaUZaUHQtbXNtMmFlVUlEaUVFSGF4ajZOdU00U3FqbGpMRTBUYXBBYmgtZ1pNQ3loNWJmdnZyaEE?oc=5",
-  "source": "GIGAZINE",
-  "summary": "",
-  "publishedAt": "2026-12-22T06:22:55.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -3071,14 +3217,13 @@
  {
   "id": "d07272635208",
   "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-  "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-  "source": "はてなブックマーク",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHlQRkEtMndRZmZFRjdnckNMLUhzN2hBcmNkWnJyNEo4eVNHeThPaWJYeWNUQ2pPSkJGV0pBelRTNFp3c1ptY2NoSVM0QklEZWJIN2RxUUhUakc3N21fbWpxR3A0MWZFUm1UR2VQMVpaVElXU2s4ZmwtaUVZS2pCMg?oc=5",
+  "source": "GIGAZINE",
   "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練さ…",
-  "publishedAt": "2026-12-22T05:04:35.000Z",
+  "publishedAt": "2026-12-22T05:00:00.000Z",
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261222-anthropic-updating-claudes-constitution%2F",
   "categories": [
-   "product",
-   "policy"
+   "other"
   ],
   "isPR": false
  },
@@ -3785,7 +3930,7 @@
  {
   "id": "702e254d0e85",
   "title": "米人気俳優、台本外の発言でAI規制を訴える 「みんな死にたくはない」",
-  "url": "https://japan.cnet.com/article/35256771/",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTSEJlYVgxX192ODJpdXplbnRMNldUZ2JjNzlNQk95cjk4a0l1MDRwa3RtbUhmQ3Z0SkxIb3ppUGxlYjdBWHctTFhfTC1NQWFRbXc?oc=5",
   "source": "CNET Japan",
   "summary": "俳優のティモシー・シャラメさんが米人気番組「サタデー・ナイト・ライブ」で、台本にない発言をしてAIの安全保護を訴えた。専門家の警告に耳を傾けるよう求めた同氏の発言には、米国の有力政治家からも賛同の声が上がっている。",
   "publishedAt": "2026-12-22T03:36:00.000Z",
@@ -3913,6 +4058,19 @@
   "categories": [
    "product",
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1164d7814bd9",
+  "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
+  "url": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
+  "source": "はてなブックマーク",
+  "summary": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せること…",
+  "publishedAt": "2026-12-22T03:16:30.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261222-meta-muse-network-shared-spaces%2F",
+  "categories": [
+   "other"
   ],
   "isPR": false
  },
@@ -6150,7 +6308,7 @@
   "id": "4e2be7696a03",
   "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-  "source": "ITmedia AI+",
+  "source": "ITmedia NEWS",
   "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなど…",
   "publishedAt": "2026-12-21T23:50:14.000Z",
   "image": "",
@@ -6164,7 +6322,7 @@
   "id": "6c3c496a7933",
   "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-  "source": "ITmedia AI+",
+  "source": "ITmedia NEWS",
   "summary": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
   "publishedAt": "2026-12-21T23:48:55.000Z",
   "image": "",
@@ -6505,19 +6663,6 @@
   "isPR": false
  },
  {
-  "id": "95348294cb65",
-  "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上（窓の杜）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BVzBpOGk0amdib2xsNXZyRndqVDZlOHhHSTlPa2VnTXBkLUY1Z3EyYkgyaVJUNU9qTkx5QWxwU1REUHg1OEFMVVctcXg5YndqVElPWHEwRHB3UlMyMDc0Nm9WS2hMaHkzMEVHdndaTFpIcXBTbTRQdUJnM0RMZmM?oc=5",
-  "source": "Yahoo!ニュース",
-  "summary": "",
-  "publishedAt": "2026-12-21T23:15:00.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2166715.html",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "2c86662b8f20",
   "title": "「AI導入補助金」1月7日まで募集 セキュリティ対策も対象",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SZDhHTmdwQU1QMTlrcDYzOE1GWHFQVlBybTZLdFFWWHBUZkJlUllkNDAyMTBCYWdtNllwWEFpZ0JYaEh2OVdSTjVnNFBGWVhFWGc?oc=5",
@@ -6759,14 +6904,13 @@
  {
   "id": "9f94bf56fd6e",
   "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
-  "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
-  "source": "ITmedia AI+",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zejBLTENLNkwtekZaVWo4SjE1QkNSbXJWLWY5ZW5uS0VPbHVQRUpqUWViSzRiVnFWYmJaY2FFN0QtRTR4YTFrSU1UcEFHTTF3WXVuV2lMcllMbV9ROVI1WXJNa2ZySXhlRjV0Qw?oc=5",
+  "source": "ITmedia",
   "summary": "米Gartnerが注目する「使い捨てアプリ」とは何か。米Microsoftが発表したアプリ開発機能「Copilot Code」を入口に、背景や企業に求められる対応を解説する。",
   "publishedAt": "2026-12-21T23:00:00.000Z",
   "image": "",
   "categories": [
-   "product",
-   "dev"
+   "product"
   ],
   "isPR": false
  },
@@ -7168,7 +7312,7 @@
   "id": "08d112f96b85",
   "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-  "source": "ITmedia AI+",
+  "source": "ITmedia NEWS",
   "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
   "publishedAt": "2026-12-21T22:16:42.000Z",
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2612%2F22%2F2000004265%2F",
@@ -8893,7 +9037,7 @@
  {
   "id": "e5b3a9805113",
   "title": "AI関連の資金調達拡大､27年は1兆ドル規模−幅広い企業で金利負担増へ",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmJWNmVRQzRDWlVlTFhBZEJDbWMzSnJGMGpQZ3plbk13X1ZtQjl1RmdRNlU4dzl1dTBLb0FTSXJfaTdqSnBYU1A0YkFKLVA3emNhZmxaQTVKeUhyMEE2S2Z2a2szQTFRdkhrQnl2UElZVWpMZXlpeHMtNWNhRHc5UmJGb9IBf0FVX3lxTFA2Z0xXX041WGdYbEYwVlRoaDlfcUxxWmEtaDVqUjBxYjhDb2xvV0w2OU9UZVpzS3JETmRaX3BtRlBKU2hWT2cxd2VSdi03dUhNOFJwZmlOQnFVU1lOQVRwcnpxdjQ5YV9lSkJpTFdTblNwelZ3MVkxTmxHSnNJTlU?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDVLVEhUTXRjeHo5M1FKNGtpQ1pFSzRHMldsYkFiTDVIdG8wNlpSVU9tblpheUFLRzJaeTY0MTZadEw5NFpCcmtSQmQ2eThNRHYxYlR2RTcxcmo0LUt3dGJSRHZoM09QeS0yZXY0cHRpcEUxQjktZFgwamZNU2E4aWdha9IBf0FVX3lxTFA2Z0xXX041WGdYbEYwVlRoaDlfcUxxWmEtaDVqUjBxYjhDb2xvV0w2OU9UZVpzS3JETmRaX3BtRlBKU2hWT2cxd2VSdi03dUhNOFJwZmlOQnFVU1lOQVRwcnpxdjQ5YV9lSkJpTFdTblNwelZ3MVkxTmxHSnNJTlU?oc=5",
   "source": "ｄメニューニュース",
   "summary": "",
   "publishedAt": "2026-12-21T17:22:00.000Z",
@@ -9117,6 +9261,19 @@
   "isPR": false
  },
  {
+  "id": "ed6c2367c29d",
+  "title": "OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加（ビジネス＋IT）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRzBxdTlhNmtBM1AtMk5vS1V5U2ZPTXpjU3pfWnRRZm5fVk5sUHdyOGxZLWY3VXhyT08wUUo4ZVlzM2JtaWJrajd4Z3dsTWpQUXczLXJnQS11dFhBVmR4NmVmc2dUeEs5VFR2ZkUyZWpUc1NRdVAwZHdfdFRJaTA?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-21T15:55:06.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "147ddcd1faa4",
   "title": "Longsys、エッジAIデバイス向け着脱式LPDDR5/5Xメモリを発売",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXl5ME5Lamx0dVNiaURhSGxSNHQ0aXZYWUJTLWk3eTYzMVFMQXNaazBqRUdoYnhwMEZsQUVrRndXTHJvc25QTmpHSHd0Mk4tMjlzOG80djkxbjlDbWQ5Y0c3RUNwMkJsN0dQUWZ3OWxBcmRwVmZpUzZhZlluQ2NCOWpNWF9rRkZTb3BhOWZhTldSQQ?oc=5",
@@ -9139,19 +9296,6 @@
   "image": "",
   "categories": [
    "infra"
-  ],
-  "isPR": false
- },
- {
-  "id": "ed6c2367c29d",
-  "title": "OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcHhPM1dXQU1GVUMyWXJ6dVhCdE1FT2tVUE5kSGVmYV9EaHBlaEl2aVpiUUZfNG1ybmw1TU1mZFlyNUFBOWlVVkU1b2NyYmtHMEhN?oc=5",
-  "source": "ビジネス+IT",
-  "summary": "",
-  "publishedAt": "2026-12-21T15:43:00.000Z",
-  "image": "",
-  "categories": [
-   "model"
   ],
   "isPR": false
  },
