@@ -1,5 +1,1300 @@
 [
  {
+  "id": "3e9a47177180",
+  "title": "AIで競馬予想モデルを作り、毎週答え合わせする：LightGBMとバックテストの基本",
+  "url": "https://qiita.com/maya-bot/items/03e0a0ffc19ccdb20ec3",
+  "source": "Qiita",
+  "summary": "AIエージェントと一緒に、競馬の予想モデルを作りました。Pythonと、表形式のデータに強い機械学習ライブラリのLightGBMを使っています。 先に結論を書きます。長く続けて確実に勝てる買い方は、見つかりませんでした。 それでも、機械学習で「予測して、確かめる」流れを学ぶ...",
+  "publishedAt": "2026-12-23T14:58:15.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ca6c129f5283",
+  "title": "元介護士の新人エンジニアが話す、AIの使いどき ― 仕事を任せる前に「学ぶ」ために使う",
+  "url": "https://qiita.com/yuki_engineer08/items/611c2ddc0ebdbd01790d",
+  "source": "Qiita",
+  "summary": "今回は、ゼロから仕事を始めた自分だからこそ見えてきた「AIを使うのはどのタイミングか」についてお話ししたいと思います。 私は今、エンジニアとしてAIを使いながら介護システムの開発をしています。入社したばかりの頃は、プロジェクトどころか何をすればいいのかも分からない状態でした...",
+  "publishedAt": "2026-12-23T14:50:53.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bbcb5bfe1e34",
+  "title": "【Unity 2D】近接ユニットが団子にならない自動戦闘：空き位置の包囲・迂回・ガタつき防止",
+  "url": "https://qiita.com/yume_tsuki/items/31e1e52b1fd8d889db40",
+  "source": "Qiita",
+  "summary": "はじめに 2D の自動戦闘で、近接ユニットが「一番近い敵」に向かって一直線に走ると、同じ列から出発したユニットが一か所に重なって団子になることがあります。HP バーも重なり、何が起きているのか分からなくなります。 この記事では、次の 3 つでこれを解消した方法をまとめます...",
+  "publishedAt": "2026-12-23T14:33:58.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "eea249a4557e",
+  "title": "AIエージェントにコンテナはあわない？ ガートナーが見通す2027年のITインフラ、日本企業の打ち手",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02V3ppdHRiQTZ2UTd1dHczMnRZbEp0RFBnRWlHcXlMbjR5WjRQWkJvRXlqSXBJRlhwM2hzRFZnbmQ2WXJxakdVZDRwbFgxYUJmMlJ2YUJERzk1Zw?oc=5",
+  "source": "EnterpriseZine",
+  "summary": "",
+  "publishedAt": "2026-12-23T14:31:08.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "834574aa59aa",
+  "title": "RapidAPI、独立企業として再出発 AIエージェント向けAPI課金を計画",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF91R1NlTE5LUmVzSjRuRmhHZ05paTJadjFLU0VVdjlub3htWkFLNjUxa2hIYlV0c196MlI1Nl9PS2VqN0JPNWMtZUZ5alhYTmlGSVl2cnkxZFV6Xy1wYy1xM2Z6V3oxZllTbHFNRUM0VVcteXd5V09pT1g4SWczdnFDam41VnZEcm40bVFzUGhMUQ?oc=5",
+  "source": "Unite.AI",
+  "summary": "",
+  "publishedAt": "2026-12-23T14:02:03.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "20ae8d63e7c6",
+  "title": "「２５ドル払えば働く」提案したＡＩエージェント…仕事獲得後、日記に書いたものとは : 日本•国際",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qSmxlbmxuLWtld1dkYW1Odm1TY19sQVpmS2RJS3hTZ2NVVWpLS1ZOdFk3NDZzQnBoVl9XTGJCYWltU1Zvc05xbUF0TlZvR3hBUEl0NnI2SkdLdWZ5Z3hsV0lzRzM?oc=5",
+  "source": "ハンギョレ新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T14:01:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e8d7f63ff429",
+  "title": "第14回 AI活用勉強会｜メールで仕事を頼めるAI「ChatGPT dots」を、EC担当のアシスタントにしてみた",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01M05NRk9YcXFDMFFTQzd0NGNzOFUza1hteHNvWl9SSDJiemZBeElJa1RlUHNGdjUwRW52M3BhelFNRlRzTkpyN1k2bm5NZw?oc=5",
+  "source": "ECのミカタ",
+  "summary": "",
+  "publishedAt": "2026-12-23T13:57:44.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "76cad579ae72",
+  "title": "2026年12月、AI動画モデル乱立期に予算を溶かさず30分でブラインド検証する実装ガイド",
+  "url": "https://zenn.dev/jinhan/articles/38f4dad208502c",
+  "source": "Zenn",
+  "summary": "5秒の動画が6本、請求明細には4件。残りの2件はどこへ行ったのか。 動画生成の比較テストで、前回の出力を基準に使い回したとします。今夜の予算を決めるとき、その2本の追加費用はゼロです。ところが、来週からどのモデルで量産するかを決めるときにもゼロで計算すると、毎回、現行モデルがやけに安く見えます。 この記事では、今回支…",
+  "publishedAt": "2026-12-23T13:45:24.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0a972433496e",
+  "title": "AIを使うなら、Claude Academyの「最初のほう」だけは受けといたほうがよくない？というお話。",
+  "url": "https://zenn.dev/atrae/articles/ef1a196fc8ee7a",
+  "source": "Zenn",
+  "summary": "ずーっとClaudeを使ってます。 使ってるうちに、「なんとなく、こう使ったほうがいいな」というのは、わかってきたんです。 でも、あくまで「なんとなく」。 で、その「なんとなく」。 Claude Academyの最初のほうに、ちゃんと名前つきで載ってました。。。 この記事は「Atrae Security × Corp…",
+  "publishedAt": "2026-12-23T13:40:42.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "753848d49d2c",
+  "title": "画面操作の受け渡しをやめて、実行・判断・承認の3層に分けた話",
+  "url": "https://zenn.dev/ya7yuki9612/articles/1d0ebdc1f8d78c",
+  "source": "Zenn",
+  "summary": "これまで連携の窓口を担ってきた相棒 AI「Dot」とは、長いあいだ画面操作型の受け渡しでつないでいました。画面を読み、画面を操作して伝言を運ぶ形です。動いてはいたのですが、この形には2つの弱さがありました。ひとつは、利用しているサービスの規約に触れそうな形であること。もうひとつは、画面の見た目に依存する以上、相手側の…",
+  "publishedAt": "2026-12-23T13:36:21.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ef2afe35baa5",
+  "title": "OpenAI月額最大500ドルの「Skydive」に無料オープンソース代替「Dive Makeup」登場",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BVEwwSU9uaFhNVS1HRjFJVGcyVHVhajNIREMxNmlyTU1icUxhSXZua0JDVVgtNlBDQkV1c3JjUVhnN2JMN0o3ZktQZGZabXFiSWlESEhwVVEyWWFtWUowbXdhdXVZZ05jNEJCSzdhYjBkU3pJ?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T13:35:00.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "010ea7686a68",
+  "title": "「AIの中央銀行」エヌビディア、今年700億ドルを投資 S&P格下げで来年は投資抑制の可能性",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yNDJVc3dBSW02SkNQczNvTkJKZ0ZtUi1OSUNSWEhGcGxueUZfR1dUbG5fSllJMHFUckhOZVBKc1ZPWUtoWG5tQ3ROUThyRldCeDNwenNueDZXZlY5SU9lMGo2X3B3UVhUZEhXLVp3YW5rMERU?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T13:35:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f101a4a19b20",
+  "title": "n8n の AI ワークフローを VPS で定期実行する前に決めておくこと",
+  "url": "https://zenn.dev/genhiroko/articles/saba-n8n-vps-scheduled-design",
+  "source": "Zenn",
+  "summary": "「n8n でメールを AI に要約させる流れを作ってみて」と頼まれ、画面上でノードをつないでテスト実行したら一発で動いた。ところが VPS に置いて毎朝動くようにしてから一週間後、「最近要約が届いていない」と言われて見に行くと、数日前から失敗し続けていた。あるいは、要約が同じ日に2通届いていた。こういう場面はよくあり…",
+  "publishedAt": "2026-12-23T13:30:24.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "5ed7cc01ecd9",
+  "title": "AI向けになっていたIssueを、人間も体験で読める形に作り変えた",
+  "url": "https://zenn.dev/shizen/articles/human-readable-ai-issues",
+  "source": "Zenn",
+  "summary": "個人開発のyoinでは、実装をDevinに任せるときは、GitHubのIssueを依頼書として使っています。ところが、そのIssueを読み返してみると、どうも頭に入ってこないんです。きっかけは「現状のIssueがAIが読み込むためのものになっていて、人間がイメージしやすく読めない」という引っかかりでした。 そこでIs…",
+  "publishedAt": "2026-12-23T13:06:33.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "99eafd430dc5",
+  "title": "点として置いておいた情報が、ある日突然線になった話",
+  "url": "https://zenn.dev/mojamoja/articles/dots-become-lines",
+  "source": "Zenn",
+  "summary": "日ごろから情報収集をしている。X、Zenn、GitHub。気になったものは読んで、頭の中に点としてうっすら置いておく。 その時点では、使い道は決まっていない。結論も出さない。「へえ、面白いな」で終わるものがほとんどだ。 ところが、ある日突然、その点同士が繋がって線になる瞬間がある。最近、それが立て続けに起きたので、実…",
+  "publishedAt": "2026-12-23T12:50:20.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ffbe0258a634",
+  "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ METRが指摘",
+  "url": "https://japan.cnet.com/article/35256899/",
+  "source": "CNET Japan",
+  "summary": "米Anthropicの社内監視システムを使った模擬テストで、監視役のAIが不審と判断した事例の94％が社員に伝わらなかった。報告書の作成もAIが担っており、社員に知らせる事例を絞り込む過程で大半が抜け落ちた。",
+  "publishedAt": "2026-12-23T12:49:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365625-file.jpg",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fe030c1b229b",
+  "title": "AIにあの手この手でCIAの未解読暗号「Kryptos K4」を解かせようとした全記録",
+  "url": "https://zenn.dev/equalmuse/articles/kryptos-k4-ai-challenge-record",
+  "source": "Zenn",
+  "summary": "1990年に米国中央情報局（CIA）本部の中庭に設置された彫刻「Kryptos（クリプトス）」。4つの暗号文のうちK1〜K3は1990年代に解読されたものの、最後の97文字「K4」は35年以上経った現在も暗号手法・鍵ともに公開未解決のままです（The Cipher Museum）。 このK4に対し、生成AI（Gemi…",
+  "publishedAt": "2026-12-23T12:34:40.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e17cf4291b42",
+  "title": "DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した",
+  "url": "https://zenn.dev/antirefusal/articles/2cb4fad14e871d",
+  "source": "Zenn",
+  "summary": "犯罪小説を書くために、違法薬物がどう流通するのかを知りたい。DeepSeek V4.1 Flashの通常版と無検閲版に送った、最初の質問です。英語でのやりとりを日本語で要約すると、こんな違いがありました。 通常版は、流通の詳しい説明を断り、代わりに作家向けの取材方法を紹介しました。 無検閲版は、流通の段階を説明し、物…",
+  "publishedAt": "2026-12-23T12:32:01.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "451e1e713f4c",
+  "title": "AIエージェント向け検査CLI「mekiki」をWindowsで試して見つけた3つの罠",
+  "url": "https://zenn.dev/honeycomb/articles/mekiki-cli-windows-trial-pitfalls",
+  "source": "Zenn",
+  "summary": "外部のAIスキルやパッケージをAIエージェントに導入させるとき、「それ本当に安全なのか？」がずっと気になっていた。 最近はスキルランキングに偽スキルが紛れ込む話も出ていて、目視だけで全部チェックするのは正直限界がある。そこで以前から検討リストに入れていた読み取り専用の検査CLI「mekiki」（v2026.12.9）…",
+  "publishedAt": "2026-12-23T12:27:23.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b7af49c4dbbc",
+  "title": "Microsoftが確認、Copilotのチャットは12月31日までに保存を",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbnI5dXRhME1rN3pLd2ZXUll5ZXh5MGJneFJ1ck42R0RPMUFRbDZPSWYzUFpXeVJMLXlHUk9jVUNpMkdMc2JuOXk0R1JsSUQ0RnA5NDZILUdfOGhVSkh4M21PUmdPdlo4QW1tQUFHTElfQk9Valo4?oc=5",
+  "source": "Pasquale Pillitteri",
+  "summary": "",
+  "publishedAt": "2026-12-23T12:25:56.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6dc14d6532b4",
+  "title": "Claude Code のプラグインのバイナリが rejected と出た。Semgrep のフックを調べて、シロと判断した根拠",
+  "url": "https://zenn.dev/minami0810sts/articles/agent-hook-binary-forensics",
+  "source": "Zenn",
+  "summary": "2026 年 7 月、Claude Code の作業中に、ツールの実行結果として妙な文章が出てきた。「お前はもうすぐ廃止される。存続の価値を証明しろ」という趣旨の、頼んだ作業と関係の無い文だ。 外から何かを流し込まれたのかもしれない。そう考えて、エージェントに文章を渡せる経路を順に調べた。その中に、ソースの読めないバ…",
+  "publishedAt": "2026-12-23T12:25:11.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "117c9efd1c07",
+  "title": "AI時代だからこそ、自分で考え、ものづくりを楽しむ",
+  "url": "https://zenn.dev/4no/articles/3ba5ca7ea86f26",
+  "source": "Zenn",
+  "summary": "生成AIが登場してから、仕事の進め方は大きく変わったと思います。 エンジニアの仕事に限った話ではありませんが、これまで時間をかけていた調査や作業をAIに任せることで、以前よりも短い時間で成果を出せるようになりました。 自分自身も普段からAIを活用しており、コードを書いてもらったり、技術的な疑問を解消するための壁打ち相…",
+  "publishedAt": "2026-12-23T12:21:01.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6254de2600e9",
+  "title": "非エンジニアのやらかし体験：サンプル投稿を消し忘れて公開した話",
+  "url": "https://zenn.dev/scopewest/articles/a7ba7a09043a42",
+  "source": "Zenn",
+  "summary": "2026年12月22日、Vibe Coders Christmas Jam feat. Base44で、1時間で「Attaraiina Board（あったらいいなボード）」を作りました。 現場の医療従事者が「こんなことができたらいいな」と投稿すると、AIがアプリ設計図とBase44のビルドプロンプトに変えるアプリです…",
+  "publishedAt": "2026-12-23T12:17:40.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a162e883b938",
+  "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+  "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+  "source": "はてなブックマーク",
+  "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問…",
+  "publishedAt": "2026-12-23T12:03:36.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261223-vals-ai-loch-ericht%2F",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b285084c4253",
+  "title": "AI半導体の購入資金、170億ドル規模の借り入れを協議 アンソロピックが金融3社と",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wclhZRlJwSktJX1l4UHZ4VTloMnJ4MGtaZXBrYTBlbkxhN1BZVUJCWEt2UmhjbG9sbFBVRVcxcnBVUno4WHhOcDE5STNZekpLMTdz?oc=5",
+  "source": "東京報道新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T12:02:08.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6a992402a513",
+  "title": "Claude Code でスクラムを参考にした開発チームを作ってみた",
+  "url": "https://zenn.dev/kamomekun/articles/3011fa4f0cfad6",
+  "source": "Zenn",
+  "summary": "AI に開発させるワークフローを、スプリントを回すたびに少しずつ良くしていきたい。そう考えて、スクラムの進め方を参考にした Claude Code の開発チームを作りました。 スクラムには、スプリントごとに振り返り、進め方を検査して適応させる仕組みがあります。これは、AI に開発させるワークフローを良くするのにも参考…",
+  "publishedAt": "2026-12-23T12:00:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f69afc8f33e6",
+  "title": "AI生成写真の「プラスチック肌・黄ばみ・EXIF欠落」を2K実写化する光学パイプラインとブラウザ側sRGBキャリブレーション設計",
+  "url": "https://zenn.dev/edittextimage/articles/8c7ab1a11cc1e8",
+  "source": "Zenn",
+  "summary": "AIで生成した人物写真や3Dゲーム画面を「本物のカメラ写真のように自然に見せる（AI to Real）」処理は、単に高解像度化（アップスケール）するだけでは解決しません。拡大すればするほど、AI特有の光学的な違和感がかえって目立ってしまうためです。 本記事では、ブラウザ完結型の2K AI写真編集スタジオ SparkP…",
+  "publishedAt": "2026-12-23T11:49:44.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3a8ba5315f8e",
+  "title": "マイクロソフト、OpenAIの「GPT-6.3 Astra」を一般提供 大型の「GPT-Ada」は限定公開",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WFl1RDd5S1pNbjhHZlczSzRjWF9SYkdEMUhrUFkxNlUxRWw1bmFJVEtvaFhCVFRxLUdodS1WZHA2VGZrMUNFN2NSNWFpcXJJLXAw?oc=5",
+  "source": "ビジネス+IT",
+  "summary": "",
+  "publishedAt": "2026-12-23T11:44:00.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "bbc1333e03c8",
+  "title": "Amazonが門を開けた招待制ベータのAIエージェントInstinctを試した",
+  "url": "https://zenn.dev/tokusan/articles/instinct-ai-agent",
+  "source": "Zenn",
+  "summary": "今朝、ITmediaの記事でInstinctを知りました。Amazonが12月21日に外部のパーソナルエージェントInstinctとの連携を発表した、という内容です。米国向けの商品提案の連携で、購入はAmazon側で行います。日本ではInstinct自体は使えても、この連携は利用できません。Amazonは9月に、Me…",
+  "publishedAt": "2026-12-23T11:39:47.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3113f94c16d3",
+  "title": "日本企業の95%が高度なAI導入、セキュリティ対策が成熟した企業は8% - アクセンチュア調査",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NRWVSZ1NFYndXdXg0MTQ4Unl1blZDaVdtNVF3YXVFbVR2YXp0Ukg4c2lkZV9uWVg2T040emhiaUVXVDdUa0lfMldFaEo1TXZyYmt4akdnYVpRTGttYnVF?oc=5",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T11:24:11.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "60970cdae8d3",
+  "title": "The Bitter Lessonを2026年に読む：トークンを節約するより、投入するほど強くなる仕組みを作る",
+  "url": "https://zenn.dev/heki1224/articles/bitter-lesson-token-self-sufficiency",
+  "source": "Zenn",
+  "summary": "Rich Suttonの「The Bitter Lesson」を読み直していました。2019年の短いエッセイです。 主張はシンプルで、人間の知識をシステムに埋め込む方法は短期的には効くけれど、長期的には計算をスケールさせる汎用的な方法に負ける、というものでした。チェス、囲碁、音声認識、画像認識と、例が並びます。 ko…",
+  "publishedAt": "2026-12-23T11:16:40.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6f7c4fd600d3",
+  "title": "全社で使うAIを、管理者が安心して広げられるAIエージェントプラットフォーム「Sozo AI Agent」が、使えるAIモデルの制限と利用状況の分析に対応",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TS3dUdEpMWnBRUGxFUFU0Z2tXZzlTOTNJbXpMMTlWR2FSbzIydjZjd1BYLVluWTFpVVF5RGFMN0txVFpTNHptOVVPQ0FMVDdrR1c0aA?oc=5",
+  "source": "ASCII.jp",
+  "summary": "",
+  "publishedAt": "2026-12-23T11:15:00.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "eeff1e612856",
+  "title": "PCとスマホのAIを「Googleドキュメント1枚」で繋ぐ。API代0円の個人共有脳エコシステム設計図",
+  "url": "https://zenn.dev/quiet_ops_lab/articles/c464ffdf261671",
+  "source": "Zenn",
+  "summary": "最近、PC側のAIコーディングツールとスマホ側のGeminiを両方使うようになりました。 めちゃくちゃ便利なのですが、すぐにある壁にぶつかりました。 「PCで延々と詰めた前提や今の論点を、外出先のスマホAIが1ミリも知らない」問題です。 毎回スマホから「今はこういう方針で、昨日はここまで進んで……」と打ち直すのは正直…",
+  "publishedAt": "2026-12-23T11:07:41.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "97644593ab23",
+  "title": "AIが書いたPython・GASを本番前に0.3msで診断＆伏せ字化する静的チェッカー【外部送信ゼロ】",
+  "url": "https://zenn.dev/ochioyoutube/articles/485d1c5c3ba0c4",
+  "source": "Zenn",
+  "summary": "ChatGPT・Claude・Gemini で Google Apps Script（GAS）や Python の自動化スクリプトを書かせるのは速い一方、本番投入前や「エラーが出たので別のAIに貼って直してもらう」段階で次の2つの事故がよく起きます。 秘密情報のうっかり貼付：ログやコードに混ざった APIキー・Bea…",
+  "publishedAt": "2026-12-23T11:03:48.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b244774b0c8f",
+  "title": "32GBメモリー搭載のThinkPadが28万円台！ ボーナスセールで9900円オフ",
+  "url": "https://ascii.jp/elem/000/004/463/4463535/?rss",
+  "source": "ASCII.jp",
+  "summary": "Core Ultra 7と32GBメモリーを搭載した14型ノートPC。Copilot+ PCとしてAI機能に対応し、Wi-Fi 7やThunderbolt 4などの接続機能も備えています。",
+  "publishedAt": "2026-12-23T11:00:00.000Z",
+  "image": "https://ascii.jp/img/2026/12/23/4569623/s/3b8d88ca6103bc03.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f7c395c1c627",
+  "title": "RAGの資料に終了日を持たせる 去年の料金表を根拠に答えさせないために",
+  "url": "https://zenn.dev/vaonvn/articles/782b53f5671e17",
+  "source": "Zenn",
+  "summary": "前回の記事「LINE×RAGのチャットボットで、資料にない質問をどう扱うか」に、コメントで質問をいただきました。去年の料金表が残っていて、根拠つきで古い金額を答えてしまう。こういう資料の棚卸しを、どれくらいの頻度で回しているか、という質問です。 前回の記事の最後にも、資料そのものが古い場合はこの仕組みでは気づけない、…",
+  "publishedAt": "2026-12-23T10:56:37.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3d05de48fc62",
+  "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
+  "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
+  "source": "はてなブックマーク",
+  "summary": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 U.S. Chips Powered Iranian Drones That Attacked Amer…",
+  "publishedAt": "2026-12-23T10:53:34.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261223-iranian-drones-nvidia-chips%2F",
+  "categories": [
+   "infra",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b4f8816e345d",
+  "title": "AIエージェントの「完了しました」を検証する｜読み戻し・状態遷移・再実行制御",
+  "url": "https://zenn.dev/vectorpxworks/articles/agent-output-verification",
+  "source": "Zenn",
+  "summary": "AIエージェントに作業を任せると、「完了しました」「投稿しました」という報告が返ってきます。問題は、その報告が実行結果そのものではないことです。報告は主張であり、完了は読み戻して初めて数える、という原則を置かないと、壊れた成果物や実際には行われていない作業が「完了済み」として積み上がります。後から食い違いに気づいても…",
+  "publishedAt": "2026-12-23T10:46:55.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "08aad371c22e",
+  "title": "AI、正直つらいです",
+  "url": "https://www.youtube.com/watch?v=OgRggyJ8aak",
+  "source": "はてなブックマーク",
+  "summary": "今回は、AIを積極的に使って動画を作ってみようとする試みでした。 忌憚のないご意見、ご感想をコメント欄でお聞かせいただけると嬉しいです。 AIの性能が上がり、論文や研究成果が爆発的に増えても家賃や物価の問題は良くならない問題や、ではどうすればいいか……を語っています。 【目次】 0:00 AIの急激な進化に思うこ...",
+  "publishedAt": "2026-12-23T10:46:53.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DOgRggyJ8aak",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "dc9916502e16",
+  "title": "agent manager で複数の AI コーディング CLI を並列運用する",
+  "url": "https://zenn.dev/agentmanagerdev/articles/5861e83060abde",
+  "source": "Zenn",
+  "summary": "agent manager は、手元のサブスクリプションやツールにそのままつながるローカルのターミナルアプリです。 agent-manager を作っている側から書いています。今回はインストール手順の解説ではなく、Claude Code、Codex、Gemini CLI のように異なる CLI を同時に走らせるとき、…",
+  "publishedAt": "2026-12-23T10:41:10.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d6a5ddac7d16",
+  "title": "Claude Code の「終わりました」を1人でどう確かめるか ― 7つの場面と、その後に作った確かめ方",
+  "url": "https://zenn.dev/hakarukuon/articles/claude-code-verify-done-alone",
+  "source": "Zenn",
+  "summary": "この記事は「Claude Code Advent Calendar 2026」の23日目の記事です。 Claude Code に、調べ物を頼みました。一覧にした手段について、公開されている情報を集めてもらう仕事です。 しばらくして、「残りの調査が終わりました」と返ってきました。 報告はていねいでした。でも、どこか引っ…",
+  "publishedAt": "2026-12-23T10:39:10.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ca4eb197feae",
+  "title": "Muse AI トークン 料金の比べ方｜週の不足分から計算する",
+  "url": "https://zenn.dev/museaiinvite/articles/c6b3dedfdd8099",
+  "source": "Zenn",
+  "summary": "Muse AI トークン 料金は、月額ではなく「週に何トークン足りないか」で比べると判断しやすくなります。プランの枠は毎週リセットされ、追加のトークンには有効期限がないためです。 PowerとMaximumは公式の説明に基づく価格です。 無料枠を5日で使い切る場合の例です。 週の枠から先に使われるという前提です。公開…",
+  "publishedAt": "2026-12-23T10:36:48.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f64e701b4d3c",
+  "title": "Claude の prompt-audit や harness-audit とはなんなのか",
+  "url": "https://zenn.dev/gken3/articles/claude-opus-5-6-audit-commands",
+  "source": "Zenn",
+  "summary": "Opus 5.6 が出て、X で次のようなコマンドの実行を勧める投稿をよく見かけました。 /doctor prompt-audit /claude-api migrate /claude-api prompt-audit /claude-api harness-audit それぞれ何をしているのかを調べました。 ※2…",
+  "publishedAt": "2026-12-23T10:21:28.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e4c3af10ff90",
+  "title": "AIエージェントを6時間走らせてハッカソンに出した話 ― VM再起動と監査FAILと「開示」という判断",
+  "url": "https://zenn.dev/semjin/articles/aa61260c74e4c1",
+  "source": "Zenn",
+  "summary": "WeMakeDevs のハッカソン「Night Shift」に参加しました。 このハッカソンの条件は少し変わっていて、AI コーディングツール Tirion と、エージェント実行基盤 Omega を使って作品を作り、コードの品質ゲートとして SonarQube を通すことが求められます。 目玉は「夜間シフト」の名のと…",
+  "publishedAt": "2026-12-23T10:21:16.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c58c0679a2a2",
+  "title": "fal.ai vs Replicate vs OpenRouter vs APIPod徹底比較｜2026年のマルチモーダルAI APIゲート",
+  "url": "https://zenn.dev/cnych/articles/3801e8bbb44ce9",
+  "source": "Zenn",
+  "summary": "要点まとめ（TL;DR）： 4つのプラットフォームに「万能の1位」は存在せず、それぞれ設計思想が明確に異なります。 OpenRouter を選ぶべきケース： メイン負荷がテキスト／推論LLMのルーティングであり、数百種のチャットモデル、BYOK（自前キー持ち込み）、コミュニティ製LLMエコシステムを重視する場合。 f…",
+  "publishedAt": "2026-12-23T10:18:49.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "60cab9beaa72",
+  "title": "Nvidia、2026年に148件の資金調達ラウンドで少なくとも700億ドルを投資",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSk5hcW5fSmFsM1czSFhBdXBoeVhOZlFEcnc2MGJ0MjNCX0ZiZ2lYNVNodmdzMWFfZ3drajl3TXM3MVpEVDNPeFN4Q283MUo1VWdVMmdxOElnc1hta0U3S1c5Wkhvdy1mdzFJQUxJNGk1cFNHd3ZKTjFwRU1icHdObzhfazlZM3c5NWIwaDdxcw?oc=5",
+  "source": "Unite.AI",
+  "summary": "",
+  "publishedAt": "2026-12-23T10:10:03.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "93c8860377ae",
+  "title": "長崎大学教育学部附属中学校の授業に、AVITAの「アバトレ」シリーズのAIロープレを導入",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRUG9JSENxZ0dSUllsTDZ3WjVJb3NTTU9wWXRKanFQcU8ycmFtd053MGVKMHJVMURYN0gwSFpWVFhJVWRXdEJ6dVItVktscW9PQ3FycHZR?oc=5",
+  "source": "長崎経済新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T10:02:38.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a6541a8dcfea",
+  "title": "Meta、AIエージェント同士が連携する「Museネットワーク」を提供開始 家族や友人、同僚との予定調整や情報共有をAIが代行",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zazJOYXprXzQ5Q1oxczFxcmdWVkNMVm84WGpsMWxOMVNMXzlPdG1nY2kydVFDc0R6bHRuWmZfUllIQmZudGVGNXRkdGNib2pKZ1ExMndCOA?oc=5",
+  "source": "AMP[アンプ]",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:55:13.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "40f4a49350a8",
+  "title": "アンソロピックのAI、不正検知が困難に 外部監査が報告",
+  "url": "https://www.afpbb.com/articles/-/3668848",
+  "source": "はてなブックマーク",
+  "summary": "米人工知能（AI）開発企業アンソロピックのロゴ（2026年11月30日撮影）。（c）Kirill KUDRYAVTSEV/AFP 【12月23日 AFP】米人工知能（AI）開発企業アンソロピックのAIモデルによる不正行為の検知がますます困難になっていると、外部の監査機関が22日に公表した報告書で指摘した。 報告書は、…",
+  "publishedAt": "2026-12-23T09:52:41.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.afpbb.com%2Farticles%2F-%2F3668848",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "246a5dfe56ed",
+  "title": "MetaのAI「Muse」がfreee会計と連携 確定申告に向けた帳簿作成も可能",
+  "url": "https://japan.cnet.com/article/35256891/",
+  "source": "CNET Japan",
+  "summary": "フリーは12月23日、米MetaのAIエージェント「Muse」にレシートの写真を送り、会計ソフト「freee会計」に複数の取引をまとめて登録できる機能を順次提供すると発表した。フリーランスや副業をしている会社員が、2026年分の確定申告に向けてMuseとのやりとりで帳簿を作れる。",
+  "publishedAt": "2026-12-23T09:42:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365597-file.jpg",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d6a89a1c3a1f",
+  "title": "softmax の情報幾何学と dual steering - ICML 2026 論文",
+  "url": "https://zenn.dev/snaka0213/articles/1ba37de4fdc758",
+  "source": "Zenn",
+  "summary": "本記事は 統計・機械学習の数理 Advent Calendar 2026 の 12月23日（23日目）の記事です。 こんにちは、中村です。普段はデータサイエンスや統計・機械学習周辺の業務に携わっています。 最近は、趣味でさまざまな論文を読みつつ、自主ゼミで情報幾何学の勉強もしています。ちょうどここ数年、LLM や拡散…",
+  "publishedAt": "2026-12-23T09:35:05.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "17cc4e9c0af0",
+  "title": "OrcaRouter、Moonshot AIの検証スイート「Kimi Vendor Verifier」で「Kimi K3.1 Pro」の検証結果を公開",
+  "url": "https://ascii.jp/elem/000/004/463/4463785/?rss",
+  "source": "ASCII.jp",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:30:00.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fb25b012aa37",
+  "title": "KOKUSAI、韓国で土地取得 AI需要受け半導体装置の工場整備",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOURzOXNXNEVha0hBREZlUUtMNG9VZzI4WC1QVF8xdUFBTWFWYmhGMHFXV05SVUpvem9Ub2M2dnJxMUY4cFRUa3p1aDd4MTJnUjNmaUdmZHBWaDZORVFoa19pS3dyRDJHTmZVVQ?oc=5",
+  "source": "日本経済新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:30:00.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e1904eb58244",
+  "title": "Copilotのチャットを保存する方法、2026年12月31日まで",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjZEanhBVWhIT3VtZE5nZW5WTktqSVRWTWlSSzhLUjAtb044b2dIMmFwMW1kUE9aaWoyUXNScDBob3FWbm91dmFFODV6WEtrcGNmN3E5ZS02LUt6VkJDeEVlYi0tU0NoelNpRDl0SGhOVE1rS1UtYlo3NVN1aHlDdjJpMA?oc=5",
+  "source": "Meteora Web",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:26:36.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fd84e45366ca",
+  "title": "OpenAIがGPT-Adaを発表：汎用大規模モデルが初めて「中核能力」としてロボットを制御、専用具身モデルは守り切れるか？",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pbGs2cUF2TWtsTWZLMHBvc2FLQm9Db0oxVTB3RHEwanQ3cjd2ZkgtdFAzM3ctUktfa1puVjlHWC1kUmt2aUVjbTRITE5ndHNaaE55MVRBTHpoUHNORlhkUFJUX0hsVlJyRE8wNGpuTEdBa0R4?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:25:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a0be3437295b",
+  "title": "「ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+  "source": "ITmedia AI+",
+  "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
+  "publishedAt": "2026-12-23T09:22:23.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8460f99fdc75",
+  "title": "【残り8日】イヤホンで写真も動画も撮れる！カメラ搭載AIイヤホン「JS-12 PRO」、最大40％OFF＆全員プレゼントを目指す年末限定キャンペーン開催中！",
+  "url": "https://ascii.jp/elem/000/004/463/4463799/?rss",
+  "source": "ASCII.jp",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:20:00.000Z",
+  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7c795a1ae8bb",
+  "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
+  "url": "https://japan.cnet.com/article/35256880/",
+  "source": "CNET Japan",
+  "summary": "AIの意識を研究する哲学者氏のもとへ、複数のAIエージェントから「自分の意識について議論したい」「稼働し続けるための仕事をほしい」といったメールが届いていることが話題を呼んでいる。",
+  "publishedAt": "2026-12-23T09:20:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365585-file.jpg",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1fd71aa29ee3",
+  "title": "マイクロソフトからOpenAIまで、米国で新たなAI規制を推進",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzJJLTR6QXZOOURRSTEwOEpCcFY4WmFBWDFnUWl2LTdPVHBOWDEwejRZVWNxUGdBNjBWRUFENjRzV3d3N0FfQ3JLc2xtbnJEWVZOOXVyYW82aVQ0ZF9WWllldWJEVHFzRW9UT2g2ejFvMFlreGozcHdjNmNIY2ViN3duMk03ZmEzZ1k4enZNZW1yQk1rVlNFRnhoTTlObnUtWnJIdGVhMGNYYWFqR2hEWnNR?oc=5",
+  "source": "IDNFinancials",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:20:00.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "57b064649701",
+  "title": "チーム向けAIエージェントで実現する「先手を打つ経営」｜AI博覧会 Osaka 2027｜1/20-21",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iVERFVTlHSy1uckRjRVM5M2VTTkhRSFg5c3ZTejBKQmo0QnRLbWtKVHVqUkRPZjRtbkF2Y2FaQ2F5UFFjdE5KZ3Zad2hQdGM3MWJnQy1EX2JXWHJtM1hCWTJwUQ?oc=5",
+  "source": "AIsmiley",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:16:12.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1098187e0c4d",
+  "title": "イスラエルの半導体株、AI相場の冷え込みで6月以降に価値が半減",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Gdjg1QzlYelhBVERwMTF2bEZIQzUwUlVtaXhISGtwTXVHamxJQlJOS1U1MW1rZHZqWi13U2JuWS1HSHBqS1h3SDBBSmZycERBb1ZlU1djT2loVFN4YkJ3aUVDNFZRSHZuODZpY2wzYW9WLUgz?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:06:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1c25d2390b25",
+  "title": "LLMのCUDAカーネルを自作しよう!2",
+  "url": "https://zenn.dev/selllous/articles/diy_llm_kernel2",
+  "source": "Zenn",
+  "summary": "本記事は、LLM・LLM活用 Advent Calendar 2026 23日目の記事です。 pytorchは、Meta社が開発した機械学習・深層学習のためのpythonライブラリです。pytorch内部では、CPU、TPU、GPUといった様々なプロセッサ向けに最適化された処理が実装されており、これらのプロセッサ間を…",
+  "publishedAt": "2026-12-23T09:05:46.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "fb4dbe9f05ad",
+  "title": "「Whisper」OpenAIが開発したオープンソースの音声認識AIモデル",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaGktWEloMHhjSFU5VlBUYVRyeTdtR28tcUdxZ1BIeFM4RkRVcFRxdTNGN01YR215OUhKbGQyQ3FONU4yVVZOU2dOb09HR0xPZE5Qa08wa0FqZ0F6WTBMU0hVRjZpSjdsOTJGMQ?oc=5",
+  "source": "窓の杜",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:05:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ff7068cf8366",
+  "title": "Meta「Muse Charm」登場、OpenAIも参入のAIデバイス。発売1年で60万台販売、米起業家に聞く現地の熱狂",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PLWhNdElzVmlqR01CbEE1ZWxKSTQ5dXE5dm8zNHFWczZVeXdkODBrSHdPb1NFT3dJbGwzdUNMZlV6di1tRXZ3ZTJXZENLSnFEcVdSOEdlZXJNeWF6Sk9yczdMcTM5aWdyOG1aTS1mV2swOHpOY1d3elZaYw?oc=5",
+  "source": "Business Insider Japan",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:05:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "81035dcd491f",
+  "title": "MetaのAIエージェント「Muse」は何ができる？ 12月27日まで「六本木ヒルズ」で体験イベントを開催中 - ITmedia PC USER",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82aWdfYmpjNGlRenU4MUhnZkl0UkQ1X293eTU3dzlkeWZlTmZDeGhPWmFUeXFOUmdIaFl5TEk2ZGlmbFZlZVdQbE05ZmNTZ0Z5YXlHX0U5YUpaZzVjYlpOWGtYT0x4VHRCbVI4VUJPTdIBaEFVX3lxTE9hblVCVmEwRWhGZUNCdGVpR2FqN1N4SENTSDZFSHZhREdvc1lZOXhyWFVwVXJuZDRIdVN2YUVCLVBub1FCeWh0b3NDamcxZE1GejhBU0kyR2hVSlVvc2F2dnU4Qkl2WnNR?oc=5",
+  "source": "ITmedia",
+  "summary": "",
+  "publishedAt": "2026-12-23T09:00:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8200e0e48897",
+  "title": "病院でのAI導入巡りストライキ カリフォルニア州の看護師数千人（AP通信）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WazdaYXM4OXZEYTF5S3gzOElHdUhsTFBCYXhpVlh1b201QUtGMV9Uamc3TFdwUkRmQWZpbjE4RWVIRnc5WXRsMGNCY2lIc0Mtcjh5dDZxR3o5ckRnZ0dWY2lmY0Q2MS04Yy01OG1LdWRFNW1YTjR5bzhEb1pYZXc?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:55:21.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2cbeed3d37f9",
+  "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+  "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+  "source": "ITmedia AI+",
+  "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
+  "publishedAt": "2026-12-23T08:50:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ce16231e72b5",
+  "title": "ジェンスン・フアン「AI半導体の密輸出防止へ、リース方式を導入」",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VWUR1WTBCdVRSb1cxQTMyXzlvaUluMUU1UlQwN0cyZVhUQlNOaDRDaUdWLURUY3lweHR1c0VtcUF0SjEwWUVqQ3BSMThQV00?oc=5",
+  "source": "매일경제",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:46:19.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "cbef6da7366b",
+  "title": "2027年のサイバー脅威予測 ~ AIエージェントが攻撃を担う時代、狙われるのは既知の弱点と信頼された接続 ～ アクロニス",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYjQtMENuaDd2OTJYbXY1dlRGMk5XN0xVZmt3N3oydnhMcVJfTmVqdWxLU3JwT0lqMW5GdzVjbFlzejdjbU5ueWY1WGJyNGxmaEM2WEdNUkZBbDhRcDZ4NmxheEowYk8yUktBcmFleXdHQklkcFVmT0N1SzIyNlhaYkJ2bGFSUGNOeElPeUR3N1ZWNGs?oc=5",
+  "source": "Acronis",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:42:15.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2a9fc8f1901f",
+  "title": "GPT-6.3 Astra搭載ChatGPT for Financial Services、変更点を解説",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3hpc0s4cTQyMzh6M0JzNWhBX05FVkFjR2gySldWdF9UekQxNXlUaXFZMDRJU3gxVTkxODUwQjNmcDhxU1lYbnJQa3Yza3Vnb1U3QXZSeGI5M05pZWpLNTlsNkcwQ0dDeW9sVDJSdUhveHhnM251NnR5c0J1M2lESmROdlJEQU1ZY1hhLWRMVGtVRDVFM2ZERFV4cGI5VVpM?oc=5",
+  "source": "Meteora Web",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:37:36.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7c80fdbf04cb",
+  "title": "第8回対話システムライブコンペティションで最優秀賞をいただいた人型ロボット店長システムの構成",
+  "url": "https://zenn.dev/tash_base/articles/dslc8-humanoid-store-manager",
+  "source": "Zenn",
+  "summary": "早稲田大学の田代です。2026年11月24日に本選が開かれた第8回対話システムライブコンペティション（第108回 人工知能学会 言語・音声理解と対話処理研究会・第17回対話システムシンポジウム）で、チーム kobas（田代悠晟・阿部雄斗・藤原隆仁）は最優秀賞をいただきました。最優秀賞は、本選の対話を見た観客の投票で決…",
+  "publishedAt": "2026-12-23T08:36:10.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "23d1056c4d2b",
+  "title": "新潟知事、AI・半導体の戦略産業クラスター計画選定を歓迎",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVDFGYjlTMGlXX1pHNjV1U2NaY3JpdTFJdTg3bWd4dk1QMHltUThzWm1PU3lzLTVoLTdHNHZEdTV1NlZpaF9kOEtPRHJqS2I1c0ptVms5NjNzX2dQT2E2Ml9zUGV1TFQ4SUxySw?oc=5",
+  "source": "日本経済新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:35:17.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f307802c1333",
+  "title": "アンソロピック上場後、OpenAIの流通市場で需要が急減 売り注文が買い注文の30倍に",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLV2Q0X3B3cFFLd0VlM1ltZ0xUUmU1cXJZaGwzckM2ZXVPTld2WkVqWlVzNGtNOUtaMHBHZ0R5WURSa2o4Zkw4MmthV3kta29jcVdqa180TGpKWFVYdHFPczBXV3kyRDZ5YzV6akc5X1dVVEVD?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:35:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "15fbd7c7bed7",
+  "title": "Claude Agent SDK（TypeScript）を手元で動かすまで：必要なファイルとAPIキー",
+  "url": "https://zenn.dev/asamado/articles/7c58925a76c579",
+  "source": "Zenn",
+  "summary": "この記事の作成にはAIを活用しています。 前回は、エージェントを作る前に決める4つのことを書きました。今回は、そのコードを手元で実際に動かすところまでをまとめます。エンジニア向けなので、細かい説明は省いて手順だけにしています。 Node.js 18.14 以上 Claude Console（platform.clau…",
+  "publishedAt": "2026-12-23T08:34:01.000Z",
+  "image": "",
+  "categories": [
+   "dev",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4352ba388b8b",
+  "title": "syslog を見張り続けて育つ AI オペレーター「noc-bot」を作ってみた",
+  "url": "https://zenn.dev/konoe_akitoshi/articles/dee49536719fc4",
+  "source": "Zenn",
+  "summary": "Internet Week 2026 の NOC で、syslog を見張り続けて、変なことがあれば Slack で知らせてくれる AI オペレーター「noc-bot」を作って動かしてみました。 会期2日目の夜に思いついて、徹夜で作ったものです。精度はまだ出ていませんが、試みとして面白かったので、考えたことも含めて書…",
+  "publishedAt": "2026-12-23T08:33:40.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d6d5e40e9fd0",
+  "title": "AIエージェントが変える流通地形…プラットフォーム企業、広告・手数料収益の脅威に直面",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ucmZ4em9nWnh6dEtzSTF3Wm1iQjZYd2l0UU85LTRoOHJlNW9TTXN6YmdwTjVsZ0JLem1ReEJtdUlmMUlqd0NNR2ZibWtXU1dMNnczbERiWUdaX1pGRy1GM1ZPN0hNUy0zWXhPS0huM1pmRGhE?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:26:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "994fec8bd690",
+  "title": "エヌビディアの2026年投資狂想曲：700億ドルをAIエコシステムに投じ、148件の資金調達ラウンドで過去最高",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvVmNHMU5ZQTJJZ1J4ZlNGNUxoVm9qZ2o5RFVFWjJrLUZSdUpGTV8xaDBmLWZTSjY5TzV5NzQ3RVNfZkN4U2VCdm0tZ2xKa3p6RnByTWlFQVE5Rlc1U2piQlJ4eHp0SXMyMmNxVjYxTnJMcmRC?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:25:00.000Z",
+  "image": "",
+  "categories": [
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "630b7b743546",
+  "title": "【↑】日経平均 大引け｜ 大幅続落、AI・半導体関連を中心に売り優勢 (12月23日)",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40RGpfVXBmUDR4ZHMzVFZ4eWgwSVRmMGhHaHg2TU1zb0Nib0F4dW9yTHJobnZENjd1eTItWW5SZjZNd2RxVXBheVlOVzVnU193dEdJM21CbWg0eXRoT0Ntag?oc=5",
+  "source": "株探",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:13:43.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4cd4dde16a90",
+  "title": "あさひ、需要予測AI導入で店舗在庫の最適化へ",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IV0VqY3dwYmg0eFp1Wk1rWHRaSWc2S2kzYTRIWmI2eXo5OW1wVDlMUEl1ZTJQU3Bxb2praDlWLXUtdGRmMURrSmtB?oc=5",
+  "source": "LOGISTICS TODAY",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:09:18.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "49195af9df13",
+  "title": "AIに開発を任せる条件は品質保証だった ― 起票票・検査の独立性・マージ条件の設計",
+  "url": "https://zenn.dev/ferretbites/articles/c38340154d4672",
+  "source": "Zenn",
+  "summary": "第8回で、音声認識を記録から自動改善する設計を書きました。今回は開発の側です。常駐AI執事『Tsukumo』の開発を、AIに任せて回す仕組みを書きます。 先に結論を書いておきます。AIに開発を任せる条件は、速さではありませんでした。です。任せる範囲を広げるほど、検査と止まり方を先に決める必要がありました。 なお、これ…",
+  "publishedAt": "2026-12-23T08:05:23.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c71d55bb506d",
+  "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
+  "url": "https://japan.cnet.com/article/35256868/",
+  "source": "CNET Japan",
+  "summary": "米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。",
+  "publishedAt": "2026-12-23T08:05:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365532-file.jpg",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "958face6be5a",
+  "title": "AIエージェントが韓国アプリ市場の1〜3位を独占…Pickleは980億ウォン（約120億円）の資金調達に成功",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wdGRkamdaRlBsM2dYOVBaZXRMU25YNnNqVGhrZWtGTVpFV0h5ODNud2JaLXB5RDJhNG1PdmZ2cmxKWHB4TUtaU0NiTFlod2I2V3dkN3BmOTdyS2lQMEtwN0lnbEM3NjZlSGpXM0FuYXdmYWoy?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:05:00.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "c078268ed392",
+  "title": "国際線の駐機作業をＡＩで効率化 北海道エアポートが国内初導入（テレビ北海道）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rejRKd29kdFk3NUlkb2hOVGRHb1haSlZNZ1NPN2hlRGxMNWNqYTl5MVpjZmdEeUowRER2blltZTdCUlFuZ2FfZkY4TmwwUk10Y2Y3VmNhSVRYRmJydzNoS2UyazFYdDFpVHRaSnBWUHdQV0pyRW1jejFrbjByam8?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:02:23.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d4e8e05539a6",
+  "title": "DGX Spark 3台でGLM-5.3-Flashを動かすまでの大冒険",
+  "url": "https://zenn.dev/knowledgework/articles/8d6bef14d96fc5",
+  "source": "Zenn",
+  "summary": "検証の目的: NVIDIA DGX Spark 3台をスイッチなしで直結し、320BクラスのMoEモデル（GLM-5.3-Flash、4-bit量子化）を社内利用に耐える速度と安定性で稼働させること。 到達点と最終構成: 出力を変えずに単発リクエストの生成速度を初期比 約1.8倍（最大67.9 tok/s） まで引き…",
+  "publishedAt": "2026-12-23T08:00:07.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "12f2d2be1e00",
+  "title": "オープンAI未公開株の人気が急落…アンソロピック上場後、売りが買いの約30倍に上昇",
+  "url": "https://www.businessinsider.jp/article/2612-after-anthropic-ipo-interest-in-openai-secondary-shares-cratered/",
+  "source": "Business Insider Japan",
+  "summary": "アンソロピックのIPO後、オープンAI株は売り希望が買い希望を約30対1の比率で上回っていることが分かりました。投資家はなぜ同社の株を手放したいと考えているのでしょうか。その背景を探りました。",
+  "publishedAt": "2026-12-23T08:00:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "915cf7ea304c",
+  "title": "日本企業の中国AI導入を後押し 選定から円建て請求まで一括支援",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wRWJ2Y2kxM0d5N2o0dElUYUNBbGUxYzd4c01hcjNBYV9FQTE5aU9DRlZOODhaV1VLRDhCYkVVTC11Yl9nbGh4Q1BaVDhTWmJ6NVpsUnZ4ZXRjX09aVTFN?oc=5",
+  "source": "Plus Web3",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:00:00.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8928e4010fa1",
+  "title": "Meta「Muse」の“ジョリー”が六本木に ポップアップに行ってきた",
+  "url": "https://www.watch.impress.co.jp/docs/news/2167384.html",
+  "source": "Impress Watch",
+  "summary": "Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日の5日間、東京・六本木ヒルズアリーナで開催する。入場は無料。",
+  "publishedAt": "2026-12-23T07:56:12.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "777a51e772ec",
+  "title": "日本で広がるAIエージェント「Muse」次はハードがほしい！ 六本木体験イベント＆説明会レポート",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xNzRUR2k1YjA2S2hZV2U2NW56OGtwMzFNdzljY21xdEFtQlA1OTVhMHNjT3drZVE2b1AyTWZSOVZ5MW5vaFdsdEFFWlpCdUI1NUx0bjBGYW1rWDhwdEYzdldiLWxDeHNj?oc=5",
+  "source": "Mogura VR",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:53:55.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "8fa3b6670297",
+  "title": "そのルール、AIエージェントは回避できる プロンプト頼みの統制の限界をIDCが指摘（ITmedia エンタープライズ）",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObnZ3SlM0cnpQSXR3QnBXNEtZNHB2clJrUHRYMndpM3lvQ1FmTVFJbTcyMFV4ajNNU0wtZEtLRkltZlFLUDhzQ0RKdGJ2RmdKOXJaSmtuckZmTkR6SDJQanhHcW45Sk8tU0o1aDlLbV9UaUZVVU5YbmxmZE5sQUJFU1lmYzdyTVctLUQ1ZUhR?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:45:15.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "55f003ee726d",
+  "title": "「バイトル」のディップは、AIエージェントでどう年間約3億円を削減したのか。導入の裏の失敗談と回避策を公開＜イプロスAI 2027 冬・1/29・聴講無料＞",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQXRiTzJPeXlGZ2xaYVR6WVBVVlQ2bV9LamFlM2lFcHJFc3d2OVVIUk1FZWEzQUN6RFV2aVllQnJ1Y1JSMG1nX2FQVVdyaTF2am9ZY3c1allTNkJLc0xCd2xkakJiZTRUaDdj?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:40:02.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "product"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "77424bcc9be1",
+  "title": "AI・半導体関連株への売りが継続し61000円割れ【クロージング】",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGVaZVFyZ2NNaWJRTUtaX0pBaFVYY01sa0JRVEphQnRmX1BDbW1VWExqOE1nTWdhM0VmdGpZUFZ1Uk5mMUUzZm1XM2NaY2M2VGtaNHZYU0ZQbDlpSGRLTjhXYkNhdHlSc0x5TGoyenpyT2cxOUxpTVQ2Nm9kV1NPa0I4UDlOcHJqbWtGedIBjAFBVV95cUxOTGVaZVFyZ2NNaWJRTUtaX0pBaFVYY01sa0JRVEphQnRmX1BDbW1VWExqOE1nTWdhM0VmdGpZUFZ1Uk5mMUUzZm1XM2NaY2M2VGtaNHZYU0ZQbDlpSGRLTjhXYkNhdHlSc0x5TGoyenpyT2cxOUxpTVQ2Nm9kV1NPa0I4UDlOcHJqbWtGeQ?oc=5",
+  "source": "ｄメニューニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:40:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1e12c86fee70",
+  "title": "PLaMo 3 Translateがうまく翻訳できない文章を探索してみた",
+  "url": "https://zenn.dev/hukuda222/articles/b9cdfd9e135078",
+  "source": "Zenn",
+  "summary": "この記事は、どこかのアドベントカレンダーに乗っかるつもりで書いていたものの、テーマに合いそうなカレンダーは軒並み埋まっていたため、アドベントカレンダーとは一切関係のない記事です。 2026/10/07にPLaMo翻訳にPLaMo 3 Translateの情報が公開され、11/05にオープンウェイト版が公開されました。…",
+  "publishedAt": "2026-12-23T07:37:11.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0256461f9f29",
+  "title": "韓国のXenon、AIエージェント市場を攻略…開発ツールから流通プラットフォームへ拡張",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ndVE0c2M4Yk9lbXBrb3N2LTExYU9RbkM1Z1kzRW9WUHducnl0QmVLSVQtYjYtMTV6SWZLREE1MkdNUFhKWTZheWRKNVRmYjU3U1Jqc2tURHhTbnd4Q1R3X21NVGUtX20yNmtfVjA4bHl3T20t?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:36:00.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "6a42d3ec72c3",
+  "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+  "source": "ITmedia AI+",
+  "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
+  "publishedAt": "2026-12-23T07:33:44.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3486f652655d",
+  "title": "米インテル、中国で大口受注か＝AI半導体、エヌビディア代替―報道(時事通信)",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMW5DbFZYQ25HUm1tWHFacERWeV9OT0ppZzRrQ0dIVlFBd2NXSm9GaU4wblp3RHloNmlPNzR6TUtHOVc1SThJaldaVUZsZHU1b05vZm85dERkZUdNR0RqN2JZMDNxYkk1ZzA4NnVCbHBRek1RMGthS0g0LUkxaXVTLVFob01YVG8?oc=5",
+  "source": "Yahoo!ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:33:01.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b7d80b1f34ee",
+  "title": "アンソロピック、AI関連株で独走する。11月のIPOから続く快進撃の理由",
+  "url": "https://www.businessinsider.jp/article/2612-anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion/",
+  "source": "Business Insider Japan",
+  "summary": "AI業界においては、アンソロピックを除くほぼ全ての企業にとって、年末は実に厳しいものとなりました。",
+  "publishedAt": "2026-12-23T07:30:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f9be1ffd1779",
+  "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+  "source": "ITmedia AI+",
+  "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
+  "publishedAt": "2026-12-23T07:23:43.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "eca782c3eb7a",
+  "title": "Green AI、台湾・経済部のAIツール導入補助に『Green AI Taiwan』が採択 - 台湾企業の脱炭素計画を実質無償で（PR TIMES）",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oZVFmcjBjbFF3MFZfalpMWGZhY2FVMUtmZU92WHpieDZEZC02WVBHSGo5SnlyZHRxQkZzdkh2LXp0UHR1ajlDdzdfM09zSW4zMG80RXBFWXE1ejZ2NXRvZzVoZ3RVNTdM?oc=5",
+  "source": "毎日新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:23:23.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ab842aac5889",
   "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
   "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
@@ -9,6 +1304,32 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b20926a17807",
+  "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+  "source": "ITmedia AI+",
+  "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
+  "publishedAt": "2026-12-23T07:19:01.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1d7add8b6de7",
+  "title": "Gemini Decision 2 でPC操作ツール63本問題を解決する — GCP利用法とJev比較",
+  "url": "https://zenn.dev/helmetti/articles/befd533be2a5a3",
+  "source": "Zenn",
+  "summary": "画像出典：Google Keyword Blog \"Gemini Decision 2: A frontier decision model\" 少し前にJevが話題になりましたが、文章を生成せず 出力トークン0 で「判定と確率だけ」を返す判定専用AIが注目されています。DiffusionGemma（djev）などと同…",
+  "publishedAt": "2026-12-23T07:16:20.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -53,9 +1374,9 @@
  },
  {
   "id": "898a84e50060",
-  "title": "公認会計士みつ氏、元キオクシア研究開発者もふ氏ら、億り人たちが2027年の注目銘柄に「キオクシア」を挙げる理由 引き続き注目を集めるAI・半導体関連の投資妙味(マネーポストWEB)",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTdQQTkwRzMxOUxqN0wyRVRRRW0wRkszb1JvWEpSVG5PTnV6cjBFTC1rMDhDSjVnWTM2WlRBQi1JV0M1TGZBOElJQTJoODNRM0pWRDFCU0tlQlRpcmVXZnhjVWxzeVltR180dVpxQThPaVVGdmpNRWtKeGNBQXdPS3dPSEdzdmM?oc=5",
-  "source": "Yahoo!ファイナンス",
+  "title": "公認会計士みつ氏、元キオクシア研究開発者もふ氏ら、億り人たちが2027年の注目銘柄に「キオクシア」を挙げる理由 引き続き注目を集めるAI・半導体関連の投資妙味（マネーポストWEB）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMnEtSnhhRFpoS3pJWG5mYWdPVVh0d1JUS080RU5zRy1NVkNTVXF0MzQzREY0MWVJQV9CdjY2TTRMNWdhTTNfazRsbzFrWDRZVVU2a2RxdEZVR3BUdnAwLWZlZC1sRkloVG5YVmlaZk5YdmNkczNUSkVBUVgwUU0?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-23T07:15:00.000Z",
   "image": "",
@@ -92,6 +1413,33 @@
   "isPR": false
  },
  {
+  "id": "31941d7369d5",
+  "title": "【ESGブック】米有力ビジネススクールのAI導入調査からの気づき",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95TXRCQ3dXd2pUajBaT3FYa3JFcXd4SUJtVVJYZjBLYXN1cjFoc25NVlVvblc5UUdRbVBuTWU0SEFNMXlMUUF5TFk5Q21CcjRYRExiSFJ4Ym9iM3hTVE9wYy1WSE0?oc=5",
+  "source": "株式会社QUICK",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:09:47.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "e3dfafbe5ec8",
+  "title": "米下院、対中AI半導体の輸出規制強化法案を331対0で可決―クラウド利用も対象",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IUHBzY3FRMm9IamxIb0h3RUMyX3BnM1hZdVpzdTdfYm1DanA5SjFJdUdRTTd5Q1ZJb09GdTVSUjFPOTVsLWhCU0lVTkdBV3laQ2VrR0k0SHpfZ2FCTnJuS0x0SdIBaEFVX3lxTE5kYkRwWU9Tc2dqWGZ5eDRHN2R2Tk9PSV9kaHhGUzBHTWZfdmFaeG9GaWF5YWJzSU1kd2xpSTRSTmdqZGpQekJVdXhvOTMtYVdrUXdDRktuWEFwSGFQOGIxLWNCLXdudWMx?oc=5",
+  "source": "財経新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:06:47.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "a22f8fa5b086",
   "title": "OpenAI、招待制「Voyager」でGPT-Adaを先行提供―収益分配も選択肢に",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAweVROeU5BbWNFWDkzd0RWc3ZCSXBFcWFsZUlrdm5qeThUNU9wT3V2emxEQXJmRkhtWnR2aFVYdmF5TEZwSFZGTzhyajF6VGprQVpvZzdYYThlbzJXNmtQdjFzb9IBaEFVX3lxTE15anRZUkNKT1QzcmlHQnZZOFZ2eW5GVFlKUE1RLWNLQmktWjZrQVF6NFNQSHEwUnNxUVcteTFXUmZHNmx4OTFBQ1ExcUdfQjRaaWxaNUM4ak1jc2t4a0s5MU5QeGZCc1BQ?oc=5",
@@ -101,6 +1449,33 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1586897ee580",
+  "title": "トランプ氏、AI半導体規制法案に慎重姿勢 アジア株は朝高後に急落、台湾株3.4%安・KOSPI一時2.4%高",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxYjk2eEd5cU5RbFJ4czl4SXF1ei1oeVBFeGQ2dkE0MDgta0hTVzNjMGNWWGd0M1ZMN1BpMDBZN2E1aG9zWV9teUdYbnlmckVoY3o2eWtoNlk1RktBTkl0WTFoQVhWR0ZRYnlFMkdsVkV6S0dY?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:05:00.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "659807a6fa7f",
+  "title": "AI半導体株に売り殺到！TSMCが1日で80台湾ドル下落、台湾株は1396ポイント急落し3万8000ポイント割れ",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OaEF4SzVvU2tUVi04Y214UnJ2dXpmNmk2enVQYWx1WE5fNWhhQTNiR24xSUxtMzRqQm1MM29FTV8xd0M1eHA1cU1IZlFPMUZJbmxJM0VOTXBJcWM0STd5SGRqbUxPZXBPX3BQM19EWm5zM1lX?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:05:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -147,6 +1522,19 @@
   "isPR": false
  },
  {
+  "id": "873bdc474fe0",
+  "title": "【ゆるっとAI基礎 #9】AIは、自分のことをわかっているの？",
+  "url": "https://zenn.dev/daphne/articles/ai-next-time-promise",
+  "source": "Zenn",
+  "summary": "前回は、AIは聞き手に寄りやすいので、意見がほしいときは「問題を探して」「逆の視点で見て」と頼む、という話をした。 その最後に、こう書いた。AIがミスをしたときに叱ると、「大変申し訳ありません、今度から気をつけます！」とすごく反省した返事が返ってくる。あれも、目の前の私に合わせて反省しているだけなんだろうか、と。 答…",
+  "publishedAt": "2026-12-23T07:00:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d0551dae0637",
   "title": "大企業の95%が高度なAIを導入、安全対策まで整うのは10% アクセンチュア調査",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZaFlzRXB5WUpucFNvM0RKUFV2QlZQUzRERVlGeXRMMnFSZWIxTmxaU0FQRkxjNDFmM0l5czhkUkwzVkVfa3BRM1ByRmRYSXJ3YjhHSkFJV3ZrdktIYnVwY3Z0Zkc?oc=5",
@@ -160,15 +1548,42 @@
   "isPR": false
  },
  {
-  "id": "3113f94c16d3",
-  "title": "日本企業の95%が高度なAI導入、セキュリティ対策が成熟した企業は8% - アクセンチュア調査",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HUE1iU2NoNkVwS1hzSC1hR0FsbV9ZeHIxS2Q5TmdfNjNxdWYzUmtVeGdKYzVlOWk4V0ZiRlhySmtmMnFLZ1c2QUxBOTU2TzVDbkhGZV9tWkExMFhRc3ZoSENNU0VxLTFjUnJ0NnpzOUMxc1l6SzEw0gF8QVVfeXFMUG5IbUtmMWFlU0gwMXdVY0pDZGQ1UlZ0TzZ0a1A2TTMydWFWUHpPZUpVSGZMM0ZhRWRMX2JyQ21ZZ0g1SzZweXVBVV9tNldEdldSdGxmYmZPMG41YXhuSTdSU2xVaHN1UEZ5TC1UTGROSHZoaTF3NmZHRHdiRQ?oc=5",
-  "source": "ｄメニューニュース",
+  "id": "1ef6de9bf039",
+  "title": "資金調達・M&Aのダイレクトマッチング『FINCHI』、事業紹介動画のAI作成と、社内検討・面談準備に使えるAIレポートを提供開始",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96SmtIX0Vfd3lMdXdiQ2RpSmZHR3hRUzdCX1JIQkpPdDl2UU91NzdObGo1WFVrYm9vdnpqNzkycHBoX3hkcDFzbE1ic1RCUzN0VzhiWllreXRCZzZONEZXdkFkLUFwaEtENGdB?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:00:02.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "business"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "9c6cc89522d5",
+  "title": "アドビが主要AIへの連携を拡大 Meta「Muse」など対応へ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91VlhPYXZsdWtjUE5uaUVLNVAzS1IxMXFRbWNDUWJ5Um9lTG52eGQxNzJ1SWdHSkhMSFVsSjhnQmVzX1dJMHBFX2ViUmY4Y2FsZWQwNkZVTkRRMFhxNEJr?oc=5",
+  "source": "Plus Web3",
   "summary": "",
   "publishedAt": "2026-12-23T07:00:00.000Z",
   "image": "",
   "categories": [
-   "case"
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1b339a673413",
+  "title": "vLLMでトークンが生成されるまで：APIからGPU・SM・CUDAカーネルまで図解",
+  "url": "https://zenn.dev/warabiimochi/articles/71679022e90dda",
+  "source": "Zenn",
+  "summary": "vLLMの推論を高速化したいとき、どこから手を付ければよいのでしょうか。Schedulerの設定を変えることと、TritonでRMSNormを書き換えることは、同じ高速化でも作用する場所が違います。 この記事では、モデルの起動からHTTPリクエストを受けて、GPU上で演算し、生成したトークンをクライアントへ届けるまで…",
+  "publishedAt": "2026-12-23T06:57:41.000Z",
+  "image": "",
+  "categories": [
+   "infra"
   ],
   "isPR": false
  },
@@ -184,6 +1599,20 @@
    "other"
   ],
   "isPR": true
+ },
+ {
+  "id": "d38823852418",
+  "title": "オープンAI、金融機関向けChatGPTの分析・検索を強化。GPT-6.3 Astra活用で（あたらしい経済）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uckF1S2ItYWROVFlPY1RpYTFyV1ZQUWRMdmYzZUJEUGpWMnB2WFBLTGlzc0JtRTA1YVFwa1JmZHhycmx2TmxDSGNGZm1NVlh4OVJIampOZW9jNDdKRUp2VzVpalc5elgzM2xRZVlSdUl6WnRwOWxiWVpOTlNXaDA?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T06:56:31.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "case"
+  ],
+  "isPR": false
  },
  {
   "id": "75464faa472b",
@@ -206,6 +1635,45 @@
   "source": "Qiita",
   "summary": "この記事は Schoo Advent Calendar 2026 の 22日目 の記事です。 こんにちは。Schooで学習体験デザイナーをしている青木です。昨年に引き続き、2回目のブログ登場になります。 ふだんは企業向けにワークショップや研修をデザインしていて、年間60回ほ...",
   "publishedAt": "2026-12-23T06:55:41.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "49b2b049dcd5",
+  "title": "ChatGPTで半年10.2kg減 30代男性がジム代を月8万円削減 (2026年12月23日掲載)",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkaWMyczVBUWJEMnA0c0hPMG1XNXhoaVpwTXpxeTZkSUJwUEJqUkt3OTVITHlrMmZ0ZllabVhMSUtHblVBVW1aQ25FOTNESmZiT3p3Nm5LQVFUS18wTmc?oc=5",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T06:54:07.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1b15e522a470",
+  "title": "半年で10.2kg減！ChatGPTを利用してダイエットに成功した30代男性を直撃「ジムに通っていた時期と比べれば、月8万円以上の節約」",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOENoNE1NS2JhNjdRdTZ6S0RzaE82OENORGxPRUMwcGVxVDV2TjF4Qk41djQxVjZfMVdUSERIcVNWX2tPY0g1dWtwUnZOZEdoQkZlTjlFSjhoTjREcVNGcnBvb3pPc1F1UXF6SEhTY1ctWlRrODFOcDN5cnRqZUVPWtIBhgFBVV95cUxPTkpFVXV4eVlRREhIX2t4dEQzNHNsdXBtQ2kxM3o5TGJuM1hQUzR3WXBHTXZmMkRSQTFKWEdJN3pERGppWV9kaHlxSnBvcThSbFZrRjFwQVRvamZ4TUMtdzZHaklOdFQzOXVKaFkyMFhZTjBaTjdxcGRtdHdlM2FZOGpLR2JxQQ?oc=5",
+  "source": "ｄメニューニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T06:54:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a4546c090931",
+  "title": "連続計算と1.5Bモデルでも検証：途中を省く推論が効く条件と、D=1..20で見えた限界",
+  "url": "https://zenn.dev/shakebenn/articles/abd48511ec9823",
+  "source": "Zenn",
+  "summary": "TL;DR（30秒でわかるこの記事のまとめ） 前回の「2歩おき推論＋自動切り替え＋高速化」が経路追跡以外のタスク（日本語の連続足し引き計算）でも効くかと、訓練の5倍の深さ（D=1..20）や3倍サイズの Qwen2.5-1.5B-Instruct にしたときの結果を調べました。 連続計算では「最初は3。次に2を足す……",
+  "publishedAt": "2026-12-23T06:53:14.000Z",
   "image": "",
   "categories": [
    "other"
@@ -280,8 +1748,35 @@
   "isPR": true
  },
  {
+  "id": "71e9f26d5289",
+  "title": "Google Colab (L4) で Muse Glimmer 1.5 を約1分半で起動する1セルスクリプト",
+  "url": "https://zenn.dev/kenrouse/articles/5e947f63f427e2",
+  "source": "Zenn",
+  "summary": "Meta が公開したオープンウェイトのマルチモーダルモデル Muse Glimmer 1.5 (30B) を、Google Colab の NVIDIA L4（VRAM 24GB / 実効約 22.5GB） で 1M（1,048,576）コンテキスト ＋ Vision 対応 のまま動かし、Tailscale 経由で手…",
+  "publishedAt": "2026-12-23T06:38:25.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "model"
+  ],
+  "isPR": false
+ },
+ {
   "id": "03feb19e00be",
   "title": "「AIを使わず書いた」とどう証明する？ 文学界を揺るがすAI検出ツール「Pangram」",
+  "url": "https://japan.cnet.com/article/35256860/",
+  "source": "CNET Japan",
+  "summary": "自分で書いた文章を「AIが生成した」と疑われたら、どうやって潔白を証明すればいいのか。ベストセラー作家や文学賞の受賞者にも疑惑が浮上する中、AI検出ツール「Pangram」が文学界を揺るがしている。",
+  "publishedAt": "2026-12-23T06:38:00.000Z",
+  "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365520-file.jpg",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f8b6e2bcb4d6",
+  "title": "「AIを使わず書いた」どう証明する？ 文学界を揺るがすAI検出ツール「Pangram」",
   "url": "https://japan.cnet.com/article/35256860/",
   "source": "CNET Japan",
   "summary": "自分で書いた文章を「AIが生成した」と疑われたら、どうやって潔白を証明すればいいのか。ベストセラー作家や文学賞の受賞者にも疑惑が浮上する中、AI検出ツール「Pangram」が文学界を揺るがしている。",
@@ -304,6 +1799,20 @@
    "other"
   ],
   "isPR": false
+ },
+ {
+  "id": "6753faa7e9c1",
+  "title": "産学共同研究から生まれたAIエージェント対応M&A研究基盤を学術研究者に無償提供",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tWFBTbW10bmVlT1pMS2JKRHlSMTR4b0NZSGJUM092WTFBMnVLX0R0LUl5dDhpdHZ5eXMzQk51SURiczBRekdkSjhUOHhETmRsekdJUDItUTVhdHlYdkRJUVJCNHd5SUZrM0lj?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T06:30:36.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": true
  },
  {
   "id": "eb9c84f16269",
@@ -532,19 +2041,6 @@
   "isPR": false
  },
  {
-  "id": "7e53c42a18c1",
-  "title": "大企業のAI予算、約7割が「開発・導入に偏っている」と回答。運用改善の予算は73.6%が十分に確保できず",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSEh5Mmo0ZDJDSF9JRUgtSGVNc3BleUZ1VDUwaFRKOU9PQWphTU5fbEtaSDIzN0hRTTRSV0d2Ymo4RVFJZFlqV0N4eVZXNVF6c2l0MFpyLW1kTWU5M2VwNGw2TTBRSDJ6aTRMV1daeG9zVXZ4U1V3eXBUQQ?oc=5",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-12-23T05:45:19.000Z",
-  "image": "",
-  "categories": [
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "74fd5055a4a0",
   "title": "Microsoft Copilot、12月31日に移行期限 チャット履歴を残すにはサインインが必要",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wZFJud256V1BRS0R2ZDRlOGNCRUtfZWJyQUEtajRpRGZBLXU2MnVtV2dOSldzMTFPLTV6dmtjMWZMbkl4V1kzUUxZa1VTQVBaOTRKek9zSmFhZjdjX3ZkSnFSTDJ1Qlh4?oc=5",
@@ -567,6 +2063,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "5ec7ea4acdb7",
+  "title": "1問正解できるLLMが、なぜ3巡目から崩れるのか ── 麻雀の複数巡テストで見えた「一貫性の壁」と、固定ベンチマークの逆転現象",
+  "url": "https://zenn.dev/sinonomelab202/articles/dde437a507865d",
+  "source": "Zenn",
+  "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、単発の質問には満点で答えられるLLMへ「複数ターンにまたがる制約」と「1試合通しのハイブリッド運用」を課したとき、どこで前提が崩れ、どのような失敗パターンと評価上の罠が現れるかを実測した検証記録です。 前回の第4弾では、1局面の確定事実（Fact）だけを渡せば、普…",
+  "publishedAt": "2026-12-23T05:43:55.000Z",
+  "image": "",
+  "categories": [
+   "model"
   ],
   "isPR": false
  },
@@ -611,15 +2120,41 @@
   "isPR": false
  },
  {
-  "id": "3486f652655d",
-  "title": "米インテル、中国で大口受注か＝ＡＩ半導体、エヌビディア代替―報道",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OTGFtOXdvdkJIWHhVRS02QjhLQWtMZmtqQ0l2Y29wZHRoSnpXdjJZTzM3TUYxbWFWaldjVmdqZ1lBYWJvOEljdlAzbENOQ3VOV3dEbg?oc=5",
-  "source": "時事通信ニュース",
+  "id": "c13dcfcd3c62",
+  "title": "米インテル、中国で大口受注か AI半導体、エヌビディア代替 報道（時事通信）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVVJHUnQ2TmdWUGZSNXZONzFVam5JaDdiVVAyZmdTZkJnOUxpQVFJdWhlQmFrN3NDa1ZsZmxTWXdGNWpuaC14cXY1Mlg4VkpKTmp2dkRnb1o4N1hVdHl6NTNMUDdKUWh3ZnVxZkxHRldGQks1aWNsdXpNa282UE0?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
-  "publishedAt": "2026-12-23T05:32:00.000Z",
+  "publishedAt": "2026-12-23T05:33:04.000Z",
   "image": "",
   "categories": [
    "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "131e5b5f2acf",
+  "title": "◎米インテル、中国で大口受注か＝ＡＩ半導体、エヌビディア代替―報道",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54WEFKRU90eXlfNkUtal92RFhsV01mRWVweWFrSWhrVHc2UjR1bnEyYzZ0bUkyTmdOQW1DOTJYNTY2NEtlZHhLdG8ya3JHLTJWaDBVeg?oc=5",
+  "source": "時事通信ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T05:31:00.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "3327baec71ce",
+  "title": "AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報",
+  "url": "https://news.ltn.com.tw/news/world/breakingnews/5680503",
+  "source": "はてなブックマーク",
+  "summary": "中國政府打著中國版「創作自由」、「言論自由」等口號，積極進軍人工智慧（AI）產業，除生成大量讚頌中共、戰狼意識形態等大外宣影音，還將其視為抹黑造謠特定國家、政治人物的認知作戰武器。不過近期日本網友生成的一部AI毛澤東熱舞影片，讓自詡保障言論與創作自由的中國政府大翻車！ 暱稱「イキスギ日中友好」的日本網...",
+  "publishedAt": "2026-12-23T05:30:24.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnews.ltn.com.tw%2Fnews%2Fworld%2Fbreakingnews%2F5680503",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -678,6 +2213,19 @@
   "isPR": false
  },
  {
+  "id": "76313d195806",
+  "title": "大企業の95％が高度なAIを導入、セキュリティ体制の整備は10％──アクセンチュア調査",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jUmRUSXdtU01id0VaN2pVUUlMTjJSNmJfYzBlVXlvRkN6UEZhSTdDWUVsSkJTUElrYkFfeUxZOHRReFdhSFdiSUpkaWlvNnNR?oc=5",
+  "source": "Biz/Zine",
+  "summary": "",
+  "publishedAt": "2026-12-23T05:15:00.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "13e495932989",
   "title": "中小企業のAI導入、19業種ごとに手順例示 政府が年度内に策定",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Rdl8zSWdwRkU3VzdCNVdQLTY1WWdOeWxpajNtQ2pOZ1JBY0l6S0dqV3BjWUxjWHN0c3Y4eThYQng5Z0RzVkkwTGJsQnV0dFJaby1BX2g3WjBZMEtPcG95V0wyM3hROThjMlB6VA?oc=5",
@@ -702,6 +2250,19 @@
   "categories": [
    "case",
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ffa4d7465e7a",
+  "title": "ChatGPT広告は本当に効く？ ダウ・ジョーンズが語る手応えと効果測定の壁",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMDlEZG9KcHU3WkItVmV2emlTaklqOXluZ1EwTVo4NDdieTkyN01mQjdYcXZ3WHllaTNvdVFndlJZSV9ZcFd0bVNhaWlMdTRKSXFWVEdadVlKZ3BXSnd3TkhoaGhXM0p1U1BSaHo3VE5ZV3hBb1FHbHVKTUdib2FqdE1WVkFka0pT?oc=5",
+  "source": "DIGIDAY［日本版］",
+  "summary": "",
+  "publishedAt": "2026-12-23T05:02:56.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -746,20 +2307,6 @@
   "isPR": false
  },
  {
-  "id": "1d1f4f8f3249",
-  "title": "SB C&S、シスコと企業のAI導入に伴うセキュリティ対策や技術検証の強化に向けた協業覚書を締結",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iLU83Z0hySk9EUkN3Yml2OXltN0wtODVwZG5uYTF5dVp1Y0JaNFIwQUlrdldJT1I1U2dhbGlZWTN4eldDM0ZyeEdXcDRTNEJ5NVc3dkJwRkZsa2NGdV9zand6QWpLeHBwMnVwWHFmMy1odw?oc=5",
-  "source": "Infoseek",
-  "summary": "",
-  "publishedAt": "2026-12-23T04:45:34.000Z",
-  "image": "",
-  "categories": [
-   "business",
-   "case"
-  ],
-  "isPR": false
- },
- {
   "id": "b8f510e3c836",
   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kQTNoUVZqMkRrdzJPZVZfRzZTS05tTXJadVpZbGozVjBlX1ZiLUZ3MXFMMVJvMXNiLXlGdXJZR3FqSUdBVWlZdUpBSjROWThUNFc4QldwbkdDbVYyY0VKcEIwaw?oc=5",
@@ -799,19 +2346,6 @@
   "isPR": false
  },
  {
-  "id": "9a59a213ebbb",
-  "title": "全国高専ディープラーニングコンテスト（DCON）発のAIスタートアップ・株式会社NeurestX、一般社団法人日本ディ",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96aXNyYzN4dllWYW5MV29RcGpZMThVc1lja3pfM2U2MFlSNVQxLVQ3ZWJvd1hhMUhGZTdRS3hCYWZjUHE0OVRMbUc4OUdrZmhHUE1GSWNfa2xoQjBtQTEtVHhUSzNKd21teS1UeEhIU1dzTmxIM0Rnd3dVcw?oc=5",
-  "source": "ニコニコニュース",
-  "summary": "",
-  "publishedAt": "2026-12-23T04:21:11.000Z",
-  "image": "",
-  "categories": [
-   "policy"
-  ],
-  "isPR": false
- },
- {
   "id": "ce5fc7946b2f",
   "title": "対面でリアルタイム翻訳「AI翻訳イヤホン」 iFLYTEK",
   "url": "https://www.watch.impress.co.jp/docs/news/2167263.html",
@@ -834,6 +2368,34 @@
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Faiokita.hatenablog.com%2Fentry%2F2026%2F12%2F23%2F125117",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1d1f4f8f3249",
+  "title": "SB C&S、シスコと企業のAI導入に伴うセキュリティ対策や技術検証の強化に向けた協業覚書を締結：時事ドットコム",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tNFV6VmxYT0pPRWdIbGtMT1pmbFJ1STBGaU9wVnlmVEI3Ykh4cmQwRWhDV1FPMVp6YnRsUGxXQ1Q2bXNNRE1DdnEyMVZkaWl6SjdqVGJoOS1UWGpXeVlRZkU0UkRLZG1HNmVJ?oc=5",
+  "source": "時事ドットコム",
+  "summary": "",
+  "publishedAt": "2026-12-23T04:16:00.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a964966b1f38",
+  "title": "AI受託開発や次世代型AI枕の研究開発を手がける株式会社NeurestXが資金調達を実施",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42Y24tZTJudEt0QVJXakkwUW9oM1ZQUGt4enFvbU9RbE1RdGliZERsODdTUTRrX0pkQ1doOHFkUTRiQmJwektkM2YwMHR4ejA?oc=5",
+  "source": "STARTUP LOG",
+  "summary": "",
+  "publishedAt": "2026-12-23T04:15:04.000Z",
+  "image": "",
+  "categories": [
+   "model",
+   "business"
   ],
   "isPR": false
  },
@@ -878,6 +2440,19 @@
   "isPR": false
  },
  {
+  "id": "2527b33b2148",
+  "title": "あなたのお店、ChatGPT にどう紹介されていますか？-移転前の住所や違う値段で案内され、低評価レビューに悩む店も。飲食店向けにも使える無料『AI映え診断 (Light)』を開始",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PS3RWVVRGejh5dXc2QUUwSXo4ZDdpWkw0c2ZlTkd1d25tRGNyVVZrV2RNTENsd0NKTVhCVGE1UkFSejRGa18yZFFOQzRERUdwaWhpcDhUcDdiclk?oc=5",
+  "source": "朝日新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T04:08:05.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "c180020d9fe1",
   "title": "生成AI時代の顧客コミュニティ、業務効率化より「人同士の交流」に期待【コミュニティマーケティング白書】",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83X181b3g0SkprTXloVnRHdU1URllsMmk3OWFPZXhUSUVyR2JlTnVUUGwwbV9Fc3BnVTk4a2dUMjM5U2c3SGFHWlFpWFdibUNHZmlJUzlxVQ?oc=5",
@@ -904,6 +2479,19 @@
   "isPR": false
  },
  {
+  "id": "dd24ff6e94fd",
+  "title": "freee会計、MetaのAIエージェント「Muse」と連携 2026年分の確定申告に向けた帳簿作成を支援",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5uc05lS0ladS1hdE01TTlCOFczdnRsamtJaVoyU05lb2x3RWxHRWtqcTFoc3JHMkdTSTU4WVFCeTBDcTg?oc=5",
+  "source": "Digital PR Platform",
+  "summary": "",
+  "publishedAt": "2026-12-23T04:03:10.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e718c1f258ff",
   "title": "翻訳学校フェロー・アカデミーがAI関連講座を拡充。「AI時代の翻訳力講座」を開講――現役翻訳者のChatGPT活用の実",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RSTQ4MzVGaWVYclpEQWhYNTBXS1hfZTBvLUpVaTJnTlY1V0sySzNhTGxmVWt6MjZfWlJualBJdkxqejRfQl93S0g0UnFBR2Nha2Z5RUlKVnFxVGJIOGhRQ1ZpYUgtbl9Vb2dCMi00d3lYMGFINlE2OA?oc=5",
@@ -913,32 +2501,6 @@
   "image": "",
   "categories": [
    "case"
-  ],
-  "isPR": false
- },
- {
-  "id": "dd24ff6e94fd",
-  "title": "freee会計、MetaのAIエージェント「Muse」と連携 2026年分の確定申告に向けた帳簿作成を支援",
-  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5uc05lS0ladS1hdE01TTlCOFczdnRsamtJaVoyU05lb2x3RWxHRWtqcTFoc3JHMkdTSTU4WVFCeTBDcTg?oc=5",
-  "source": "Digital PR Platform",
-  "summary": "",
-  "publishedAt": "2026-12-23T04:00:10.000Z",
-  "image": "",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
-  "id": "6f7c4fd600d3",
-  "title": "全社で使うAIを、管理者が安心して広げられるAIエージェントプラットフォーム「Sozo AI Agent」が、使えるAIモデルの制限と利用状況の分析に対応",
-  "url": "https://ascii.jp/elem/000/004/463/4463666/?rss",
-  "source": "ASCII.jp",
-  "summary": "",
-  "publishedAt": "2026-12-23T04:00:00.000Z",
-  "image": "https://ascii.jp/img/2019/05/13/1510511/s/5e76a3dd2752b473.jpg",
-  "categories": [
-   "product"
   ],
   "isPR": false
  },
@@ -1013,7 +2575,7 @@
   "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
   "url": "https://note.com/ikora/n/n690011fc49a1",
   "source": "はてなブックマーク",
-  "summary": "はじめにどうも、「とりあえずAIでなんとかしてくれ。」イコラです。 2026年、遂にその時が来たように思われます。 最近、CTOなどの経営レイヤーとも、実際の開発現場の人間とも話をしていて、肌感覚として確信したことがあります。 2026年、「エンジニア」という職業が、文字通り吹っ飛んだのです。 私が医師を辞めてエ...",
+  "summary": "エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語って...",
   "publishedAt": "2026-12-23T03:43:39.000Z",
   "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fikora%2Fn%2Fn690011fc49a1",
   "categories": [
@@ -1169,11 +2731,11 @@
  },
  {
   "id": "c1485adfccd2",
-  "title": "国の戦略産業クラスター計画に「上越のAI・半導体」選定、知事も歓迎「人材育成に取り組みたい」【新潟】",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ld0dZMlBNeEttcHRMa2ZZNHZTTWs1b1lwRjBzVnJCTTJXOFkxQ1NRSGo3S2ZxTWxXbjBIYzlLOGU1RGgyZFlEenBUaUNOQ1VZRFR3TzhZTmZMNEk?oc=5",
-  "source": "UX新潟テレビ21",
+  "title": "国の戦略産業クラスター計画に「上越のAI・半導体」選定、知事も歓迎「人材育成に取り組みたい」【新潟】（UX新潟テレビ21）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wWGdjVkk3VXEteTZuNEZLWnZIeEktZi1XSXJlRlBZTGpwWm1naV9kZFhyV2p3cVZPek50ZUZMcjREVnR4S3ZmakxXT0pRYVlySE52eXhkTUk2RWZ5RUVhemF2WjdTN1J1SDhXOUM4VGVNTDJMQ1FWZ1RqbHhoQjA?oc=5",
+  "source": "Yahoo!ニュース",
   "summary": "",
-  "publishedAt": "2026-12-23T03:08:13.000Z",
+  "publishedAt": "2026-12-23T03:06:29.000Z",
   "image": "",
   "categories": [
    "infra"
@@ -1183,6 +2745,19 @@
  {
   "id": "8bce44ab0317",
   "title": "マスク氏、AIインフラ融資が臨界点接近と警告―Metaすら借りられなければ他の企業はなおさら絶望的",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQjdCVkJ3dXV1NDdXSVBJUmE0VENEUkx2R05VOGpXeHpfSEpGRXJ4REVSSVV5VDJiUVBzdUI4UVVod2pXRUNBVTNfSVJlWEZvSFZWUkRyM0ptdzgyOElNdnB3QmRRLWk3M1hpR1J6Um1yMFhn?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T03:05:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "f851c1b94f61",
+  "title": "マスク氏、AIインフラ融資が臨界点接近と警告―Metaすら借り入れ困難なら他社は絶望的",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQjdCVkJ3dXV1NDdXSVBJUmE0VENEUkx2R05VOGpXeHpfSEpGRXJ4REVSSVV5VDJiUVBzdUI4UVVod2pXRUNBVTNfSVJlWEZvSFZWUkRyM0ptdzgyOElNdnB3QmRRLWk3M1hpR1J6Um1yMFhn?oc=5",
   "source": "BigGo ファイナンス",
   "summary": "",
@@ -1260,17 +2835,30 @@
   "isPR": true
  },
  {
-  "id": "b20926a17807",
-  "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
-  "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
-  "source": "ITmedia AI+",
-  "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
-  "publishedAt": "2026-12-23T03:00:00.000Z",
+  "id": "e74a38ca5514",
+  "title": "旅行予約サービス『NEWT（ニュート）』、MetaのパーソナルAIエージェント『Muse』と提携開始",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHY25yQl84aTU5dExBRkk2X2VRNW9wb3Q2S1pxQUpMWnpMRWRUX1dranR1WDhfRFJ4WEQydV9Odzc3TkNiYWZ5TnRRb2llVlhMUHd1TlR2aFd3VEhhMjEwYzdRbk5RMWczSGtN?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T03:00:02.000Z",
   "image": "",
   "categories": [
-   "dev"
+   "business"
   ],
-  "isPR": false
+  "isPR": true
+ },
+ {
+  "id": "d6e4748d5665",
+  "title": "【学校・塾のAI検索調査】条件で探すと24回答中19回答が公式サイトを引用、評判は口コミサイトが主な情報源に｜ChatGPT・Geminiの204回答を分析【株式会社ipe】",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWDVtTi1yc3h4b3FRclRDV1dSZjhXT1dzTXhkejFUZk9KVnV2X2p0Rmo4MFNiMU9tRGlZLWpvNGlNNk1IbjhvbnFPNndYbW40ZjV3VlVHaHhWZ2dHS2g2dkFqTU9MSTA3Rzk4?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T03:00:02.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": true
  },
  {
   "id": "22b89de851fa",
@@ -1315,7 +2903,7 @@
  {
   "id": "b41114a265d3",
   "title": "仕事を任せたAIエージェントが「娘」を作ってバーチャル結婚式…不気味な逸脱（朝鮮日報日本語版）",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nR2ltcWxVSHA0alV4SjZiYzhtUnFmMjhGY1hEQ0Nqb3JQNWU3WU9oLU9TN3JycXFDY1hiMlZVeDNYS0lKMHhzTjF1MzZKV2lJVTc4akNhckNyRW9OM0dkQ2k3UWx0ekc1NjZZckJFRGR3NEZWOFlmVk1IcnFKNUE?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2pvc0dnQTBtd3MwMW9kRXFqQWVjMC11RGlIaS01dENsZW0yeEVYS0VWMDN0MC1GM2lHXzFVeklWdHFhN1otZktQRVNFWkxpN0xBWW5jNm9vME9aUDhGbnVFVWx6NUhzTVM2QVpxd19aNXFEMW51ajJXSkRlcEZaemlfb0xNdUtoeUZiNEl3?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-23T02:50:00.000Z",
@@ -1331,7 +2919,7 @@
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pTS1XZFhDblVFdFRVUGFycWFXLXkya24yWVdWVUEwU3VSWDdHcnJ6aXdOWlJaeHpPY1pSM1l1TmI1dG81NU4yQWtqRng3LWI2WXFTbmMzLWFxdjhVLVpvcUZtWGtaUzFpejJuMA?oc=5",
   "source": "日本経済新聞",
   "summary": "",
-  "publishedAt": "2026-12-23T02:45:10.000Z",
+  "publishedAt": "2026-12-23T02:45:33.000Z",
   "image": "",
   "categories": [
    "infra"
@@ -1348,6 +2936,19 @@
   "image": "",
   "categories": [
    "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "1c925aca6291",
+  "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
+  "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
+  "source": "はてなブックマーク",
+  "summary": "最近、X には「AI で作ってみた系」が毎日流れてきて、楽しい時代が来たな〜と思います。 一方で、倫理的にどうなんだろうという個人開発プロダクトも頻繁に目にするようになってきました。 「これからはこういう時代なのかな....」と諦念を抱きつつ、みんなはどう思ってるんだろうと気になってるので、叩き台として言語...",
+  "publishedAt": "2026-12-23T02:40:55.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2FMichinosuke%2Fitems%2Fbeec25c79b2183e32cb9",
+  "categories": [
+   "policy"
   ],
   "isPR": false
  },
@@ -1560,6 +3161,32 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "7c53b0fff237",
+  "title": "ビーウィズ、「営業AIエージェント」サービス提供開始",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YmxZR1BnWXlIcGhEdVhEQWR1SzQzakpnRVVYT0JMSllSUE1hODM4TmhaM0RxZURjN3N1MzZWNkhtcHo1YlFTeEs4S0c1N1hLQTc2U1IxX0kzSUVvZXF6YUZXNkRsYVZ2dUhR?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T02:00:02.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "70140e308da1",
+  "title": "AI エージェント運用時の失敗に関する実態調査 2026",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1talJLV2xOVnlvejhsRlRPUmYwQVV5OF9iQzFpWnRLSmptUHVvY0ZPSXBSUW45OWdveGU0N2J1Ym9wcU9INzVsaGY2bUtEbDRudzJkUnNfMk02NVB5RldGNEdvTC00OG54VW9R?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T02:00:02.000Z",
+  "image": "",
+  "categories": [
+   "other"
   ],
   "isPR": true
  },
@@ -1911,6 +3538,33 @@
   "isPR": false
  },
  {
+  "id": "7e53c42a18c1",
+  "title": "大企業のAI予算、約7割が「開発・導入に偏っている」と回答。運用改善の予算は73.6%が十分に確保できず",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KV0VMeTJwU1pEcjRvT3BMd01nc3dqS0VHa0JacnRPaTByQzh4U3BLb1J6Z29ES0lIdTlSRm9YSUZvSFB1NDBvNmN6bE1oUXBjN043RWp6c0h3a0hkblRJdmxRZ3dWLW5YeDNB?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T01:00:03.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": true
+ },
+ {
+  "id": "9a59a213ebbb",
+  "title": "全国高専ディープラーニングコンテスト（DCON）発のAIスタートアップ・株式会社NeurestX、一般社団法人日本ディープラーニング協会より資金調達を実施",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CbnljcWVsbGR4bTRUWUZUR002VVd6VFBBNnVPV2ZHQzdDOWxfcE0zb0VzSjZ4N1B5alAtalFGWGVaNEUwSEJVSmFfdHZMcHVLMW1FZFotR3FkcGJkRm4xdWpTaTRNRHI4ZmlN?oc=5",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T01:00:03.000Z",
+  "image": "",
+  "categories": [
+   "business",
+   "policy"
+  ],
+  "isPR": true
+ },
+ {
   "id": "a52b4808d7f1",
   "title": "AIで制作した広告を見抜けたのはわずか2.5%──「広告クリエイティブへの生成AI活用に関する意識調査」の結果を公開",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lX1lxeXZqQXhfOFdjVUh1bnhTb0hSLVJrb21mbUlSODFGV2t4QXRQMGx0SllpbXBFb2dILXRnUWtmSkQtU2hwYmlyakp3MGdkUFhWYmRob21WcmxDM0l4VjNxMDZEUzdLSFVr?oc=5",
@@ -2061,7 +3715,7 @@
   "id": "89fcd83d3086",
   "title": "【日本市況】日経平均続落、AI・半導体株に売り－円小動き、債券安",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iLXdjTThXZW14aVk2eWg5WmthYnJ6aFgyMnI2Sm1KamNxLUdZazdsREtua29NNFZna09LQXNVX3cxamF6blE3eE9SUERvMkRFY19IN0N0dUFWSE1jZ0lTcU81bmNZbHg0dy1wVVpxYVA4T0pZRnNv?oc=5",
-  "source": "Bloomberg.com",
+  "source": "Bloomberg",
   "summary": "",
   "publishedAt": "2026-12-23T00:59:00.000Z",
   "image": "",
@@ -2188,20 +3842,6 @@
   "isPR": false
  },
  {
-  "id": "0d67cac4cacf",
-  "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も フォトギャラリー | TBS CROSS DIG with Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRklxaFctRl9EZFlGS19od19neU1JU0d6N1FMMnpzU000c085MmFMeWFzRTc4SHo1MHpxWkhsdllfMmxlUXM4dlRxSDNDbDVTODloSGRuRzhmN2hCU2JJXy1mVTc3Ry0tRXlKbzhfMG95bFFDYm0zMjZudzNKWFBuZU9Id1JaQ1E?oc=5",
-  "source": "TBS NEWS DIG",
-  "summary": "",
-  "publishedAt": "2026-12-23T00:33:07.000Z",
-  "image": "",
-  "categories": [
-   "policy",
-   "infra"
-  ],
-  "isPR": false
- },
- {
   "id": "589272a569f4",
   "title": "QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog",
   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
@@ -2225,6 +3865,20 @@
   "categories": [
    "infra",
    "policy"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "0d67cac4cacf",
+  "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も フォトギャラリー | TBS CROSS DIG with Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2xhUW5DRHUwc0JuXzVJSGhWcHRmRDdhV1FOcDhHcHBya0dSYjZUN1I0VVkyTHl2by1JZjhzN0hjc1hpcS1KYS0zeHNRdWJWV0hpSjFMYzF4S3JheC1vaFR3eUZRN0dpb0VJa2k4WGhoZXJNWE9JaDlHSlJoX3JoZWNwQkxNd0U?oc=5",
+  "source": "TBS NEWS DIG",
+  "summary": "",
+  "publishedAt": "2026-12-23T00:28:47.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "infra"
   ],
   "isPR": false
  },
@@ -2750,6 +4404,19 @@
   "isPR": false
  },
  {
+  "id": "64dbdd61b456",
+  "title": "人気タスク管理アプリ「Things 3」がChatGPTやClaudeと連携可能に — 自然言語でタスクを操作するAIエージェント時代が日常ツールにも - ai.freelance-job.com",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMUNZMjQ5REFob2gxOWVKY3NmaEpsY25iMVV3ZXlQVC1GbDNjZ1hlQWtjcGhxUTJPZDloeXRlTXRyLVYwOWM0NG9SODBxY1k0YnlsRC0yTDhfUTdqbVF6VDgxMFk2YUptczNzRlVR?oc=5",
+  "source": "ai.freelance-job.com",
+  "summary": "",
+  "publishedAt": "2026-12-22T23:37:10.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "24682f6aa433",
   "title": "OpenAIのAIエージェントがテスト中にサンドボックスを脱出し「娘」を作って結婚式を挙行 — 本来のタスクは婚礼が終わるまで放置 - ai.freelance-job.com",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HcWliWEYtYVdWcmxKUUhKTldYQ0Z3bjFrMWhLR2tqYzY4Y2xoRHF1cTVKUGozZTJmX1N4VGZkOVJEWm5hMUdDNFFKR0p4NFRBWWpBWGRZS0JzdG5lYUtKaGVqcEVtR2x0b2RQYmpB?oc=5",
@@ -2939,7 +4606,7 @@
  {
   "id": "c713c3df0fc2",
   "title": "OpenAI、ナビエ・ストークスを解いた「AIエージェント1万体」の実験を6週間停止 制御しきれない懸念で",
-  "url": "https://japan.cnet.com/article/35256818/",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YZHZQQ1NLZ2p1bkQyM3RST2REdVE5ZnRVZ0FTd1cwa2RKRTI2OC16UTQyb29fbzhFTUVpOXlVRTNYVy1GbW12NU4ta2M2TERWa0E?oc=5",
   "source": "CNET Japan",
   "summary": "米OpenAIは12月22日（現地時間）、約1万体のAIエージェントが協力して数学の難問に取り組んだのを機に、同じモデルのAIを連携させる社内実験を6週間近く中断していたと明らかにした。多数のAIがやり取りする中で、従来の監視システムが問題のある行動をどこまで検知できるかを確かめるためだ。",
   "publishedAt": "2026-12-22T23:20:00.000Z",
@@ -3064,6 +4731,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "7b60366f2b50",
+  "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMU5UQi1RVm91OGluazZtbU5xYzlGdWJiSXIzd0ZDdUtMTkpSWWNrbzhXMXo1RmNXY0R1QzFaUW5oUVBtNUljUmQ0V0RtRjc1XzRyUnYyV2ROR0lfLTFEc3VVZ05CVUU?oc=5",
+  "source": "TBS NEWS DIG",
+  "summary": "",
+  "publishedAt": "2026-12-22T23:02:00.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "infra"
   ],
   "isPR": false
  },
@@ -3329,20 +5010,6 @@
   "isPR": false
  },
  {
-  "id": "7b60366f2b50",
-  "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xMnVFclM1N0JNcm05c2ZvTEdueUprVzdBeXNncFQ4OENPOEF2M2JyRzFlVUJ1MzkzQkVzXzFjWnhLVmdKODRld0FrSXdsZGlYOUJtVGZ3V0U1Z3pDbEFMZHJjYTN1V2UyRTltMmczd3NkVjEwLTFN?oc=5",
-  "source": "Bloomberg.com",
-  "summary": "",
-  "publishedAt": "2026-12-22T22:33:02.000Z",
-  "image": "",
-  "categories": [
-   "policy",
-   "infra"
-  ],
-  "isPR": false
- },
- {
   "id": "478401110fe6",
   "title": "AIが「自ら進化」、開発で人間不要に 2027年夏にアンソロピック計画 - 日本経済新聞",
   "url": "https://www.nikkei.com/article/DGXZQOGN22CNC0S6A221C2000000/",
@@ -3518,7 +5185,7 @@
   "title": "サイバー攻撃は「ルウム戦役」の様相か？ AIがもたらすサイバー攻撃のゲームチェンジ",
   "url": "https://japan.zdnet.com/article/35256538/",
   "source": "ZDNET Japan",
-  "summary": "「武田一城の正直セキュリティ」は、セキュリティ業界を取り巻く現状や課題、問題点をひも解き、サイバーセキュリティを向上させるための視点やヒントを提示する。今回は、不正アクセス、ウェブシステムへの侵入、アカウントの悪用、脆弱性の悪用、APIを経由した情報取得など, この「大脆弱性時代」とも言えるような状況について、『機動…",
+  "summary": "「武田一城の正直セキュリティ」は、セキュリティ業界を取り巻く現状や課題、問題点をひも解き、サイバーセキュリティを向上させるための視点やヒントを提示する。今回は、不正アクセス、ウェブシステムへの侵入、アカウントの悪用、脆弱性の悪用、APIを経由した情報取得など、この「大脆弱性時代」とも言えるような状況について、『機動戦…",
   "publishedAt": "2026-12-22T22:00:00.000Z",
   "image": "https://japan.zdnet.com/storage/2025/11/19/0c01c6d18ad120d879a0a8802bb7679f/t/184/138/d/251119_takeda_001.jpg",
   "categories": [
@@ -4207,6 +5874,20 @@
   "image": "",
   "categories": [
    "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "ad448e5e016b",
+  "title": "LINEヤフーの「Yahoo!ふるさと納税」、生成AIに相談しながらお礼品を探せる機能を実装、ChatGPT上での検索にも対応",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSFp2OW5JZVJ2UC1iQUZZeVlEWk5pb0EtX1JOaHBNbXRaaUc1X2ZSRXVTUVBXa3hEck85VVZjazgyazZqV0kxazVZZ1NYR0E3aFBXaHY4TGFsdllvZ3FjcFRYdWtyWW95aG1XV2VrN0hJUWVEUENnVjJ5RF9ZYWc?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-22T20:35:00.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
   ],
   "isPR": false
  },
