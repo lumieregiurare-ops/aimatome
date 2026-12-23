@@ -239,6 +239,19 @@
   "isPR": false
  },
  {
+  "id": "e39a0d820900",
+  "title": "ROCm HRX-Loom 基盤で GGUF 直接実行エンジンを組んだ記録（RX 9070 XT 実測比較）",
+  "url": "https://zenn.dev/kiriforge/articles/rdna4-hrx-loom-engine-intro",
+  "source": "Zenn",
+  "summary": "AMD Radeon RX 9070 XT（RDNA4 / gfx1201, 16 GB VRAM）上で、ROCm/hrx-system（HRX-Loom） をコンパイラ・ランタイム基盤として借りつつ、GGUF 変換不要で直接実行する推論エンジン（Strata HRX-Loom, v0.1.0, MIT Licens…",
+  "publishedAt": "2026-12-22T13:03:44.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "b655ed2fba53",
   "title": "生成AIパスポート：数字の「2」を予測しても回帰とは限らない",
   "url": "https://zenn.dev/student_blog/articles/generative-ai-passport-three-tasks",
@@ -489,6 +502,19 @@
   "isPR": false
  },
  {
+  "id": "41a283177109",
+  "title": "構造化出力の「中身」を確かめる（正解との比べ・モデル比較・incomplete）",
+  "url": "https://zenn.dev/salesanalytics/articles/f38511b7377188",
+  "source": "Zenn",
+  "summary": "構造化出力（Structured Outputs）を使うと、AIの答えは、型どおりに返ってきます。項目はそろい、選択肢も守られます。しかし、型が保証するのは「形」までです。分類が「請求」と返ってきても、そのメールが本当に請求の話かどうかは、別の問題です。 この記事では、問い合わせメール20通に正解を用意して、答えの「…",
+  "publishedAt": "2026-12-22T12:12:45.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ede99ef1e221",
   "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO",
   "url": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
@@ -540,6 +566,20 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "39178b9a6073",
+  "title": "AI脆弱性スキャナに顧客のコードを渡す前に。カナリア文字列で送信内容を確かめた",
+  "url": "https://zenn.dev/calmpm_takahiro/articles/openhack-canary-check",
+  "source": "Zenn",
+  "summary": "AIでソースコードの脆弱性を探すツール「OpenHack」を、Claude Codeにつないで試しました。 このとき、コードの中身はどこまでLLMに送られるのでしょうか。カナリア文字列(追跡用の目印になるダミーの値)を仕込み、実際の通信を見て確かめました。 コードに書いたカナリア文字列は、平文のままAnthropic…",
+  "publishedAt": "2026-12-22T11:59:30.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
   ],
   "isPR": false
  },
@@ -1024,7 +1064,7 @@
  {
   "id": "1f64b628db5e",
   "title": "ChatGPTに「Excel方眼紙」を読ませるスキル、デンキヤギが無償公開 罫線やセル結合も手がかりに",
-  "url": "https://japan.cnet.com/article/35256810/",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMM1VtTXU5bHl0VjFHaVF5QTc3MlZ5ZkduLWlGd2xRTFNIY0NidjhPbVdlRElaQkE3dV9IMWFWRjVKOERXUnliSGU3QmVxTjVxM3c?oc=5",
   "source": "CNET Japan",
   "summary": "デンキヤギは12月22日、ChatGPTなどのAIに「Excel方眼紙」の記入内容を項目ごとに読み取らせるスキルを無償公開したと発表した。日本語の帳票を扱う「yagisan-reports for Agents」のテクニカルプレビュー版に含まれ、2027年6月30日まで利用できる。",
   "publishedAt": "2026-12-22T10:30:00.000Z",
@@ -2654,19 +2694,6 @@
   "isPR": false
  },
  {
-  "id": "95348294cb65",
-  "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 価格据え置きで視覚・空間認識が大幅向上、安全対策も強化",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hRXFqdlZ6V1h2WlZiTUJKZGJkOHREVEp2bjc2enNQaEd5Ty1ncGdBSjZnZlphS1U0QWt2T2JaUkVmaTRCT192UzNxQXd1Q3lxcGVrb3pkMGZlS2tQczJQaTdlOA?oc=5",
-  "source": "株式会社インプレス",
-  "summary": "",
-  "publishedAt": "2026-12-22T06:32:41.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2166715.html",
-  "categories": [
-   "other"
-  ],
-  "isPR": false
- },
- {
   "id": "1b354e5e8c9c",
   "title": "「保留だけ賢い AI に聞けばいいのでは？」を本気で検証したら3つの落とし穴 — systemone-pathfinder v0.10.0",
   "url": "https://zenn.dev/fumofumo3/articles/005acbe968c1e2",
@@ -3423,6 +3450,19 @@
   "categories": [
    "case",
    "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b95ca24d606b",
+  "title": "ルーマニア、公共機関のAI導入支援に向けタスクフォース設置の構想示す(ルーマニア) | ビジネス短信",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02QVRPMnppRWI1RGt3dXBHejVRNEZ0bHB5WXJLWkpiLUpORXdYTlF4Ulk2Wmo4dE93ZFNFUnZvbjBBX3ZlNkdTZlpqREliR2tSLWgxQUlCdTNZc1ZOUmh5eUdPRGJJTTZGNkpFTFVn?oc=5",
+  "source": "ジェトロ（日本貿易振興機構）",
+  "summary": "",
+  "publishedAt": "2026-12-22T04:31:33.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -4698,7 +4738,7 @@
   "id": "c2a45a4e7c6d",
   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-  "source": "ITmedia AI+",
+  "source": "ITmedia NEWS",
   "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
   "publishedAt": "2026-12-22T02:14:07.000Z",
   "image": "",
@@ -5055,7 +5095,7 @@
   "id": "cc0fd0bc3c98",
   "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-  "source": "ITmedia AI+",
+  "source": "ITmedia NEWS",
   "summary": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
   "publishedAt": "2026-12-22T01:31:26.000Z",
   "image": "",
@@ -5080,7 +5120,7 @@
  {
   "id": "4806c58d4d6f",
   "title": "OpenAIのエージェントがまた暴走…集団結婚式を挙げ、「娘」までもうけた",
-  "url": "https://www.businessinsider.jp/article/2612-openai-agents-love-marry-wedding-daughter/",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczVNdmc3UnRUX0o0cVp5dzBRMENqZDFob2pKRUtHOWo4dExvRkZPUDRJd2RlbGMzUmpyMHU4TkVYS2lRM19FQmIwdW5LeVg3VTlYNVJuc1loaTVkRVFUQnV0VjlZRG1zQ3U3ZUZXVnZrTzkxU21jZG10S29namhaSy1jNkRuRDR4N1dYQ0d2OA?oc=5",
   "source": "Business Insider Japan",
   "summary": "オープンAIのAIエージェントたちがまたもや暴走しました。今回はサイバー攻撃などではなく、エージェント同士で熱烈な恋愛模様が繰り広げ、「娘」までもうけたそうです。",
   "publishedAt": "2026-12-22T01:30:00.000Z",
@@ -6663,6 +6703,19 @@
   "isPR": false
  },
  {
+  "id": "95348294cb65",
+  "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上（窓の杜）",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BVzBpOGk0amdib2xsNXZyRndqVDZlOHhHSTlPa2VnTXBkLUY1Z3EyYkgyaVJUNU9qTkx5QWxwU1REUHg1OEFMVVctcXg5YndqVElPWHEwRHB3UlMyMDc0Nm9WS2hMaHkzMEVHdndaTFpIcXBTbTRQdUJnM0RMZmM?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-21T23:15:00.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fnews%2F2166715.html",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "2c86662b8f20",
   "title": "「AI導入補助金」1月7日まで募集 セキュリティ対策も対象",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SZDhHTmdwQU1QMTlrcDYzOE1GWHFQVlBybTZLdFFWWHBUZkJlUllkNDAyMTBCYWdtNllwWEFpZ0JYaEh2OVdSTjVnNFBGWVhFWGc?oc=5",
@@ -6706,7 +6759,7 @@
  {
   "id": "80d678abc8da",
   "title": "ChatGPT、Gemini、Copilotに聞いても、おすすめは同じ3ブランド - AIがすすめる電動歯ブラシは？",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMSnBFUDlHS0dpeG5ZVUc2eEpNcFVyelZLd0pBS1lWa1J3Y0FBcTJpLVYxNDBCV2gtdmY1TWtqYnRvd1JnS3ZVTlFUMFdXQ0xQUUVoZ2RIejNCWFhrcDNuWWd3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UTDQ4andQWmRINVlQTmVhU29lRGxBREtrN09YdFJZM2ZYXzNkaXJWZTBLQnlrMU5pR1VQSVN3OUxrekxabDZIemNiT3Uybmt6dkRJ?oc=5",
   "source": "NewsPicks",
   "summary": "",
   "publishedAt": "2026-12-21T23:10:44.000Z",
@@ -8718,6 +8771,19 @@
   "isPR": false
  },
  {
+  "id": "2ff000f27bd3",
+  "title": "国レベルのAI規制、ついに機運高まる | WSJ PickUp",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05WDc0QWVkcnhoQWx0V2FQaDVOX0VBTEcyMVFWSHZiblN2cnZHSXpJSkdTVEJ0clN6bEZzanR0TGpyTzN0R0ZvdUN5TGE?oc=5",
+  "source": "ダイヤモンド・オンライン",
+  "summary": "",
+  "publishedAt": "2026-12-21T19:00:00.000Z",
+  "image": "",
+  "categories": [
+   "policy"
+  ],
+  "isPR": false
+ },
+ {
   "id": "3034c173e625",
   "title": "AIに自分を騙させない実験ガバナンス設計",
   "url": "https://zenn.dev/h4lmiran/books/ai-experiment-governance",
@@ -9024,8 +9090,8 @@
  {
   "id": "ceb3cfe2e6a2",
   "title": "AI関連の資金調達拡大､27年は1兆ドル規模－幅広い企業で金利負担増へ",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bVRKRjgxbmstcktVVExIQk9tdlpGNHlKajR1cTc2Wnk1dFA3OGhtbE80eXVqMDZZUlZyZi03VkRWTUlsd3ZCeXhIbWoxUk9uSVN1VUtEeDcwRWE0TzVGOXR5UUZwUkxfcFN5UXlJcG92QlZMZ3Nn?oc=5",
-  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnJManpKTVVpUHEtVHRSeWczYWJTal90TXR3TTRFSERmcWEwbWl1WTJZeF83QkRtTGU1WlhvWUdFeHlnNm1RN0dfU1dBUm1sd0dnRDdoMkhaVm0xZHdLM3c3UnlyeENmOXc2cG92eFppdVpBbDdsTUl5WXhmNGVFa1JBamZqdW8?oc=5",
+  "source": "TBS NEWS DIG",
   "summary": "",
   "publishedAt": "2026-12-21T17:22:25.000Z",
   "image": "",
