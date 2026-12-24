@@ -104,6 +104,33 @@
   "isPR": false
  },
  {
+  "id": "d3d7c6061beb",
+  "title": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
+  "url": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
+  "source": "Zenn",
+  "summary": "AI に社内の書類を読ませる前に、PDF を Markdown に変えます。この段で表が崩れると、AI は数字を取り違えます。速い道具ほど表を崩すのか、どこまで正しく出せるのかを、公開されたデータと正解で確かめました。 コード・環境・結果はすべて公開しています。 リポジトリ: （v0.1.0） DOI: 10.528…",
+  "publishedAt": "2026-12-23T14:18:03.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b92cdf094080",
+  "title": "3Bクラス最強を謳うループ型Transformer「Nanbeige4.3-3B」をCPUだけで動かしてみた",
+  "url": "https://zenn.dev/matsushima_a/articles/day-084-nanbeige-looped-transformer-cpu",
+  "source": "Zenn",
+  "summary": "海外で話題のAIネタを毎日1つ検証して発信する「100日チャレンジ」のDay 084。 今回はHugging Faceで新着・トレンド上位に入っていた Nanbeige/Nanbeige4.3-3B を、GPUなしのCPU環境だけで実際に動かしてみた。 ちなみに本来Day 084で検証する予定だったのは mistra…",
+  "publishedAt": "2026-12-23T14:09:41.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
   "id": "834574aa59aa",
   "title": "RapidAPI、独立企業として再出発 AIエージェント向けAPI課金を計画",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF91R1NlTE5LUmVzSjRuRmhHZ05paTJadjFLU0VVdjlub3htWkFLNjUxa2hIYlV0c196MlI1Nl9PS2VqN0JPNWMtZUZ5alhYTmlGSVl2cnkxZFV6Xy1wYy1xM2Z6V3oxZllTbHFNRUM0VVcteXd5V09pT1g4SWczdnFDam41VnZEcm40bVFzUGhMUQ?oc=5",
@@ -130,6 +157,19 @@
   "isPR": false
  },
  {
+  "id": "ea71b1a4d3c7",
+  "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tVUY1REphWmRwQnltX2J1RmlDMTZ5MzlrdDA3SzYwRnNwVmNQWDM0SG9vLWxvTThvR2FWQXFYMHlmQU9zelROaTNYNkc5dk5EbmJF?oc=5",
+  "source": "GIGAZINE",
+  "summary": "",
+  "publishedAt": "2026-12-23T14:00:00.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "e8d7f63ff429",
   "title": "第14回 AI活用勉強会｜メールで仕事を頼めるAI「ChatGPT dots」を、EC担当のアシスタントにしてみた",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01M05NRk9YcXFDMFFTQzd0NGNzOFUza1hteHNvWl9SSDJiemZBeElJa1RlUHNGdjUwRW52M3BhelFNRlRzTkpyN1k2bm5NZw?oc=5",
@@ -139,6 +179,19 @@
   "image": "",
   "categories": [
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "dc8ea2d62769",
+  "title": "ローカルLLMだけで、普段使いの音声入力はどこまで作れるか",
+  "url": "https://zenn.dev/kenshintatsumi/articles/03fe77ad1331b6",
+  "source": "Zenn",
+  "summary": "私は普段から音声入力が大好きで、日常的に Aqua Voice を愛用していました。 キーボードで打つより思考の速度に近い感覚でテキストを吐き出せる体験は、一度慣れると戻れません。 そんな中で転機になったのが、オープンウェイトの音声認識モデル Cohere Transcribe 2.0 のリリースでした。 リリースを…",
+  "publishedAt": "2026-12-23T13:57:31.000Z",
+  "image": "",
+  "categories": [
+   "product"
   ],
   "isPR": false
  },
@@ -243,6 +296,19 @@
   "image": "",
   "categories": [
    "business"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "58cec7a2bc34",
+  "title": "根拠を行番号で返すローカルLLM：表記補正で誤確定が生じた12件の実測",
+  "url": "https://zenn.dev/yasur34/articles/73c1b2636c47c5",
+  "source": "Zenn",
+  "summary": "前回の部署別定義の検証では、部署ごとに意味が違う用語を検査台帳から照合しました。今回は、その前段階にある自由記述の検査メモから、どの行を根拠にするかを比較します。 根拠の原文をLLMに再生成させるより、行番号だけを返させてコードで原文を取得すれば、引用の抜けを防げるのではないか。RTX A4500 20GBで測定した…",
+  "publishedAt": "2026-12-23T13:32:46.000Z",
+  "image": "",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -446,16 +512,16 @@
   "isPR": false
  },
  {
-  "id": "a162e883b938",
-  "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-  "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-  "source": "はてなブックマーク",
-  "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問…",
-  "publishedAt": "2026-12-23T12:03:36.000Z",
-  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261223-vals-ai-loch-ericht%2F",
+  "id": "59ae19c602ce",
+  "title": "AMD Radeon ローカルLLMの現在地（2026年12月）",
+  "url": "https://zenn.dev/hannpa/articles/amd-radeon-local-llm-202612",
+  "source": "Zenn",
+  "summary": "📅2026年12月現在、AMD Radeon GPUは「ROCm エコシステムの整備」と「最適化推論エンジンの登場」により、ローカルLLM運用では普通に実用されている。 🗝カギは GPU 単体ではなく、推論エンジンの多様化。最新モデルでは、Qwen4 × Radiance（Radeon 最適化）と DeepSee…",
+  "publishedAt": "2026-12-23T12:11:14.000Z",
+  "image": "",
   "categories": [
    "model",
-   "dev"
+   "infra"
   ],
   "isPR": false
  },
@@ -486,6 +552,20 @@
   "isPR": false
  },
  {
+  "id": "a162e883b938",
+  "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYm1iMkRZVG9EVWcyUjBwU1l6ajV2b1p1dVlIQU9fYlpZYV9zTjdManUzMTYyRHVJRDc0RjJyeGgzbTJ0M3ZNcnRIRUZmUU5pTDZ2ZDlPdGx1OTNOZ3BUa1Brcmc3UQ?oc=5",
+  "source": "GIGAZINE",
+  "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問…",
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261223-vals-ai-loch-ericht%2F",
+  "categories": [
+   "model",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
   "id": "ad91dc1a29dd",
   "title": "生成AIガイドライン改定素案 「人間中心」基本、リスクも明記",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVHlmQU1XeFplWTFlV1ExMXljQ01NZkJoTWwwZDM5dl9CdWhZcFZWenVmaTdnNFNCajdWdFBKQWNkeDZNVG0wWFd0U3NPVUVaZ3ZZNFVR?oc=5",
@@ -506,6 +586,19 @@
   "summary": "AIで生成した人物写真や3Dゲーム画面を「本物のカメラ写真のように自然に見せる（AI to Real）」処理は、単に高解像度化（アップスケール）するだけでは解決しません。拡大すればするほど、AI特有の光学的な違和感がかえって目立ってしまうためです。 本記事では、ブラウザ完結型の2K AI写真編集スタジオ SparkP…",
   "publishedAt": "2026-12-23T11:49:44.000Z",
   "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b2c1ee7e1a91",
+  "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
+  "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
+  "source": "はてなブックマーク",
+  "summary": "2025年から2026年にかけて「ウェブは死んだ」「ウェブ技術はもう学ばなくていい」といった極端な言説が広がりましたが、実態は「検索トラフィック前提の経済モデルの揺らぎ」と「AIエージェント時代への再定義」です。 企業と人間の取引（BtoB / BtoC）の間にAIエージェント（A）が介在する BtoA の4形態が広…",
+  "publishedAt": "2026-12-23T11:46:40.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.eisbahn.jp%2Fyoichiro%2F2026%2F12%2Fweb_and_generative_ai_in_2026.html",
   "categories": [
    "other"
   ],
@@ -698,7 +791,7 @@
  {
   "id": "08c16ccee261",
   "title": "AI同士の決済、2027年に商用化へ近づくか ChatGPTなど6モデルの予想は平均43.9％",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fV3ZXZjZhU2VNQVl1WjVHYmRGTWwyU1dQVTZ1S0Y2clQ0Z09hLV9LTmU4azY1QzBRZjRUb1FlQ0xzVW1kbmlDSXBZckp4MDBtTFBmWVdHMHJPNTVLWFVxU01xZ3F1RFJZNEgxcFZWRDc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2Mjd0N05ncjJvYVZ3WEFLVjluSmMzbGNIeElVX2FnZWtnMEdhSi1SUXVOVFA2LVdQRjBKekdFMmxnTFZ3d3pXcjVjUGJrMlROZjNsZTFoZUxTZVFQM2VKTkp6WXdBSlNhdkRrM2tHaw?oc=5",
   "source": "TradingView",
   "summary": "",
   "publishedAt": "2026-12-23T10:53:00.000Z",
@@ -824,6 +917,19 @@
   "image": "",
   "categories": [
    "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d63dbfba1073",
+  "title": "IDホールディングス、鳥取県大山町議会で生成AI活用研修を実施",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QTUxhbEUxQ0NMVnltMTc0MUhjR19XYnpuNlRNd25PZ21VR2hvZ1dWbVQyVU8yc0JDNmNwUDQ5TlFfalhxQ0U3NEhsTF85VFNxdThlR2NNenRVeUV6S0JiWW9kNFpFQ1lQbDRha2RwT3VUNXNjNzVKZm13?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T10:22:55.000Z",
+  "image": "",
+  "categories": [
+   "case"
   ],
   "isPR": false
  },
@@ -1657,6 +1763,19 @@
   "isPR": false
  },
  {
+  "id": "d87a708a226f",
+  "title": "AI軍拡競争に潜むレバレッジ、米テック大手6社の簿外負債が1年で3.8兆ドル超に急増",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2RWt6clBuOTZLZXRCMHZ3ZUlKaXVzWUhqUmlGNF9uT0VhVUd0RXhpNmhDV0g3UDFSZC1Kc2VpUXpqYnVBVVJHQy1FWEFZbFltX1VyX0ZfeFpsLWFWbmpweFhrOU5kUEJhZ1BWNnA5M3paTm1r?oc=5",
+  "source": "BigGo ファイナンス",
+  "summary": "",
+  "publishedAt": "2026-12-23T08:25:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "26a0229a1546",
   "title": "METR、AnthropicのClaudeエージェント管理の脆弱性を公表",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3B6OUtObV9tVnQ2ZFV1S3VPMk9MRHBuV2dWa2tzWDZLVnBfOEE2V2J1RlZLaVFvWmkxQkFoZUdPSXJmeWNiaVBka3EwXzlsWUpJeUwzeWw2eXhmQnNWel9veFcyZk9tT0p6b2liNzdCNExrdDFqMVEteHZNbi1URTF1WkhpalRHZUpJNmp0bFRLalQzemUw?oc=5",
@@ -1926,7 +2045,7 @@
  {
   "id": "77424bcc9be1",
   "title": "AI・半導体関連株への売りが継続し61000円割れ【クロージング】",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaaldXLWkyb05vNmlVRWo3R3paSlkxMlhPejdsaFVMTEtoTlQwZTZvdXkydjNiN1FwLUNyRGZnV1JLalhadTkwUlVQaWF4b1VfYlNieGJub1dTUUZoVVpiT1lIWGk?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UcGlSWmw5SUNQS2ZXamxHOUxVekpKeWdrbmVKS1lxcWo1SWdxdkdIUUdJVFhhYmN3T0p6cDhMVXRSa1NaWWg5ZVFEMG1mbmRTaGlNWjBIVTJidHYxc2ZEcHpNZkM?oc=5",
   "source": "TradingView",
   "summary": "",
   "publishedAt": "2026-12-23T07:40:22.000Z",
@@ -2052,6 +2171,20 @@
   "categories": [
    "product",
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b7906813ed57",
+  "title": "アイスマイリー、「法人向け生成AI研修のリアルな導入効果」を公開！月間約123時間の業務削減など、6つの実践事例を紹介",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43SnlkZ1J3ak91dkFuV1p2eFVuc0gzMk1GcW5sbkJGOVp1MHYxWmNSd25ZM0dUUm5iX2NWYXo5Vk05UHZ4UkxPSUZua3VZOUdUNDg1VVhEUzBTUFFoZlRLZlJ5MU5XZ3o1X2VnN3pDNEoycjNiNEJEazhPMA?oc=5",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:21:32.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "product"
   ],
   "isPR": false
  },
@@ -2350,6 +2483,20 @@
   "isPR": false
  },
  {
+  "id": "ce6a4d631ccf",
+  "title": "【画像】資金調達・M&Aのダイレクトマッチング『FINCHI』、事業紹介動画のAI作成と、社内検討・面談準備に使えるAIレポートを提供開始 1/5 - ライブドアニュース",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yUzhYX01tOXJ5RUZneWxjRWE1ZWt4dndzNVJlQ04ybnF4cHdXcHB5aUplWVlVMUxhVTlsZzFCbE83QjJxdGZOdG9PMUJuYWxkeGZBRE4tVFRGbFhCbGxSeGpxVFphT2E2djdySWNlWTYycE1VdENZ?oc=5",
+  "source": "ライブドアニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T07:00:00.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "business"
+  ],
+  "isPR": false
+ },
+ {
   "id": "1b339a673413",
   "title": "vLLMでトークンが生成されるまで：APIからGPU・SM・CUDAカーネルまで図解",
   "url": "https://zenn.dev/warabiimochi/articles/71679022e90dda",
@@ -2417,6 +2564,19 @@
   "isPR": false
  },
  {
+  "id": "1b15e522a470",
+  "title": "半年で10.2kg減！ChatGPTを利用してダイエットに成功した30代男性を直撃「ジムに通っていた時期と比べれば、月8万円以上の節約」 (SPA!)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbHVuc1RlWUg3VUZKanV0YWtTbEtkQ1pRajBHQWdtU3I2NS1ra1dscUVsa3N3M1NuQjJqaVFYU3ZSRFhjZ0xVMW5kU1VZQWlsR05ibTZvY2gyU3JXQXhPak1rOXFQMmNRYjNfZmxkdWdKRy1maktnaUwwbTVndDIwbjk1Q2Vaa1pEUmQ5TFFn?oc=5",
+  "source": "Yahoo!ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-23T06:54:10.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
   "id": "49b2b049dcd5",
   "title": "ChatGPTで半年10.2kg減 30代男性がジム代を月8万円削減 (2026年12月23日掲載)",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkaWMyczVBUWJEMnA0c0hPMG1XNXhoaVpwTXpxeTZkSUJwUEJqUkt3OTVITHlrMmZ0ZllabVhMSUtHblVBVW1aQ25FOTNESmZiT3p3Nm5LQVFUS18wTmc?oc=5",
@@ -2426,19 +2586,6 @@
   "image": "",
   "categories": [
    "case"
-  ],
-  "isPR": false
- },
- {
-  "id": "1b15e522a470",
-  "title": "半年で10.2kg減！ChatGPTを利用してダイエットに成功した30代男性を直撃「ジムに通っていた時期と比べれば、月8万円以上の節約」",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOENoNE1NS2JhNjdRdTZ6S0RzaE82OENORGxPRUMwcGVxVDV2TjF4Qk41djQxVjZfMVdUSERIcVNWX2tPY0g1dWtwUnZOZEdoQkZlTjlFSjhoTjREcVNGcnBvb3pPc1F1UXF6SEhTY1ctWlRrODFOcDN5cnRqZUVPWtIBhgFBVV95cUxPTkpFVXV4eVlRREhIX2t4dEQzNHNsdXBtQ2kxM3o5TGJuM1hQUzR3WXBHTXZmMkRSQTFKWEdJN3pERGppWV9kaHlxSnBvcThSbFZrRjFwQVRvamZ4TUMtdzZHaklOdFQzOXVKaFkyMFhZTjBaTjdxcGRtdHdlM2FZOGpLR2JxQQ?oc=5",
-  "source": "ｄメニューニュース",
-  "summary": "",
-  "publishedAt": "2026-12-23T06:54:00.000Z",
-  "image": "",
-  "categories": [
-   "other"
   ],
   "isPR": false
  },
@@ -2882,6 +3029,20 @@
   "isPR": false
  },
  {
+  "id": "f403de54899e",
+  "title": "【米ＮＹが公立学校でＡＩ規制】利便性が奪う「粘る力」 教育利用、各国が線引き",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hZGlwOFNMR0JvZEtwbUpCUzJiczZGbW5CT2xDcGFmY21VRFA3MzNpbnBzb0N3Q3RQZjJwUTRqamU5dWxSOXVCaHZvWjNmNXhrQXM3T19PRzNwc0NxQktNbUVwUWFOOEtOVTh2blNkWC15eHRvVkk4?oc=5",
+  "source": "山陽新聞",
+  "summary": "",
+  "publishedAt": "2026-12-23T05:35:35.000Z",
+  "image": "",
+  "categories": [
+   "policy",
+   "case"
+  ],
+  "isPR": false
+ },
+ {
   "id": "d32cd5aa1b4d",
   "title": "米下院、AIチップ規制法案を全会一致で可決 施振榮氏「世界のチップは台湾頼み、影響は限定的」",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wLXE1Z1FmRXdXVHFwdkE4dk1kem9VZ1VCV00tdDFNcmtQX2wzVklMbW5JT2RXTWh4WVdidzI1OTNNTHhJQ1hyeVRQTndMQ0VoNE1KeXNDQUpVbEpxN2xXRC10ZnkwMHRRWWlxNC03SjYyUTZY?oc=5",
@@ -2916,6 +3077,20 @@
   "summary": "",
   "publishedAt": "2026-12-23T05:34:19.000Z",
   "image": "",
+  "categories": [
+   "model",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "223edf7763f8",
+  "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+  "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+  "source": "はてなブックマーク",
+  "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。 Piloting a speed lim…",
+  "publishedAt": "2026-12-23T05:33:48.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261223-anthropic-speed-limit%2F",
   "categories": [
    "model",
    "product"
@@ -3063,6 +3238,19 @@
   "source": "DIGIDAY［日本版］",
   "summary": "",
   "publishedAt": "2026-12-23T05:02:57.000Z",
+  "image": "",
+  "categories": [
+   "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4db1600d4f80",
+  "title": "仕事で商品・サービスを選定・導入した人の52.3%が生成AIを活用",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HV3VqTHFVMmJ6ZWpxM1lDQVZXQjZoZTJnNFFfaDdBSVVPV1JYaVdjU1JLaUpmaThfdUtBWG9aWGRCakRWR25N?oc=5",
+  "source": "Dellows News",
+  "summary": "",
+  "publishedAt": "2026-12-23T05:00:02.000Z",
   "image": "",
   "categories": [
    "case"
@@ -3333,20 +3521,6 @@
   "isPR": false
  },
  {
-  "id": "b7906813ed57",
-  "title": "アイスマイリー、「法人向け生成AI研修のリアルな導入効果」を公開！月間約123時間の業務削減など、6つの実践事例を紹介",
-  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xWXc1M1BhOFZGdDBydWJ6MTVyTWU1TXY3YnFtTVJTTDBMMnpOYko1ejUzMWdhczdPdU5B?oc=5",
-  "source": "Howl.link",
-  "summary": "",
-  "publishedAt": "2026-12-23T04:00:00.000Z",
-  "image": "",
-  "categories": [
-   "case",
-   "product"
-  ],
-  "isPR": false
- },
- {
   "id": "762d6a77881a",
   "title": "44社共同出資の国産AI「Noetra」で日本は脱中国依存が可能か",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6WGxXTXQ0WW5jd0FpNjl0VVgyUkotU3dyQ0JGam0wMC1pVmduSGo1ZnVkU0ttalRtRkExTHAtaXdBbEtZZXVlX1ZibmtGZUdKVnNzdWZwbTk?oc=5",
@@ -3555,6 +3729,19 @@
   "categories": [
    "product",
    "case"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "86b9ace07cb3",
+  "title": "マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで - SmartHR Tech Blog",
+  "url": "https://tech.smarthr.jp/entry/2026/12/22/160640",
+  "source": "はてなブックマーク",
+  "summary": "こんにちは、SmartHRでプロダクトエンジニアとして人事評価機能を開発しているKannooです。 実装後のマニュアルテストを、Claude Codeに任せる仕組みを作りました。この記事でいうマニュアルテストは、仕様に基づいて作ったテストケースを、人が画面を操作して確かめるテストを指しています。Notionでテストケ…",
+  "publishedAt": "2026-12-23T03:16:33.000Z",
+  "image": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftech.smarthr.jp%2Fentry%2F2026%2F12%2F22%2F160640",
+  "categories": [
+   "dev"
   ],
   "isPR": false
  },
@@ -3785,7 +3972,7 @@
  {
   "id": "b41114a265d3",
   "title": "仕事を任せたAIエージェントが「娘」を作ってバーチャル結婚式…不気味な逸脱（朝鮮日報日本語版）",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2pvc0dnQTBtd3MwMW9kRXFqQWVjMC11RGlIaS01dENsZW0yeEVYS0VWMDN0MC1GM2lHXzFVeklWdHFhN1otZktQRVNFWkxpN0xBWW5jNm9vME9aUDhGbnVFVWx6NUhzTVM2QVpxd19aNXFEMW51ajJXSkRlcEZaemlfb0xNdUtoeUZiNEl3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nR2ltcWxVSHA0alV4SjZiYzhtUnFmMjhGY1hEQ0Nqb3JQNWU3WU9oLU9TN3JycXFDY1hiMlZVeDNYS0lKMHhzTjF1MzZKV2lJVTc4akNhckNyRW9OM0dkQ2k3UWx0ekc1NjZZckJFRGR3NEZWOFlmVk1IcnFKNUE?oc=5",
   "source": "Yahoo!ニュース",
   "summary": "",
   "publishedAt": "2026-12-23T02:50:00.000Z",
@@ -3801,7 +3988,7 @@
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pTS1XZFhDblVFdFRVUGFycWFXLXkya24yWVdWVUEwU3VSWDdHcnJ6aXdOWlJaeHpPY1pSM1l1TmI1dG81NU4yQWtqRng3LWI2WXFTbmMzLWFxdjhVLVpvcUZtWGtaUzFpejJuMA?oc=5",
   "source": "日本経済新聞",
   "summary": "",
-  "publishedAt": "2026-12-23T02:45:33.000Z",
+  "publishedAt": "2026-12-23T02:45:10.000Z",
   "image": "",
   "categories": [
    "infra"
@@ -4272,6 +4459,20 @@
   "isPR": false
  },
  {
+  "id": "9874cf51b4e3",
+  "title": "法人向け生成AI研修の導入効果をまとめた資料を公開",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vR2R1ZkppZHMzeXB0U3hZNlJ3SGpNZG52M2dlOHNqY18ySE9sNzFsbnVMRW1uaEthdGJpVFJWbVZ3SXdwX09R?oc=5",
+  "source": "Dellows News",
+  "summary": "",
+  "publishedAt": "2026-12-23T01:30:02.000Z",
+  "image": "",
+  "categories": [
+   "case",
+   "product"
+  ],
+  "isPR": false
+ },
+ {
   "id": "2eb9be29d754",
   "title": "AIを使う人には「もっと学ぶ人」と「手を抜く人」の2種類いる。マーク・キューバンが警告する職場のAIの落とし穴",
   "url": "https://www.businessinsider.jp/article/2612-mark-cuban-advice-how-use-ai-work/",
@@ -4421,7 +4622,7 @@
  {
   "id": "34502b4d81f5",
   "title": "OpenAI、重力と量子力学の統一目指す「M理論」で新たな宇宙モデル構築 Astra超えの「GPT-Ada」活用",
-  "url": "https://japan.cnet.com/article/35256836/",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GUldmaHo0YU9XbGFTWE94X1JDOFZ3bWk1UHFhUXV0S2h6MExvUDJvejdrbTdNWXR1aXBkeHYzdGtPbFlZRThHakx1WFhDUVpraWc?oc=5",
   "source": "CNET Japan",
   "summary": "米OpenAIは12月21日（現地時間）、物理学者3人が同社のAI「GPT-Ada」を使い、宇宙の膨張が加速する様子を表す新たな理論モデルを構築したと発表した。重力と量子力学の統一を目指す「M理論」に基づく加速膨張のモデルとしては、これまでで最もシンプルだという。",
   "publishedAt": "2026-12-23T01:05:00.000Z",
@@ -4663,7 +4864,7 @@
   "id": "89fcd83d3086",
   "title": "【日本市況】日経平均続落、AI・半導体株に売り－円小動き、債券安",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iLXdjTThXZW14aVk2eWg5WmthYnJ6aFgyMnI2Sm1KamNxLUdZazdsREtua29NNFZna09LQXNVX3cxamF6blE3eE9SUERvMkRFY19IN0N0dUFWSE1jZ0lTcU81bmNZbHg0dy1wVVpxYVA4T0pZRnNv?oc=5",
-  "source": "Bloomberg",
+  "source": "Bloomberg.com",
   "summary": "",
   "publishedAt": "2026-12-23T00:59:00.000Z",
   "image": "",
