@@ -1,0 +1,121 @@
+[
+ {
+  "id": "2361d2891f0d",
+  "title": "Grok 5 Beta の性能分析と API 料金、推論レベル別の比較",
+  "url": "https://qiita.com/folkbench/items/13bdcfcb605691eac323",
+  "source": "Qiita",
+  "summary": "本記事は Folkbench 公式リサーチの日本語版全文転載です。原文: https://folkbench.com/ja/research/qiita/grok-5-beta-benchmarks-api-cost Grok 5 は high も max も60点。費...",
+  "publishedAt": "2027-01-02T16:25:22.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "b250a1c8fa52",
+  "title": "Google Antigravity「.env平文送信」騒動を一次データと公式仕様で検証──誤解の正体と今すぐやるべき3層ロックダウン設定",
+  "url": "https://qiita.com/Pulsar-K/items/1e9c7ace2276bff35cc8",
+  "source": "Qiita",
+  "summary": "2027年1月2日から3日にかけて、海外の X（旧Twitter）トレンドで 「Google Antigravity が開発者の .env の秘密鍵を Google の分析サーバーへ平文（PLAINTEXT）で送信している」「しかも分析通信のデータ量が LLM 推論通信の...",
+  "publishedAt": "2027-01-02T16:12:48.000Z",
+  "image": "",
+  "categories": [
+   "infra",
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "26c66b1050c9",
+  "title": "llama.cppで画像の表やグラフをJSONにする。「読めない文字は〓」が招く無限ループと直し方",
+  "url": "https://zenn.dev/yellowback/articles/llamacpp-image-json-geta-loop",
+  "source": "Zenn",
+  "summary": "ローカルの LLM に画像を読ませて、表やグラフの中身を JSON で受け取る方法をまとめます。使うのは Muse Glimmer 1.5 30B（4bit）と llama.cpp、GPU は RTX 4090 です。 --mmproj を足すだけで、画像を読めるようになる JSON スキーマを付けると、決まった形で…",
+  "publishedAt": "2027-01-02T16:08:56.000Z",
+  "image": "",
+  "categories": [
+   "infra"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "84098ab5edee",
+  "title": "Kindleの購入済み続刊がセール対象か確認できるWebアプリの開発",
+  "url": "https://qiita.com/kunihiro_P/items/314046f0ad4e021ea350",
+  "source": "Qiita",
+  "summary": "目的 Kindle/楽天Koboで購入済みの続きがセール対象になっているかリアルタイムで確認できるものが欲しかった。(後述) Kindle側で1作品ずつ確認するのは手間がかかるため、まずは購入巻まで登録しておけば「未購入の続刊・飛び巻」が一目で複数シリーズ確認できる。 ...",
+  "publishedAt": "2027-01-02T16:01:04.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "2b734ecb2171",
+  "title": "署名されたリリースでも悪意ある内容を含み得る：ProjectDiscoveryのエージェント事案から学ぶリリース承認",
+  "url": "https://qiita.com/r3dtuxedo/items/0b4b4aadb0bc651a5c61",
+  "source": "Qiita",
+  "summary": "翻訳について: この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳したものです。 英語原文: A Signed Release Can Still Be Malicious: What the ProjectDiscovery Agent Inci...",
+  "publishedAt": "2027-01-02T15:51:20.000Z",
+  "image": "",
+  "categories": [
+   "product"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "73173f26eefb",
+  "title": "画像 | AIエージェント《2カ月がっつり使ってみた》買い物は2分で完了､でも暖房が一晩停止…使い勝手への\"率直な感想\"",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wdVFwSW9JZkRuWXV3bUd1TGdMbjJweUtabF9FYi1IamM1VWRxYURJRnVZMmp4Ui0waGlibFJmWkVMMEhYWjk3Y0hiQ1pXNVFEa1VzdWNGQQ?oc=5",
+  "source": "東洋経済オンライン",
+  "summary": "",
+  "publishedAt": "2027-01-02T15:34:56.000Z",
+  "image": "",
+  "categories": [
+   "dev"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "d1aca1563e3a",
+  "title": "AIに代筆させた文書はそのまま相手に渡せるか。「ProxyWritingBench」200問の設計と6モデル評価",
+  "url": "https://zenn.dev/holy_fox/articles/proxy-writing-bench",
+  "source": "Zenn",
+  "summary": "今回、AIに代筆させた文書を、そのまま相手に渡せるかどうかを調べる200問のベンチマーク「ProxyWritingBench」を作りました。 AIエージェントに資料や図、報告書、記事を作らせると、出してはいけないものが載っていたり、言う必要のないことが書かれていたりします。お客さんに出すPowerPointは、AIを…",
+  "publishedAt": "2027-01-02T15:19:24.000Z",
+  "image": "",
+  "categories": [
+   "model"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "4bafa6a66d18",
+  "title": "「Llama」Metaが開発したオープンソースの大規模言語モデル",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtc0lRNEdEakdmS3c0bVpMaDRLVGdoakhqY3d0NDFncDk5c0d4UmgzWk1Xcm9JM29WWExkZjdfUUhXRGVBQU5jQVd1MXByS1dRTFpmcG5zZ2JCTmdERGpmTG9obDRXX1BXWXc?oc=5",
+  "source": "窓の杜",
+  "summary": "",
+  "publishedAt": "2027-01-02T15:05:00.000Z",
+  "image": "",
+  "categories": [
+   "other"
+  ],
+  "isPR": false
+ },
+ {
+  "id": "a6e36ef2ee77",
+  "title": "今日の技術トレンド",
+  "url": "https://zenn.dev/bambampurin/articles/2026-10-06-tech-daily",
+  "source": "Zenn",
+  "summary": "AI領域では、単一のLLMから自己改善型・自律型AIエージェントへの移行が進む一方、公開MCPサーバーの大量露出やWikimediaでの勝手動作エージェント（rogue agent）の検知など、ガバナンス面の懸念が急浮上しています。Web開発分野では、Next.jsのImageResponseにおける任意コード実行の…",
+  "publishedAt": "2027-01-02T15:01:34.000Z",
+  "image": "",
+  "categories": [
+   "product",
+   "infra"
+  ],
+  "isPR": false
+ }
+]
